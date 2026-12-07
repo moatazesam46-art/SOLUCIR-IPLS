@@ -1,0 +1,677 @@
+Case ID,City,Country,Latitude,Longitude,Location type,EU region
+S001-C1,Not applicable (multi-site review); authors' own field tests: not specified,Multiple (10 field-test publications); authors' own field tests in Switzerland and South Africa,,,,
+S002-C1,"Liangxi village, Jiangmen City",China,22.58,113.08,site,
+S003-C1,"Multiple: Los Angeles, San Diego, San Francisco Bay Area, Orange County, Irvine, Monterey/Salinas, Kern County, others",USA (California),37.77,-122.42,site,
+S003-C2,"Menlo Park, CA",USA (California),37.45,-122.18,site,
+S003-C3,"San Francisco, CA",USA (California),37.77,-122.42,site,
+S003-C4,"San Francisco, CA",USA (California),37.77,-122.42,site,
+S004-C1,Village (not named) in the state of Brandenburg,Germany,52.4,13.0,area,Brandenburg
+S005-C1,Not applicable,Not applicable,,,,
+S006-C1,Bengaluru (state of Karnataka); national-level analysis for India,India,12.97,77.59,site,
+S007-C1,Not applicable,"Not applicable (global review; examples from Malaysia, Nigeria, Singapore, Uganda, Germany, UK, Peru, Pakistan, etc.)",,,,
+S007-C2,Not applicable,"Not applicable (global review; examples from Malaysia, Nigeria, Singapore, Uganda, Germany, UK, Peru, Pakistan, etc.)",,,,
+S008-C1,Tijuana (Baja California),Mexico,32.51,-117.04,site,
+S008-C2,Tijuana (Baja California),Mexico,32.51,-117.04,site,
+S009-C1,"Hypothetical city block (no real site). Cost/climate comparisons: Barcelona, Toronto, Santiago de Chile, Hong Kong, Miami (PV methods also Amsterdam, Seoul)",Not applicable (hypothetical; European occupancy rate of 2.3 inhabitants/dwelling assumed),,,,
+S010-C1,Not applicable,"Global review (cases from India, Jordan, Spain, Germany, Israel, China, Chile, Italy, Norway, Brazil, Malaysia, Saudi Arabia, USA, Canada, Australia, Japan)",,,,
+S010-C2,Rural village (governmental school; name not reported),India,,,,
+S010-C3,"Rural areas, Mafraq governorate",Jordan,32.34,36.2,area,
+S010-C4,Pune,India,18.52,73.86,site,
+S010-C5,Cottages and small households (location not reported),Norway,,,,
+S010-C6,Lloret de Mar,Spain,41.7,2.85,site,Catalonia
+S010-C7,Berlin,Germany,52.52,13.4,site,Berlin
+S010-C8,Barcelona (REMOSA facilities),Spain,41.39,2.17,site,Catalonia
+S010-C9,Mallorca Island (hotel),Spain,39.6,2.95,site,Balearic Islands
+S010-C10,Not reported,Israel,,,,
+S010-C11,Not reported,Israel,,,,
+S010-C12,Xi'an (residential area),China,34.27,108.95,site,
+S010-C13,Negev Desert (small community),Israel,30.87,34.78,area,
+S010-C14,Three rural public schools (names not reported),Chile,,,,
+S010-C15,Turin,Italy,45.07,7.69,site,Piedmont
+S010-C16,Not reported,Saudi Arabia,,,,
+S010-C17,Not reported,Brazil,,,,
+S010-C18,Urban home (location not reported),Malaysia,,,,
+S010-C19,Not reported,Not reported,,,,
+S010-C20,Not reported,Brazil,,,,
+S010-C21,Not reported,India,,,,
+S010-C22,Not reported,Jordan,,,,
+S010-C23,Not reported,Indonesia,,,,
+S010-C24,Not reported,USA,,,,
+S011-C1,Krupac (Pirot municipality),Serbia,43.15,22.59,area,Southern and Eastern Serbia
+S011-C2,Izvor (Pirot municipality),Serbia,43.15,22.59,area,Southern and Eastern Serbia
+S011-C3,"Trnjana, Veliki Jovanovac, Mali Jovanovac (Pirot municipality)",Serbia,43.15,22.59,area,Southern and Eastern Serbia
+S012-C1,Not applicable,Global review (examples: Nigeria - Lagos; China - Sponge City; USA; Canada - Toronto; UK; Australia; South Africa; Oman),,,,
+S013-C1,Not applicable,"Global review with focus on China (examples also from India, Brazil, Thailand, USA, UK, Japan)",,,,
+S013-C2,Not reported,China,,,,
+S013-C3,Not reported,China,,,,
+S013-C4,Not reported,China,,,,
+S013-C5,Not reported,Not reported,,,,
+S013-C6,Lake Erhai area,China,25.8,100.2,area,
+S013-C7,Bangkok,Thailand,13.76,100.5,site,
+S013-C8,Not reported,Not reported,,,,
+S014-C1,Not applicable,"European Union (EU-level legislation; examples from Germany, UK, Netherlands, Austria, Italy, Estonia)",,,,
+S014-C2,Noorderhoek (district; city not stated in paper),Netherlands,53.03,5.66,site,Friesland
+S014-C3,"Exeter (University of Exeter, Streatham campus)",United Kingdom,50.73,-3.53,site,South West England
+S014-C4,Not reported,Germany,,,,
+S015-C1,"Stickney (Cook County, Greater Chicago), Illinois; reuse destination: City of Joliet",USA,41.81,-87.78,site,
+S015-C2,"Cook County, Illinois (Greater Chicago) - city not stated",USA,41.85,-87.65,area,
+S015-C3,"Cook County, Illinois (North Side / O'Brien WRP) - city not stated",USA,41.85,-87.65,area,
+S015-C4,"Cook County (Chicago south side), Illinois",USA,41.85,-87.65,area,
+S015-C5,"El Segundo, California",USA,33.92,-118.42,site,
+S015-C6,"Orange County, California",USA,33.7,-117.8,area,
+S015-C7,"Scottsdale, Arizona",USA,33.49,-111.93,site,
+S015-C8,"St. Petersburg, Florida",USA,27.77,-82.64,site,
+S015-C9,Singapore,Singapore,1.35,103.82,site,
+S015-C10,"Nationwide (Anthoupoli, Vathia Gonia, Larnaca, Moni Limassol, Paphos, Paralimni-Ayia Napa)",Cyprus,35.0,33.2,area,Cyprus
+S015-C11,Tianjin,China,39.34,117.36,site,
+S015-C12,Arad (Israel) and Jordanian site,Israel; Jordan,31.26,35.21,site,
+S015-C13,"Nordenham (Wesermarsch), Lower Saxony",Germany,53.5,8.48,site,Lower Saxony
+S015-C14,"Hampton Roads, Virginia (location as named)",USA,36.9,-76.3,area,
+S015-C15,"Irvine, California",USA,33.68,-117.83,site,
+S015-C16,"Monterey County, California",USA,36.6,-121.9,area,
+S015-C17,"San Antonio, Texas",USA,29.42,-98.49,site,
+S015-C18,"Orlando / Orange County, Florida (location not stated in thesis)",USA,28.54,-81.38,area,
+S015-C19,"Pinellas County, Florida",USA,27.9,-82.7,area,
+S016-C1,Not applicable,USA (authors' affiliation: UC Berkeley); literature data from various countries,,,,
+S016-C2,Not applicable,USA (authors' affiliation: UC Berkeley); literature data from various countries,,,,
+S016-C3,Not applicable,USA (authors' affiliation: UC Berkeley); literature data from various countries,,,,
+S016-C4,Not applicable,USA (authors' affiliation: UC Berkeley); literature data from various countries,,,,
+S017-C1,"Botucatu, São Paulo State (FCA/UNESP experimental area; 22°50′48″S, 48°26′06″W, 817.7 m a.s.l.)",Brazil,-22.85,-48.43,site,
+S018-C1,Bistritsa (Southwest Bulgaria; household onsite facility); laboratory in Sofia,Bulgaria,42.55,23.4,site,Southwest Bulgaria
+S018-C2,Bistritsa (Southwest Bulgaria; household onsite facility); laboratory in Sofia,Bulgaria,42.55,23.4,site,Southwest Bulgaria
+S019-C1,"Outapi, North Namibia (Cuvelai-Etosha Basin)",Namibia,-17.5,14.98,site,
+S020-C1,Not applicable,"Germany / European Union (authors at UBA and BGR; international examples: Israel, Tunisia, Cyprus, Spain, USA, Mexico, Lebanon)",,,,
+S021-C1,"Not applicable (review; Moroccan examples: Meknes, Agadir, Oujda)","Morocco (focus); international examples (Israel, Japan, China, Mexico, Spain, Italy, Australia, Jordan)",30.43,-9.6,site,
+S021-C2,Agadir,Morocco,30.43,-9.6,site,
+S021-C3,Bari (West Bari municipal WWTP),Italy,41.12,16.87,site,Apulia
+S021-C4,Milan (Milano Nosedo WWTP),Italy,45.43,9.27,site,Lombardy
+S022-C1,Al-Ahsa; Al Qatif; Riyadh; Taif; Medina,Saudi Arabia,25.38,49.6,area,
+S023-C1,"Not applicable (national scale; examples from Beijing, Tianjin, Shanghai and other provinces)",China,39.34,117.36,site,
+S024-C1,Not applicable (global textbook chapter),Global,,,,
+S024-C2,"El Segundo (near Los Angeles International Airport), California",USA,37.77,-122.42,site,
+S024-C3,"Virginia (northern Adelaide), South Australia",Australia,-34.65,138.57,site,
+S024-C4,Tokyo (Shinjuku area),Japan,35.69,139.7,site,
+S024-C5,Panipat,India,29.39,76.97,site,
+S024-C6,"Occoquan reservoir area (near Washington D.C.), Virginia",USA,38.7,-77.3,area,
+S024-C7,Windhoek,Namibia,-22.56,17.08,site,
+S025-C1,Not applicable (global review),Global; GCC countries data,,,,
+S025-C2,Not applicable (global; cost data from northern Australia; North China Plain),Global,,,,
+S025-C3,Aqaba,Jordan,29.53,35.0,site,
+S025-C4,Not reported (Cairo-based group),Egypt,,,,
+S026-C1,"Not applicable (review-level row, no single site)","Not applicable (review-level row, no single site)",,,,
+S027-C1,"Not applicable (review-level row, no single site)","Not applicable (review-level row, no single site)",,,,
+S027-C2,Not reported (Shafdan WWTP),Israel,31.97,34.75,site,
+S027-C3,Baix Llobregat,Spain,41.35,2.05,area,Catalonia
+S027-C4,As-Samra,Jordan,32.15,36.1,site,
+S027-C5,Iznik (Bursa province),Turkiye,40.43,29.72,site,
+S027-C6,"Forli-Cesena province, Emilia-Romagna",Italy,44.22,12.04,area,Emilia-Romagna
+S027-C7,Not reported,Not reported (Turkish regulations applied),,,,
+S027-C8,Not reported,Not reported,,,,
+S027-C9,Tagus River and Ribeiras do Oeste basins,Portugal,39.0,-8.8,area,Lisbon (Portugal)
+S027-C10,Not reported,Morocco,,,,
+S027-C11,Bekaa Valley,Lebanon,33.85,35.9,area,
+S027-C12,Granada,Spain,37.18,-3.6,site,Andalusia
+S027-C13,Bole-Lemi Industrial Park,Ethiopia,8.95,38.7,site,
+S028-C1,"Not applicable (review-level row, no single site)","Not applicable (review-level row, no single site)",,,,
+S028-C2,Not applicable (national overview),Australia,,,,
+S028-C3,"Adelaide (Bolivar WWTP, Northern Adelaide Plains), South Australia",Australia,-34.78,138.58,site,
+S028-C4,"Adelaide (Christies Beach WWTP / Willunga Basin), South Australia",Australia,-35.13,138.47,site,
+S028-C5,"Werribee (Melbourne), Victoria",Australia,-37.9,144.66,site,
+S028-C6,"Bangholme (Melbourne), Victoria",Australia,-38.03,145.17,site,
+S028-C7,Not applicable (state-wide overview),USA (California),,,,
+S028-C8,"Monterey County (Monterey One Water) and Pajaro Valley (Watsonville), California",USA,36.6,-121.9,area,
+S028-C9,Not applicable (national overview),Chile,,,,
+S028-C10,Not applicable (national overview),Israel,,,,
+S028-C11,"Not reported (Shafdan plant, adjacent coastal sand dunes)",Israel,31.97,34.75,site,
+S028-C12,Not applicable (Region of Murcia),Spain,,,,
+S029-C1,"Not applicable (review-level row, no single site)","Not applicable (review-level row, no single site)",,,,
+S029-C2,Tula Valley,Mexico,20.05,-99.34,area,
+S029-C3,"Castroville, California",USA,36.77,-121.76,site,
+S029-C4,Chlef,Algeria,36.17,1.33,site,
+S029-C5,Western Cape,South Africa,,,,
+S029-C6,Gallipoli,Italy,40.06,18.0,site,Apulia
+S030-C1,"Not applicable (review-level row, no single site)","Not applicable (review-level row, no single site)",,,,
+S030-C2,"Scottsdale, Arizona",USA,33.49,-111.93,site,
+S030-C3,"Orange County (percolation basins in Anaheim), California",USA,33.84,-117.91,site,
+S030-C4,"Cloudcroft, New Mexico",USA,32.96,-105.74,site,
+S030-C5,"Big Spring, Texas",USA,32.25,-101.48,site,
+S030-C6,Tokyo area (Tamagawa Josui canal),Japan,35.69,139.7,site,
+S030-C7,Not reported,Not reported (company: Samsung Semiconductor),,,,
+S031-C1,Not applicable (no single case),"Global (examples: Israel, Cyprus, USA, China, Australia, India, Italy, Algeria, Tunisia, Libya, Jordan)",,,,
+S032-C1,Not applicable (no single case),"Global (examples from USA, Australia, Peru, Middle East)",,,,
+S033-C1,"Weinstadt (Rems-Murr district, Baden-Württemberg)",Germany,48.8,9.38,site,Baden-Württemberg
+S033-C2,Kiryat Shmona / Upper Galilee (laboratory); cowshed samples from Kfar Blum,Israel,33.21,35.57,laboratory,
+S033-C3,Prague,Czech Republic,50.08,14.43,site,Prague
+S033-C4,Mannheim (prototype); Darmstadt (city-scale assessment),Germany,49.49,8.47,site,Baden-Württemberg
+S033-C5,Not applicable (global review),Not applicable (global review),,,,
+S033-C6,"Florida (UNISA laboratory); quartz from Sallies Silica Mine, Brits",South Africa,-26.16,27.9,laboratory,
+S033-C7,Chiang Mai,Thailand,18.79,98.98,site,
+S033-C8,Florida (UNISA laboratory),South Africa,-26.16,27.9,laboratory,
+S033-C9,Not applicable (simulation),"Not applicable (simulation; authors in Sweden, Greece, USA)",,,,
+S033-C10,Not applicable,European Union; Portugal; Spain,,,,
+S034-C1,Not applicable (no single case),"Latin America and the Caribbean (regional; focus Chile, Brazil, Peru, Colombia, Costa Rica, Mexico)",,,,
+S035-C1,Not applicable (no single case),"Global (bibliometric; top countries USA 220, Australia 131, China 63 publications)",,,,
+S036-C1,Not applicable (global review),Not applicable (global review),,,,
+S037-C1,Not reported,Brazil,,,,
+S037-C2,Not reported,Brazil,,,,
+S037-C3,Not reported,Brazil,,,,
+S037-C4,Not reported,Brazil,,,,
+S038-C1,"Barnstorf (Bockstedt), Lower Saxony",Germany,52.72,8.5,site,Lower Saxony
+S038-C2,"Meissen, Saxony (inferred from partner name DURAVIT Sanitaerporzellan Meissen GmbH)",Germany,51.16,13.47,site,Saxony
+S039-C1,Not applicable (national scale),United States,,,,
+S040-C1,"Cleveland, Ohio",United States,41.5,-81.69,site,
+S040-C2,"Camas, Washington",United States,45.59,-122.4,site,
+S040-C3,"Austin, Texas",United States,30.27,-97.74,site,
+S041-C1,"Kwinana (40 km south of Perth), Western Australia",Australia,-32.24,115.77,site,
+S042-C1,"San Francisco, California",United States,37.77,-122.42,site,
+S042-C2,"San Francisco, California",United States,37.77,-122.42,site,
+S042-C3,"San Francisco (SFPUC guidance); examples in Santa Rosa, Escondido and Petaluma, California",United States,37.77,-122.42,site,
+S043-C1,Not applicable,"Global (47 cases incl. USA, Australia, Singapore, China, India, Tunisia, Jordan, Namibia, South Africa, Italy, Spain...)",,,,
+S044-C1,Leipzig (BDZ e.V. research and demonstration site),"Germany (target context: Jordan, Oman)",51.34,12.37,site,Saxony
+S044-C2,Leipzig (BDZ e.V. research and demonstration site),"Germany (target context: Jordan, Oman)",51.34,12.37,site,Saxony
+S044-C3,Leipzig (BDZ e.V. research and demonstration site),"Germany (target context: Jordan, Oman)",51.34,12.37,site,Saxony
+S044-C4,Leipzig (BDZ e.V. research and demonstration site),"Germany (target context: Jordan, Oman)",51.34,12.37,site,Saxony
+S045-C1,Dübendorf (laboratory; location inferred from Eawag affiliation),Switzerland,47.4,8.62,laboratory,Zürich (Switzerland)
+S045-C2,Dübendorf (laboratory; location inferred from Eawag affiliation),Switzerland,47.4,8.62,laboratory,Zürich (Switzerland)
+S046-C1,"Not reported (National Taiwan University, Taipei; MBR inoculum from Tamsui municipal WWTP)",Taiwan,,,,
+S047-C1,Zurich,Switzerland,47.37,8.54,site,Zürich (Switzerland)
+S047-C2,Durban (informal settlement),South Africa,-29.86,31.02,site,
+S047-C3,Durban (peri-urban household),South Africa,-29.86,31.02,site,
+S048-C1,"Seoul (real sample: student dormitory, Ewha Womans University)",South Korea,37.57,126.98,site,
+S049-C1,Cape Town (Western Cape),South Africa,-33.92,18.42,site,
+S049-C2,Cape Town (Western Cape),South Africa,-33.92,18.42,site,
+S049-C3,Cape Town (Western Cape),South Africa,-33.92,18.42,site,
+S050-C1,Not applicable (national scale),Greece,,,,
+S050-C2,"Athens (Psyttalia island, Attica)",Greece,37.94,23.57,site,Attica
+S050-C3,Milan (Nosedo WWTP),Italy,45.43,9.27,site,Lombardy
+S050-C4,Port Said (Bahr El Baqar),Egypt,31.26,32.3,site,
+S051-C1,Not applicable (global review),Global (multi-country),,,,
+S051-C2,Not reported (North China),China,,,,
+S051-C3,"Not reported (Hotel Samba, Northeast Spain)",Spain,,,,
+S051-C4,Lloret de Mar (Costa Brava),Spain,41.7,2.85,site,Catalonia
+S051-C5,"Peschiera Borromeo (Lombardy, Milan area)",Italy,45.43,9.27,site,Lombardy
+S051-C6,"Not reported (Fiordelisi s.r.l., Apulia)",Italy,,,,
+S051-C7,Perth (Western Australia),Australia,-31.95,115.86,site,
+S051-C8,Kwinana (Western Australia),Australia,-32.24,115.77,site,
+S051-C9,"Yatala (Brisbane region, Queensland)",Australia,-27.73,153.2,site,
+S051-C10,Wollongong (New South Wales),Australia,-34.42,150.89,site,
+S052-C1,Windhoek (Goreangab Water Reclamation Plant),Namibia,-22.56,17.08,site,
+S052-C2,"Beaufort West (Central Karoo, Western Cape)",South Africa,-32.35,22.58,site,
+S052-C3,Durban (eThekwini Municipality),South Africa,-29.86,31.02,site,
+S052-C4,"eMalahleni (Emalahleni Local Municipality, Mpumalanga)",South Africa,-25.87,29.23,site,
+S052-C5,"Big Spring, Texas",USA,32.25,-101.48,site,
+S052-C6,"El Paso, Texas",USA,31.76,-106.49,site,
+S052-C7,"Wichita Falls, Texas",USA,33.91,-98.49,site,
+S052-C8,"Brownwood, Texas",USA,31.71,-98.99,site,
+S052-C9,"Cloudcroft, New Mexico",USA,32.96,-105.74,site,
+S052-C10,"Portland area, Oregon (Clean Water Services)",USA,45.52,-122.68,site,
+S053-C1,"Anchorage, Alaska (pilot built and tested at University of Alaska Anchorage)",United States,61.22,-149.9,site,
+S054-C1,Not reported,Poland,,,,
+S054-C2,Not reported,Poland,,,,
+S054-C3,Not reported,Poland,,,,
+S055-C1,Kuurne (Flanders),Belgium,50.85,3.29,site,Flanders
+S056-C1,"Feldbach (municipality of Hombrechtikon, canton Zurich)",Switzerland,47.24,8.8,site,Zürich (Switzerland)
+S057-C1,"Berambadi village (Chamarajanagar district, Karnataka)",India,11.77,76.6,site,
+S058-C1,Not reported,Poland,,,,
+S059-C1,"San Francisco, California",United States,37.77,-122.42,site,
+S060-C1,Esmoriz,Portugal,40.96,-8.63,site,Norte (Portugal)
+S060-C2,Porto (Oporto),Portugal,41.15,-8.61,site,Norte (Portugal)
+S060-C3,Porto (Oporto),Portugal,41.15,-8.61,site,Norte (Portugal)
+S060-C4,Porto (Oporto),Portugal,41.15,-8.61,site,Norte (Portugal)
+S061-C1,Not applicable (review),Not applicable (global review),,,,
+S062-C1,"Guarulhos, São Paulo State",Brazil,-23.46,-46.53,site,
+S063-C1,"Long Beach, California",USA,33.77,-118.19,site,
+S063-C2,"Irvine (Irvine Ranch), California",USA,33.68,-117.83,site,
+S063-C3,Singapore,Singapore,1.35,103.82,site,
+S064-C1,Bengaluru,India,12.97,77.59,site,
+S064-C2,Bengaluru,India,12.97,77.59,site,
+S065-C1,Not reported,"Not reported (conceptual; authors based in Cairo, Egypt)",,,,
+S066-C1,"Denver, Colorado",USA,39.74,-104.99,site,
+S066-C2,"Gila Bend, Arizona",USA,32.95,-112.72,site,
+S067-C1,Not reported (developer companies based in Athens),Not reported (authors' organisations in Greece),,,,
+S068-C1,"Silver Peak, Clayton Valley (Nevada)",United States,37.77,-117.63,site,
+S068-C2,"Lost Creek ISR Project, Sweetwater County (Wyoming)",United States,42.0,-107.8,site,
+S068-C3,Not reported,United States,,,,
+S069-C1,Bengaluru (Karnataka),India,12.97,77.59,site,
+S070-C1,Abu Dhabi (Masdar City),United Arab Emirates,24.43,54.62,site,
+S070-C2,Singapore,Singapore,1.35,103.82,site,
+S070-C3,San Francisco,United States,37.77,-122.42,site,
+S071-C1,Not applicable,Global (focus on sub-Saharan Africa and South Asia; authors from Kenya and USA),,,,
+S072-C1,"eThekwini Municipality (Durban), KwaZulu-Natal",South Africa,-29.86,31.02,site,
+S073-C1,"Clervaux (International School Edward Steichen, north of Luxembourg)",Luxembourg,50.05,6.03,site,Luxembourg
+S074-C1,Not specified (urban/peri-urban Ugandan households; tariffs of NWSC; university in Kampala),Uganda,,,,
+S075-C1,"Istanbul (ITU Ayazaga Campus, Maslak)",Turkiye,41.1,29.0,site,
+S076-C1,"Leiria (Sao Romao / Olhalvas urbanisation area, banks of the River Lis)",Portugal,39.74,-8.81,site,Centro (Portugal)
+S077-C1,Stuttgart,Germany,48.78,9.18,site,Baden-Württemberg
+S077-C2,Reinighof (rural community),Germany,,,,
+S077-C3,Campo Grande (Mato Grosso do Sul),Brazil,-20.47,-54.62,site,
+S077-C4,Campo Grande (Mato Grosso do Sul),Brazil,-20.47,-54.62,site,
+S078-C1,Patras (industrial area),Greece,38.25,21.73,site,Western Greece
+S078-C2,Patras (industrial area),Greece,38.25,21.73,site,Western Greece
+S079-C1,Hyderabad,India,17.39,78.49,site,
+S079-C2,Bengaluru,India,12.97,77.59,site,
+S080-C1,"Not reported (review; cases in Norway, Canada incl. Vancouver, Sydney, India)","Multiple (review): Norway; Canada; Australia; India; policies from Australia, Bangladesh, Malaysia, UK, China, USA, Bermuda, Canada",,,,
+S081-C1,Not reported,Not reported,,,,
+S082-C1,Not reported,"India (review context; authors at SRM Institute, Chennai)",12.99,80.23,site,
+S083-C1,"Little Island, Cork",Ireland,51.9,-8.35,site,Southern Ireland
+S083-C2,"Little Island, Cork",Ireland,51.9,-8.35,site,Southern Ireland
+S084-C1,Tehran (laboratory),Iran,35.69,51.39,laboratory,
+S085-C1,Hong Kong,China (Hong Kong SAR),22.32,114.17,site,
+S086-C1,Not applicable (general review),Not applicable (general review; developing countries emphasised),,,,
+S087-C1,"Melbourne (Docklands), Victoria",Australia,-37.82,144.95,site,
+S087-C2,"Melbourne (Docklands), Victoria",Australia,-37.82,144.95,site,
+S087-C3,"Melbourne (Docklands), Victoria",Australia,-37.82,144.95,site,
+S087-C4,"Melbourne (Docklands), Victoria",Australia,-37.82,144.95,site,
+S087-C5,"Melbourne (Docklands), Victoria",Australia,-37.82,144.95,site,
+S088-C1,No report (various music festivals in Belgium),Belgium,50.85,4.35,area,Brussels
+S088-C2,No report (restaurant in Belgium),Belgium,50.85,4.35,area,Brussels
+S089-C1,"Belo Horizonte, MG (groundwater site lat -19.979069, lon -43.976518)",Brazil,-19.98,-43.98,site,
+S090-C1,"Athens (KEREFYT, EYDAP R&D centre)",Greece,37.97,23.72,site,Attica
+S091-C1,No report (hypothetical 'c-town' benchmark network),"No report (benchmark network; authors at Stanford University, USA)",,,,
+S092-C1,"Thohoyandou, Limpopo Province (hypothetical local factories; no fieldwork)",South Africa,-22.95,30.48,hypothetical,
+S093-C1,"San Francisco, California",United States,37.77,-122.42,site,
+S094-C1,"Durham, North Carolina (laboratory testing); TEA parameters for India (planned field site)",United States (lab); India (TEA context),35.99,-78.9,laboratory,
+S095-C1,Not applicable (regional review),"ASEAN region: Brunei, Cambodia, Indonesia, Lao PDR, Malaysia, Myanmar, Philippines, Singapore, Thailand, Vietnam (and Timor-Leste)",1.35,103.82,site,
+S096-C1,Lisbon (ISEL Eco-Campus; paper states 'a European capital'),Portugal,38.72,-9.14,site,Lisbon (Portugal)
+S097-C1,"Not applicable (15 cases): Ghent, Lyndhurst, Bengaluru, Sneek, Kathmandu, Barcelona, San Francisco, Cape Town, Herida, Greater Geneva, Hamburg, Helsingborg, Almendralejo; Cycloasis and SkywaterClear (France, city not reported)","Multi-country: Belgium, Australia, India, Netherlands, Nepal, Spain, USA, France, South Africa, Costa Rica, Switzerland, Germany, Sweden",,,,
+S098-C1,Not reported (authors in L'Aquila and Teramo; plant location not stated),Italy (inferred from Italian legislation D.Lgs. 152/2006 and author affiliations),,,,
+S099-C1,Seoul and Busan (hypothetical 31-floor residential building),South Korea,37.57,126.98,hypothetical,
+S100-C1,"Not applicable (review); examples: Tiruppur, Nagpur, Vadodara, Pune; Singapore","India (main focus); examples from Singapore, European Union, USA",1.35,103.82,site,
+S101-C1,Not applicable (global review),Not applicable (global; authors from Pakistan and China),,,,
+S102-C1,San Francisco,United States (California),37.77,-122.42,site,
+S103-C1,Cape Town,South Africa (survey also in Switzerland),-33.92,18.42,site,
+S104-C1,"São Paulo (Heliópolis district, next to ETE-ABC)",Brazil,-23.6,-46.6,site,
+S105-C1,"Depok (Universitas Indonesia campus, West Java)",Indonesia,-6.36,106.83,site,
+S106-C1,Prague,"Czech Republic (project also in Norway, Netherlands, Italy, Ghana)",50.08,14.43,site,Prague
+S107-C1,"La Axarquía region (Málaga province, Andalusia)",Spain,36.8,-4.0,area,Andalusia
+S108-C1,Not applicable (literature database),Not applicable (global literature; authors based in USA),,,,
+S109-C1,"Thane (Thane Municipal Corporation, Mumbai Metropolitan Region)",India,19.22,72.98,site,
+S110-C1,Not reported (national-scale analysis),Israel (case study); authors from Georgia,,,,
+S111-C1,Not applicable (global perspective),"Global (examples: Ireland, Saudi Arabia, India (Nagpur), South Africa, Indonesia, Brazil, EU)",,,,
+S112-C1,Not applicable (conceptual review),"Not applicable (global; authors from Indonesia; examples USA, Australia)",,,,
+S113-C1,Tarragona (and Vila-seca / Salou),Spain,41.12,1.25,site,Catalonia
+S113-C2,Nieuw Prinsenland (Westland),Netherlands,52.0,4.2,site,South Holland
+S113-C3,Rosignano Marittimo / Cecina,Italy,43.4,10.45,site,Tuscany
+S113-C4,Nafplio (Argolida),Greece,37.57,22.8,site,Peloponnese
+S113-C5,Lleida,Spain,41.62,0.62,site,Catalonia
+S113-C6,Karmiel and Shafdan (Gush Dan),Israel,31.97,34.75,site,
+S113-C7,Tain,United Kingdom (Scotland),57.81,-4.05,site,Highlands and Islands (Scotland)
+S113-C8,"Roussillon (Chemical platform, Isère)",France,45.37,4.81,site,Auvergne-Rhône-Alpes
+S113-C9,Kalundborg,Denmark,55.68,11.09,site,Zealand (Denmark)
+S114-C1,"Not applicable (examples: Beaumont CA, Orange County CA, Windhoek, Singapore)","Global, mainly USA (examples Singapore, Namibia, Brazil, Israel, Switzerland, Australia, UK)",,,,
+S115-C1,Castellón de la Plana area (Figure 1); industrial sectors not named,Spain (Valencian Community),39.99,-0.04,area,Valencian Community
+S116-C1,Provinces of Brescia (Lombardy) and Udine (Friuli Venezia Giulia),Italy,45.54,10.21,area,Lombardy
+S117-C1,Not applicable (review),United States (focus); global literature,,,,
+S118-C1,"Del Puerto Water District (Stanislaus, San Joaquin and Merced counties, Central Valley, California); WWTPs in Modesto and Turlock",United States,37.5,-121.1,area,
+S119-C1,Murviel-les-Montpellier (Herault),France,43.64,3.75,site,Occitanie
+S120-C1,Kfar Saba (printed survey) + online survey across Israel,Israel,32.18,34.9,area,
+S121-C1,"Volta Redonda, Hydrographic Region III - Médio Paraíba do Sul (Rio de Janeiro State)",Brazil,-22.52,-44.1,area,
+S122-C1,"Not applicable (global review); one field chapter on Jamwadi / Lohara / Bhoyar villages, Yavatmal District, Maharashtra","Global (examples mainly India; also China, United States, Middle East, Europe, Bangladesh)",,,,
+S123-C1,"Navi Mumbai (Terna Engineering College, Nerul); greywater sampled in Mira Road, Mumbai",India,19.03,73.02,site,
+S124-C1,Not applicable (generic archetype locations),"Generic: temperate region based on French data; arid region based on Algerian data (high / low HDI); electricity mixes from Portugal, India and world average",,,,
+S125-C1,"Not applicable (review); cited Brazilian examples in Rio de Janeiro (CEDAE ETE Alegria, ETE Penha) and São Paulo Metropolitan Region (SABESP); Huascar park, Lima (Peru)","Brazil (focus), with international examples (Israel, southern Europe, Peru, China, Japan, Mexico, South Africa, Palestine)",-23.6,-46.6,site,
+S126-C1,"Not applicable (virtual conference, 31 Jul - 2 Aug 2020)",China,,,,
+S127-C1,Not applicable (hypothetical proof-of-concept network),India (Indian cost basis and design norms),,,,
+S127-C2,"Chennai, Tamil Nadu (IIT Madras campus, sewer Zone 1)",India,12.99,80.23,site,
+S128-C1,"Portland, Oregon (Lloyd EcoDistrict)",USA,45.52,-122.68,site,
+S128-C2,"Currumbin Valley, Queensland (The Ecovillage at Currumbin)",Australia,-28.2,153.43,site,
+S128-C3,"Summit Bechtel Family National Scout Reserve, West Virginia (locality not reported)",USA,37.97,-81.07,site,
+S129-C1,Not applicable (theoretical Model Industrial Park),Germany (assumed location),,,,
+S130-C1,"Edmonton, Alberta (hypothetical greenfield community)",Canada,53.55,-113.49,hypothetical,
+S131-C1,"Nordenham (WWTP Nordenham), Wesermarsch district, Lower Saxony",Germany,53.5,8.48,site,Lower Saxony
+S132-C1,"San Francisco (and Bay Area), California; New York City, New York",United States,37.77,-122.42,site,
+S133-C1,"Not applicable (national review; cities cited: Lagos, Abuja/FCT, Kano, Port Harcourt)",Nigeria,,,,
+S134-C1,"Not applicable (review; context Czechia/EU; case studies from India, Netherlands, Slovakia, Saudi Arabia, Spain, USA, South Africa, Australia, Palestine)",Not applicable (international review; authors from Czech Republic and Italy),,,,
+S135-C1,"Hillsborough County (Northwest Regional Water Reclamation Facility, Tampa area), Florida",United States,28.05,-82.45,site,
+S135-C2,"Sde Boker area, central Negev desert",Israel,30.87,34.78,area,
+S135-C3,"St. Thomas (Charlotte Amalie, Frenchtown, Brewer's Bay, Hull Bay, Red Hook)",United States Virgin Islands (US territory),18.34,-64.93,site,
+S136-C1,Not applicable (global review),Not applicable (global review; authors based in Nigeria),,,,
+S137-C1,Not applicable (review),Not applicable (review; authors based in Brazil),,,,
+S138-C1,Not applicable (global review),Not applicable (global review; focus on water-scarce regions e.g. MENA; authors in Iran),,,,
+S139-C1,"Chicago / Cook County, Illinois (Greater Chicago area); review also covers California, Arizona, Florida, Singapore, Cyprus, Tianjin, Israel / Jordan, Germany",USA (focus); international case studies,41.85,-87.65,area,
+S140-C1,Not applicable (review),"Not applicable (review; cases in USA (5), Spain, Saudi Arabia, Netherlands, India)",,,,
+S141-C1,Not applicable (global review),"Global (cited cases from e.g. USA, China, Korea, Singapore, Spain, Italy, Turkey, Australia; authors in France)",,,,
+S142-C1,Not applicable (general review),"Not applicable (general review; authors in South Africa; cited examples in Germany, USA (New Mexico) and Spain (Almeria))",,,,
+S143-C1,"Rural village, south-western France (not named)",France,43.6,1.44,area,Occitanie
+S144-C1,Metropolitan Region of Barcelona (32 municipalities with ordinance; detail for Sant Cugat del Vallès),Spain,41.39,2.17,area,Catalonia
+S144-C2,Metropolitan Region of Barcelona (32 municipalities with ordinance; detail for Sant Cugat del Vallès),Spain,41.39,2.17,area,Catalonia
+S144-C3,Metropolitan Region of Barcelona (32 municipalities with ordinance; detail for Sant Cugat del Vallès),Spain,41.39,2.17,area,Catalonia
+S145-C1,Not applicable (regional survey),"Multiple (14 CEE countries: Bosnia and Herzegovina, Bulgaria, Croatia, Czechia, Estonia, Hungary, Latvia, Moldova, Montenegro, Poland, Romania, Slovakia, Slovenia, Ukraine)",,,,
+S146-C1,Copenhagen (Nordhavnsgården apartment block),Denmark,55.68,12.57,site,Hovedstaden
+S147-C1,"Barcelona (reference climate; comparison Madrid, Murcia, Santiago de Compostela)",Spain,41.39,2.17,hypothetical,Catalonia
+S147-C2,"Barcelona (reference climate; comparison Madrid, Murcia, Santiago de Compostela)",Spain,41.39,2.17,hypothetical,Catalonia
+S148-C1,"Exeter (Innovation Centre, University of Exeter Streatham campus)",United Kingdom,50.73,-3.53,site,South West England
+S149-C1,Not applicable (generic single-family house),"Multiple (up to 27 European countries, e.g. Austria, Belgium, Bulgaria, Switzerland, Cyprus, Czech Republic, Germany, Denmark, Estonia, Greece, Spain, Finland, France, Hungary, Ireland, Italy, Malta, Netherlands, Norway, Poland, Portugal, Romania, Slovenia, Sweden, Slovakia, UK)",,,,
+S150-C1,"Not applicable (average free-standing house, Flanders)",Belgium,,,,
+S150-C2,"Not applicable (average free-standing house, Flanders)",Belgium,,,,
+S151-C1,Warsaw; Prague; Bratislava; Budapest; Madrid; Rome; Stockholm; Lisbon,"Multiple (Poland, Czech Republic, Slovakia, Hungary, Spain, Italy, Sweden, Portugal)",,,,
+S152-C1,Not applicable (national/regional comparison),"Multiple (Scotland focus; EU Member States; case studies Finland, France, Ireland, Sweden, New Zealand; also US, Canada, Iceland)",,,,
+S153-C1,"Not applicable (Province of Limburg, ~900 neighbourhoods)",Netherlands,,,,
+S153-C2,"Not applicable (Province of Limburg, ~900 neighbourhoods)",Netherlands,,,,
+S154-C1,Amsterdam (new district on artificial island in the IJ lake),Netherlands,52.37,4.9,site,Noord-Holland
+S154-C2,"Not applicable (single house, peri-urban Amsterdam)",Netherlands,52.37,4.9,site,Noord-Holland
+S155-C1,Not applicable (regional survey),"Multiple (11 CEE countries: Bulgaria, Czech Republic, Estonia, Hungary, Latvia, Lithuania, Poland, Romania, Slovakia, Slovenia, Ukraine; 9 responded)",,,,
+S156-C1,Cerdanyola del Vallès / Barcelona (reference rainfall 1985-2007),Spain,41.49,2.14,site,Catalonia
+S156-C2,Cerdanyola del Vallès / Barcelona (reference rainfall 1985-2007),Spain,41.49,2.14,site,Catalonia
+S157-C1,Carrión de los Céspedes (CENTA experimental plant),Spain,37.37,-6.33,site,Andalusia
+S157-C2,Carrión de los Céspedes (CENTA experimental plant),Spain,37.37,-6.33,site,Andalusia
+S157-C3,Not reported,Portugal,,,,
+S158-C1,Not reported (winery in Galicia),Spain,,,,
+S158-C2,Not reported (winery in Galicia),Spain,,,,
+S158-C3,Galicia (W4); Vila Real (W5); Tarn (W6),Spain; Portugal; France,42.8,-8.0,area,Galicia
+S159-C1,"Sneek; Wageningen; Emmen; Swichum; Culemborg (NL); Selm, Hannover, Freiburg (DE); Göteborg (SE)",Multiple (Netherlands; Germany; Sweden),,,,
+S160-C1,"Not applicable (150 systems in 25 municipalities, mainly SW Galicia, e.g. Vigo area, Tomiño; Abegondo)",Spain,,,,
+S161-C1,"Not applicable (38 pilot projects; e.g. Eawag Dübendorf and Swiss public library; Swedish eco-villages Gebers, Tanum, Västervik, Kullön; Berlin; Austrian apartments)","Multiple (7 countries: Sweden, Switzerland, Germany, Austria, Denmark, Netherlands, Luxembourg)",,,,
+S162-C1,Not applicable (Podkarpackie Province),Poland,,,,
+S163-C1,Not applicable (UK-wide),United Kingdom,,,,
+S164-C1,Not applicable (review),Multiple (North American and European smart-meter data),,,,
+S165-C1,Kobierzyce commune (Silesia / Lower Silesia region),Poland,51.0,16.93,site,Dolnośląskie
+S165-C2,Kobierzyce commune (Silesia / Lower Silesia region),Poland,51.0,16.93,site,Dolnośląskie
+S166-C1,"Generic European building (site-specific scenarios: Barcelona, Trondheim, Vienna, Bucharest)","Multiple (EU average; Spain, Norway, Austria, Romania)",,,,
+S167-C1,"Not reported (Luxembourg hospital catchment; pilot data from LU, DE, NL, CH)",Luxembourg,,,,
+S167-C2,"Not reported (Luxembourg hospital catchment; pilot data from LU, DE, NL, CH)",Luxembourg,,,,
+S168-C1,"Súria (REMOSA facilities, Catalonia)",Spain,41.83,1.75,site,Catalonia
+S169-C1,Aarhus (Nye new urban development),Denmark,56.16,10.2,site,Midtjylland
+S169-C2,Aarhus (Nye new urban development),Denmark,56.16,10.2,site,Midtjylland
+S170-C1,Copenhagen area (Nordhavnsgården and BO90 housing; Danish scenarios),Denmark,55.68,12.57,site,Hovedstaden
+S171-C1,Not applicable (national online survey),Netherlands,,,,
+S172-C1,"Not applicable (rural Ireland; comparisons with Austria, Denmark, Finland, Galicia)","Ireland (with Austria, Denmark, Finland, Spain - Galicia)",,,,
+S173-C1,Not applicable (rural Scotland),United Kingdom (Scotland),,,,
+S174-C1,Munstergeleen (Limburg),Netherlands,50.97,5.86,site,Limburg (NL)
+S174-C2,Meinweg (Limburg border region),Netherlands,51.17,6.12,site,Limburg (NL)
+S174-C3,Rothenbach (Limburg border region),Netherlands,51.1,6.15,site,Limburg (NL)
+S175-C1,Cluj-Napoca,Romania,46.77,23.6,site,Nord-Vest
+S176-C1,"Not applicable (>200 European reuse projects; examples Schilde BE, Torreele/Flemish coast BE, Tilburg NL, Empoli IT, Villafranque FR, Barcelona, north London, Costa Brava/Empuriabrava ES, Nete catchment BE)",Multiple (Europe),,,,
+S177-C1,"Raemerich (Luxembourg-France border, A4 motorway)",Luxembourg,49.52,5.91,site,Luxembourg
+S177-C2,Steinfort (Luxembourg-Belgium border),Luxembourg,49.66,5.92,site,Luxembourg
+S178-C1,"Halifax / Bedford, Nova Scotia (laboratory; wastewater from Mill Cove WWTP)",Canada,44.73,-63.66,laboratory,
+S179-C1,Łódź (design case: author's family house),Poland (thesis in Iceland; cost comparison with Germany),51.76,19.46,hypothetical,Łódzkie
+S180-C1,Not applicable (Dutch national; Evides Rotterdam region and Waternet Amsterdam data),Netherlands,52.37,4.9,site,Noord-Holland
+S180-C2,Not applicable (Dutch national; Evides Rotterdam region and Waternet Amsterdam data),Netherlands,52.37,4.9,site,Noord-Holland
+S181-C1,"Klang Valley, Selangor",Malaysia,3.07,101.52,area,
+S181-C2,"Klang Valley, Selangor",Malaysia,3.07,101.52,area,
+S182-C1,"Not applicable (US average household; ecocity examples Qingdao and Tianjin (China), Masdar (UAE), Hammarby Sjöstad (Stockholm))","Multiple (USA reference; China, UAE, Sweden examples)",,,,
+S183-C1,"Porto Alegre, Rio Grande do Sul",Brazil,41.15,-8.61,site,Norte (Portugal)
+S184-C1,Cupra Marittima (Marche),Italy,43.02,13.86,site,Marche
+S185-C1,Not applicable (hypothetical new district in a French city; Toulouse-based team),France,,,,
+S185-C2,Not applicable (hypothetical new district in a French city; Toulouse-based team),France,,,,
+S185-C3,Not applicable (hypothetical new district in a French city; Toulouse-based team),France,,,,
+S186-C1,Carrión de los Céspedes (Seville) - CENTA experimental plant (assumed from landfill distances),Spain,37.37,-6.33,site,Andalusia
+S186-C2,Carrión de los Céspedes (Seville) - CENTA experimental plant,Spain,37.37,-6.33,site,Andalusia
+S186-C3,Vila Verde (Braga),Portugal,41.65,-8.44,site,Norte
+S187-C1,Bleesbruck (north of Luxembourg),Luxembourg,49.87,6.19,site,Luxembourg
+S188-C1,"Imola (Emilia-Romagna), at Imola WWTP (75,000 PE)",Italy,44.35,11.71,site,Emilia-Romagna
+S188-C2,"Imola (Emilia-Romagna), at Imola WWTP (75,000 PE)",Italy,44.35,11.71,site,Emilia-Romagna
+S189-C1,Gothenburg (HSB Living Lab),Sweden,57.71,11.97,site,Västsverige
+S190-C1,"Not applicable (12 DEPURANAT systems in Minho (PT), Andalusia and Canary Islands (ES); LCA plants in Andalusia and Vila Verde, Braga)","Multiple (Portugal, Spain)",,,,
+S191-C1,"Not applicable (26 replication sites; demo sites on Lesvos, Mykonos, Tinos)","Multiple (13 European incl. Spain, Portugal, Malta, France, Italy; 13 non-European incl. Turkey, Israel)",,,,
+S192-C1,"Perth, Western Australia (reference context)",Australia,-31.95,115.86,site,
+S193-C1,"Trubschachen (Emmental, Canton of Bern)",Switzerland,46.92,7.84,site,Espace Mittelland
+S193-C2,Canton of Bern,Switzerland,46.95,7.45,area,Espace Mittelland
+S193-C3,Canton of Glarus,Switzerland,47.04,9.07,area,Ostschweiz
+S194-C1,Grabels and Saussan (south of France) - sewer models; generic rural households,France,43.65,3.8,hypothetical,Occitanie
+S194-C2,Grabels and Saussan (south of France) - sewer models; generic rural households,France,43.65,3.8,hypothetical,Occitanie
+S195-C1,"Not applicable (examples London, Sydney, Singapore, Gold Coast, Tel Aviv, Rouse Hill, Stratford Olympic Park)","Multiple (UK, Australia, Israel, Singapore, USA)",,,,
+S196-C1,Galway (NUI Galway Water Research Facility),Ireland,53.28,-9.06,site,Northern and Western
+S196-C2,Girona (University of Girona pilot),Spain,41.98,2.82,site,Catalonia
+S197-C1,Not applicable (developing countries; authors in Beirut),Multiple (developing countries; Lebanon context),,,,
+S198-C1,"Peñaranda de Duero (Burgos) - Bosque de Matasnos winery, Ribera del Duero",Spain,41.69,-3.47,site,Castile and León
+S199-C1,Bologna (scenarios); 11 localities in Emilia-Romagna for rainfall data,Italy,44.49,11.34,hypothetical,Emilia-Romagna
+S200-C1,"Kalyvia Thorikou (Saronikos municipality, Attica)",Greece,37.84,23.92,site,Attica
+S201-C1,Karlsruhe (laboratory); New South Wales stakeholder interviews,Germany (with Australia comparison),49.01,8.4,laboratory,Karlsruhe
+S202-C1,"Not applicable (examples Knittlingen, Jenfelder Au, Sneek, Bangkok, Beijing, Romania, Egypt)",Multiple,,,,
+S203-C1,Not applicable (national; e.g. Nokia outbreak 2007),Finland,,,,
+S204-C1,West Yorkshire (upland catchment near Leeds/Bradford conurbation),United Kingdom (England),53.8,-1.75,area,West Yorkshire
+S205-C1,Not applicable,Multiple (Europe; CEE focus),,,,
+S206-C1,"Hérault / Orb valleys, Languedoc-Roussillon (310 municipalities, ~5,000 km2)",France,45.37,4.81,site,Auvergne-Rhône-Alpes
+S207-C1,"Black River sub-catchment (Corrib catchment, Galway/Mayo)",Ireland,53.55,-9.2,area,Northern and Western
+S208-C1,Not applicable (20 supplies across Finland),Finland,,,,
+S209-C1,"Košice basin (2 villages and 2 animal farms), eastern Slovakia",Slovakia,48.72,21.26,area,Východné Slovensko
+S210-C1,Not applicable (national sample),Ireland,,,,
+S211-C1,Cornwall,United Kingdom (England),50.27,-5.05,area,Cornwall and Isles of Scilly
+S212-C1,Village in Central Spiš region (mining-affected),Slovakia,48.95,20.57,site,Východné Slovensko
+S213-C1,Nistru (Dniester) river basin,Moldova,47.0,29.0,area,
+S214-C1,Kharkiv region,Ukraine,49.99,36.23,area,
+S215-C1,Not applicable,"Multiple (Denmark, Finland, Norway, Sweden)",,,,
+S216-C1,"Mullingar (Lough Owel), County Westmeath; national",Ireland,53.53,-7.34,site,Eastern and Midland
+S217-C1,Not applicable (global literature),Multiple (authors Brazil and Portugal),,,,
+S218-C1,Not applicable (rural England; Herefordshire area),United Kingdom (England),,,,
+S219-C1,Not applicable (Scotland-wide),United Kingdom (Scotland),,,,
+S220-C1,"Delaware (statewide clinics at Delaware State University, Dover)",USA,39.16,-75.52,area,
+S221-C1,Not applicable,Canada,,,,
+S222-C1,Yorkshire (rural springs),United Kingdom (England),54.1,-1.6,area,North Yorkshire
+S223-C1,Not applicable (Poland),Poland,,,,
+S224-C1,"Municipality in Zona da Mata Mineira, Minas Gerais",Brazil,-21.1,-42.5,area,
+S225-C1,"Watauga and Ashe Counties, North Carolina",USA,36.3,-81.6,area,
+S226-C1,Newfoundland and Labrador,Canada,48.95,-55.66,area,
+S227-C1,Commonwealth of Virginia (multiple counties),USA,37.5,-78.8,area,
+S228-C1,"Aba, Abia State",Nigeria,5.11,7.37,site,
+S229-C1,Not applicable,"Multiple (Canada, USA)",,,,
+S230-C1,Yorkshire (rural springs),United Kingdom (England),54.1,-1.6,area,North Yorkshire
+S231-C1,Virginia (multiple counties),USA,37.5,-78.8,area,
+S232-C1,Not applicable,Multiple (global; North America focus),,,,
+S233-C1,Virginia (statewide; Loudoun County hotspot),USA,37.5,-78.8,area,
+S234-C1,Three northern plains Tribal Nations (Strong Heart Water Study),USA,45.5,-101.0,area,
+S235-C1,Not applicable,Multiple (global),,,,
+S236-C1,Not applicable (rural Scotland),United Kingdom (Scotland),,,,
+S237-C1,Not applicable (national urban and rural data),"Multiple (Cambodia, Indonesia, Lao PDR, Myanmar, Timor-Leste, Vietnam, Kiribati, Papua New Guinea, Solomon Islands, Vanuatu)",,,,
+S238-C1,"Orford (Lac à la Truite) and Saint-Denis-de-Brompton (Lac Montjoie), Estrie, Quebec",Canada,45.33,-72.2,site,
+S239-C1,Not applicable,Multiple (developing countries),,,,
+S240-C1,Athens,Greece,37.97,23.72,site,Attica
+S240-C2,Timisoara,Romania,45.75,21.23,site,Vest
+S240-C3,Bristol,United Kingdom,51.45,-2.59,site,"Gloucestershire, Wiltshire and Bristol"
+S240-C4,Rotterdam,Netherlands,51.92,4.48,site,Zuid-Holland
+S240-C5,Braunschweig,Germany,52.27,10.52,site,Braunschweig
+S240-C6,Hamburg,Germany,53.55,9.99,site,Hamburg
+S240-C7,Lloret de Mar (Costa Brava),Spain,41.7,2.85,site,Catalonia
+S241-C1,Not reported (20 anonymised supplies),"Multiple (Denmark, Germany, Spain, UK, Scotland, Portugal, Serbia)",,,,
+S242-C1,"Not applicable (national, settlement level)",Slovenia,,,,
+S243-C1,Not applicable,"Multiple (Bulgaria, Czech Republic, Estonia, Hungary, Latvia, Lithuania, Poland, Romania, Slovakia, Slovenia)",,,,
+S244-C1,Not applicable,Hungary,,,,
+S245-C1,Not applicable,"Multiple (pan-European region; 42 country case studies incl. Ireland, Germany, Scotland, Finland, Switzerland, Serbia, Portugal, Iceland, Tajikistan, Moldova)",,,,
+S246-C1,Not reported (anonymised supplies),"Multiple (Denmark, Finland, Iceland, Norway, Sweden, Faroe Islands, Greenland, Åland)",,,,
+S247-C1,"Multiple (e.g. Laukaa, Hämeenlinna, Nokia, Tuusula, Turku region)",Finland,,,,
+S248-C1,Wołczyn commune (Opolskie Voivodeship),Poland,50.92,18.05,site,Opolskie
+S249-C1,Central Finland (20 supplies),Finland,62.24,25.75,area,Länsi-Suomi
+S250-C1,Not applicable,"Multiple (low- and middle-income countries, e.g. Bangladesh, India, Ghana, Bolivia, Mozambique)",,,,
+S251-C1,Not applicable (national; e.g. Pispala/Tampere),Finland,,,,
+S252-C1,Not applicable,"Multiple (Ghana, Burkina Faso, Mozambique, India - Andhra Pradesh; other international examples)",,,,
+S253-C1,Dessau (workshop venue),"Multiple (Austria, Belgium, Croatia, Czechia, Finland, Germany, Hungary, Ireland, Italy, Lithuania, Luxembourg, Malta, Netherlands, Romania, UK)",,,,
+S254-C1,"Goriče, Srednja vas, Zalog, Letenice (Municipality of Kranj)",Slovenia,46.24,14.36,site,Zahodna Slovenija
+S254-C2,"Čadrg (Municipality of Tolmin, Julian Alps)",Slovenia,46.21,13.79,site,Zahodna Slovenija
+S255-C1,Not applicable,"Multiple (developed countries; examples from Portugal and Galicia, Spain)",,,,
+S256-C1,"Bojuritsa (Dolna Mitropolia municipality, Pleven region)",Bulgaria,43.47,24.53,site,Severozapaden
+S257-C1,"Gothenburg, Alingsås, Östersund (Sweden); Latvia (national association)","Multiple (Sweden, Latvia)",,,,
+S258-C1,Not applicable (national),Ukraine,,,,
+S259-C1,Not applicable (Ontario),Canada,,,,
+S260-C1,Rio Grande do Sul state (20 clusters of municipalities),Brazil,-30.03,-51.23,area,
+S261-C1,Rural Alabama (14 small water systems),USA,32.8,-86.8,area,
+S262-C1,Adama area (central Ethiopia),Ethiopia,8.54,39.27,area,
+S263-C1,Not applicable,Multiple (developing and transition countries),,,,
+S264-C1,"Loagri No.1, Yagba and Kubori (West Mamprusi District, Northern Region)",Ghana,10.35,-0.8,site,
+S265-C1,"Not applicable (statewide, New Mexico)",USA,,,,
+S266-C1,Not applicable,"Multiple (developing countries, e.g. Bangladesh, Ghana, Philippines)",,,,
+S267-C1,"Ogunjini (Umgeni Water area, KwaZulu-Natal)",South Africa,-29.55,30.85,site,
+S268-C1,"Dullu municipality, Dailekh district (Mid-Western Region)",Nepal,28.85,81.65,site,
+S269-C1,Not applicable (national),Brazil,,,,
+S270-C1,"Cabildo and Petorca districts (Province of Petorca, Valparaíso Region)",Chile,-32.4,-71.1,area,
+S271-C1,Kandy district (8 Divisional Secretariat divisions),Sri Lanka,7.29,80.64,area,
+S272-C1,"Kasimpore (North 24 Parganas District, ~25 km from Kolkata)",India,22.75,88.47,site,
+S273-C1,Not applicable,South Africa,,,,
+S274-C1,Bole (Savannah Region),Ghana,9.03,-2.49,site,
+S275-C1,Aleppo; Mosul; Ramadi; Sana'a; Hudaydah,"Multiple (Syria, Iraq, Yemen)",,,,
+S276-C1,Not applicable,United Kingdom (conceptual),,,,
+S277-C1,Not applicable (statewide),USA,,,,
+S278-C1,Not applicable,Multiple (WHO European Region),,,,
+S279-C1,Gold Coast (South East Queensland),Australia,-28.02,153.4,site,
+S280-C1,Not applicable,"Multiple (WHO developed sub-regions Amr-A, Eur-A, Wpr-A)",,,,
+S281-C1,Not applicable,"Multiple (developing countries; examples e.g. India - Tamil Nadu, Ghana)",,,,
+S282-C1,Not applicable (national; rural and small towns),Ghana,,,,
+S283-C1,Not applicable (selected rural communities),South Africa,,,,
+S284-C1,Not applicable,"Multiple (global; chapters on Colombia, Indonesia, Iran, Uganda, African cities)",,,,
+S285-C1,Not applicable,Multiple (global),,,,
+S286-C1,Not applicable (national),Spain,,,,
+S287-C1,"Not applicable (national, mainland France)",France,,,,
+S288-C1,Not applicable (e.g. Dijon and cities in the Global South),Multiple (France and Global South),,,,
+S289-C1,Not applicable (national),Portugal,,,,
+S290-C1,Not applicable,"Multiple (Germany, Austria)",,,,
+S291-C1,Not applicable (case example River Suir and Waterford Harbour),Ireland,,,,
+S292-C1,Not applicable,Netherlands (examples),,,,
+S293-C1,Rennes metropolitan area (Eau du Bassin Rennais); Arezzo (Tuscany); Suceava (Romanian Moldavia),"Multiple (France, Italy, Romania)",,,,
+S294-C1,Not applicable (national; e.g. Turku region),Finland,,,,
+S295-C1,Not applicable,United Kingdom (conceptual),,,,
+S296-C1,Capital of Podkarpackie Province (south-eastern Poland; city name not stated in extracted text),Poland,50.04,22.0,site,Podkarpackie
+S297-C1,"Odra and Morava river basins (e.g. Ostrava Area Water Network, Vír reservoir system)",Czech Republic,49.83,18.28,area,Moravskoslezsko
+S298-C1,Not applicable,"Multiple (examples e.g. Peru, Uganda, Brazil, Central America)",,,,
+S299-C1,"22 Pilot Sites across the Alps (e.g. Piave catchment, Styria, Savoie, Karawanken)","Multiple (France, Italy, Austria, Slovenia, Switzerland)",,,,
+S300-C1,Not applicable,Multiple (global; examples from the Americas),,,,
+S301-C1,Not applicable,Nigeria,,,,
+S302-C1,Not applicable (district level),Uganda,,,,
+S303-C1,Toulouse area (single-family house),France,43.6,1.44,site,Occitanie
+S304-C1,Bradford,United Kingdom,53.8,-1.75,site,West Yorkshire
+S305-C1,Not applicable (UK houses),United Kingdom,,,,
+S306-C1,Ballinabrannagh (Co. Carlow),Ireland,52.75,-6.85,site,Southern
+S307-C1,Not applicable (national),Ireland,,,,
+S308-C1,Clonalvy (Co. Meath),Ireland,53.63,-6.4,site,Eastern and Midland
+S308-C2,Ballinabrannagh (Co. Carlow),Ireland,52.75,-6.85,site,Southern
+S309-C1,Sicily (single-family home; >100 rainfall sites),Italy,37.6,14.02,area,Sicily
+S310-C1,St. Petersburg,Russia,27.77,-82.64,site,
+S311-C1,METU Northern Cyprus Campus,Cyprus (northern part),35.25,33.02,site,
+S312-C1,Not applicable,Multiple (Europe),,,,
+S313-C1,Porto and Almada,Portugal,41.15,-8.61,site,Norte (Portugal)
+S314-C1,South-west France (private house),France,43.6,1.44,area,Occitanie
+S315-C1,Netherlands (national potentials and urban case areas),Netherlands,52.13,5.29,area,
+S316-C1,"UAB campus, Cerdanyola del Vallès (Barcelona metropolitan region)",Spain,41.49,2.14,site,Catalonia
+S317-C1,Not reported (25-storey building),Canada,,,,
+S318-C1,Not reported (multi-family residential building),Poland,,,,
+S319-C1,Bratislava (4 sites) and Košice (2 sites),Slovakia,48.15,17.11,area,Bratislavský kraj
+S320-C1,Granollers (Barcelona province),Spain,41.61,2.29,site,Catalonia
+S321-C1,South-west France (private household),France,43.6,1.44,area,Occitanie
+S322-C1,Not reported (single-family housing estate),Poland,,,,
+S323-C1,Dublin (mid-rise residential building),Ireland,53.35,-6.26,site,Eastern and Midland
+S324-C1,Rzeszów,Poland,50.04,22.0,site,Podkarpackie
+S324-C2,Košice,Slovakia,48.72,21.26,site,Východné Slovensko
+S325-C1,Berlin,Germany,52.52,13.4,site,Berlin
+S326-C1,Not applicable,"Multiple (developing countries; examples from East Africa, South and Southeast Asia)",,,,
+S327-C1,Not applicable,"Multiple (global, focus on India)",,,,
+S328-C1,Not applicable,Multiple (rainfed and semi-arid agricultural regions),,,,
+S329-C1,"Casey Clyde Growth Area, Melbourne (demonstration case); semi-virtual benchmark networks",Australia (demonstration case; Austrian authors),-38.11,145.33,hypothetical,
+S330-C1,Apeldoorn (Netherlands); Polish experience,"Multiple (Netherlands, Poland)",,,,
+S331-C1,Copenhagen and Aarhus,Denmark,55.68,12.57,site,Hovedstaden
+S332-C1,Alicante (municipality),Spain,38.35,-0.48,site,Valencian Community
+S333-C1,Roztocze National Park (Zwierzyniec),Poland,50.61,22.97,site,Lubelskie
+S334-C1,"Caparica (FCT/UNL campus, Lisbon area)",Portugal,38.72,-9.14,site,Lisbon (Portugal)
+S335-C1,Birmingham,United Kingdom,52.49,-1.89,site,West Midlands
+S336-C1,Istanbul,Türkiye,41.1,29.0,site,
+S337-C1,Not applicable,United Kingdom,,,,
+S338-C1,Not applicable,Canada (review of international evidence),,,,
+S339-C1,Colombes (Paris region),France,48.92,2.25,site,Île-de-France
+S340-C1,Not reported (Poland),Poland,,,,
+S341-C1,Not applicable (south-east Spain),Spain,,,,
+S342-C1,Not applicable (mainly South East Queensland),Australia,-27.47,153.03,area,
+S343-C1,Rural Nepal (pilot areas),Nepal,28.2,84.0,area,
+S344-C1,Not applicable,"Multiple (UK, Australia, Europe and others)",,,,
+S345-C1,Spanish and Colombian urban cases (e.g. Barcelona area),"Multiple (Spain, Colombia)",,,,
+S346-C1,Belém (Pará),Brazil,-1.46,-48.49,site,
+S347-C1,South East Queensland (hypothetical layouts),Australia,-27.47,153.03,area,
+S348-C1,Siaya County (10 villages),Kenya,0.06,34.29,area,
+S349-C1,Rural community near Benin City (Edo State),Nigeria,6.34,5.63,site,
+S350-C1,Angkor Centre for Conservation of Biodiversity (ACCB),Cambodia,13.53,103.97,site,
+S351-C1,Not applicable,China,,,,
+S352-C1,Not applicable,Multiple (global),,,,
+S353-C1,Not applicable,Multiple (global; Australian authors),,,,
+S354-C1,Not applicable (Australian developments),Australia,,,,
+S355-C1,Not applicable,Multiple (global; Brazilian authors),,,,
+S356-C1,South East Queensland,Australia,-27.47,153.03,area,
+S357-C1,Not applicable,Malaysia,,,,
+S358-C1,Mumbai,India,19.08,72.88,site,
+S359-C1,Not applicable,Poland,,,,
+S360-C1,Not applicable,Multiple (Danube Region; focus Slovakia),,,,
+S361-C1,Rio de Janeiro area,Brazil,-22.91,-43.17,area,
+S362-C1,Not applicable,Multiple (developed countries),,,,
+S363-C1,Not applicable,Multiple (global),,,,
+S364-C1,Coastal Bangladesh,Bangladesh,22.5,89.5,area,
+S365-C1,Not applicable,Multiple (global; Brazilian authors),,,,
+S366-C1,New urban community development (case),Canada,,,,
+S367-C1,"Shridhar University, Pilani (Jhunjhunu district)",India,28.37,75.6,site,
+S368-C1,Not applicable,"Multiple (global; Italian, Irish, Indian, Israeli authors)",,,,
+S369-C1,"Faculty of Engineering, Universiti Putra Malaysia",Malaysia,2.99,101.71,site,
+S370-C1,Not applicable,Multiple (global; Philippine authors),,,,
+S371-C1,Ozoro (Delta State),Nigeria,5.54,6.22,site,
+S372-C1,Not applicable (remote rural and tourism areas),Cyprus (northern part),,,,
+S373-C1,"ArcoSur irrigation community (Campo de Cartagena, Murcia)",Spain,37.75,-0.95,area,Region of Murcia
+S374-C1,Pozo Izquierdo (Gran Canaria),Spain,27.82,-15.42,site,Canary Islands
+S375-C1,"Patmos, Lipsoi, Thirasia",Greece,37.31,26.55,area,South Aegean
+S376-C1,El Prat de Llobregat (Barcelona),Spain,41.33,2.1,site,Catalonia
+S377-C1,Not applicable (Spain; Alicante province),Spain,,,,
+S378-C1,Tilos island,Greece,36.43,27.37,site,South Aegean
+S379-C1,Regional Unit of Rethymno (Crete),Greece,35.37,24.47,area,Crete
+S380-C1,AlBatinah (Oman); Almeria (Spain),Oman; Spain,23.8,57.3,area,
+S381-C1,Not applicable (Greek islands),Greece,,,,
+S382-C1,Bozcaada island,Turkey,39.83,26.05,site,
+S383-C1,Ponza island (Tyrrhenian Sea),Italy,40.9,12.96,site,Lazio
+S384-C1,Valladolid (pilot plant),Spain,41.65,-4.72,site,Castile and León
+S385-C1,Ponza island (Tyrrhenian Sea),Italy,40.9,12.96,site,Lazio
+S386-C1,Syros island (Cyclades),Greece,37.44,24.94,site,South Aegean
+S387-C1,Lampedusa,Italy,35.51,12.6,site,Sicily
+S388-C1,Pozo Izquierdo (Gran Canaria) - ITC pilot experience,Spain,27.82,-15.42,site,Canary Islands
+S389-C1,"Multiple (e.g. Pozo Izquierdo, Gran Canaria; Strogili island, Greece)",Multiple (EU and non-EU),,,,
+S390-C1,Ksar Ghilène (Kébili region),Tunisia,32.85,9.65,site,
+S391-C1,Not applicable,Multiple (global; Brazilian authors),,,,
+S392-C1,Not applicable (South and Southeast Asia),Multiple (South/Southeast Asia),,,,
+S393-C1,Coastal Bangladesh (several plants),Bangladesh,22.5,89.5,area,
+S394-C1,Chilean coastal areas (Arica),Chile,-18.48,-70.31,area,
+S395-C1,Belakang Padang Island and Labu Island (Batam),Indonesia,1.15,103.9,site,
+S396-C1,Da Nang and other Vietnamese cities,Vietnam,16.05,108.2,area,
+S397-C1,Salses-le-Château (Mediterranean coast),France,42.83,2.92,site,Occitanie
+S398-C1,Not applicable,Multiple (UK/Spanish authors),,,,
+S399-C1,Not applicable,Multiple (Australian authors; developing countries),,,,
+S400-C1,Not applicable (MENA reference case),Algeria,,,,
+S401-C1,"Newport, Oregon (wave data)",USA,44.64,-124.05,hypothetical,
+S402-C1,Not applicable,Multiple (Greek authors),,,,
+S403-C1,Not applicable (204 Tunisian shallow aquifers),Tunisia,,,,
+S404-C1,Sulamu District (East Nusa Tenggara),Indonesia,-10.1,123.7,site,
+S405-C1,Essaouira,Morocco,31.51,-9.77,site,
+S406-C1,Aboriginal outstations (Western Australia),Australia,-25.0,122.0,area,
+S407-C1,Not applicable,Israel,,,,
+S408-C1,Madura Island (Bangkalan weather data),Indonesia,-7.05,112.75,hypothetical,
+S409-C1,Aruba (also brine samples from Bonaire),Aruba (Kingdom of the Netherlands; Caribbean),12.52,-69.97,site,
+S410-C1,Paxos and Antipaxos islands,Greece,39.2,20.18,site,Ionian Islands
+S411-C1,Rural southern Tunisia (pilots),Tunisia,33.0,9.5,area,
+S412-C1,Penyengat Island (Tanjungpinang),Indonesia,0.93,104.42,site,
+S413-C1,"Matola River (Moamba district, Maputo)",Mozambique,-25.6,32.25,site,
+S414-C1,"Wheatbelt, Great Southern and Esperance/Goldfields regions (WA); Wongutha CAPS demonstration",Australia,-32.0,117.5,area,
+S415-C1,Not applicable (generic locations),Multiple (Greek authors),,,,
+S416-C1,Kanye and rural villages,Botswana,-24.97,25.33,site,
+S417-C1,"Not applicable (laboratory, synthetic Indian groundwater)",Australia; Switzerland (target: India),,,,
+S418-C1,"Remote communities, Central Australia",Australia,-23.7,133.88,area,
+S419-C1,Not applicable,"Multiple (Saudi Arabian, Tunisian and Egyptian authors)",,,,
+S420-C1,Petite Martinique,Grenada,12.53,-61.38,site,
+S421-C1,"Not applicable (Europe; Italy, Spain, Netherlands)",Multiple (Europe),,,,
+S422-C1,Murcia and Valencia regions (coast),Spain,38.5,-0.7,area,Valencian Community
+S423-C1,"Not applicable (EU arid islands, e.g. Canary Islands, Santorini)",Multiple (EU islands; Greek authors),,,,
+S424-C1,Not applicable (Greek islands),Greece,,,,
+S425-C1,Campo de Cartagena (Murcia),Spain,37.75,-0.95,area,Region of Murcia
+S426-C1,Not applicable (30 Spanish projects),Spain,,,,
+S427-C1,Las Palmas (Gran Canaria),Spain,28.12,-15.43,site,Canary Islands
+S428-C1,Not applicable (Greek desalination plants and saltworks),Greece,,,,
+S429-C1,"Not applicable (Greece, Cyprus, Israel)",Greece; Cyprus; Israel,,,,
+S430-C1,Not applicable (Spain),Spain,,,,
+S431-C1,Not applicable (Europe),Multiple (EU),,,,
+S432-C1,Denia and Sagunto desalination plants (Spanish Mediterranean),Spain,38.84,0.11,area,Valencian Community
+S433-C1,Not applicable (Europe and MENA),Multiple (EU),,,,
+S434-C1,Not applicable (Spain),Spain,,,,
+S435-C1,Canary Islands (10 SWRO plants),Spain,28.29,-16.0,area,Canary Islands
+S436-C1,Segura Hydrographic Demarcation,Spain,38.0,-1.13,area,Region of Murcia
+S437-C1,Not applicable (Spain),Spain,,,,
+S438-C1,Not applicable,Multiple (Australian authors),,,,
+S439-C1,Not applicable,Multiple (Swedish authors),,,,
+S440-C1,"Agios Fokas, Tinos Island",Greece,37.54,25.16,site,South Aegean
+S441-C1,Skyros island,Greece,38.9,24.56,site,North Aegean
+S442-C1,Not applicable,USA,,,,
+S443-C1,Not applicable (design study),Czech Republic,,,,
+S444-C1,Coast of Paraná State (Pontal do Paraná area),Brazil,-25.67,-48.51,area,
+S445-C1,Not applicable,"Multiple (UAE-led authors; Sweden, India, Malaysia)",,,,
+S446-C1,"Western Australia (global outlook incl. Spain, Israel)",Australia,-31.95,115.86,area,
+S447-C1,Not applicable (developing country villages),Multiple (developing countries),,,,
+S448-C1,Not applicable,Iran,,,,

@@ -1,0 +1,677 @@
+case_id,study_id,title,config,region,G1,G2,G3,G4,G5,G6,G7,gap_total
+S001-C1,S001,Making Waves: Why water reuse frameworks need to co-evolve with emerging small-scale technologies,Decentralised,Multi-country / global,1,0,1,1,1,2,0,6
+S002-C1,S002,Software-Defined Decentralized Domestic Wastewater Treatment: 1st Milestone,Decentralised,Asia,1,0,0,0,0,1,0,2
+S003-C1,S003,Urban Water Revolution: Sustainable Water Futures for California Cities,Decentralised,North America,0,0,1,0,0,1,0,2
+S003-C2,S003,Urban Water Revolution: Sustainable Water Futures for California Cities,Decentralised,North America,0,0,2,0,1,2,2,7
+S003-C3,S003,Urban Water Revolution: Sustainable Water Futures for California Cities,Decentralised,North America,2,0,2,0,1,2,2,9
+S003-C4,S003,Urban Water Revolution: Sustainable Water Futures for California Cities,Decentralised,North America,1,0,2,0,1,2,2,8
+S004-C1,S004,Point-of-Use Re-Use (PU2R): a viable approach for sustainable decentralized reuse of water from single-household cesspits for agricultural irrigation,Decentralised,Europe,0,1,0,0,0,0,0,1
+S005-C1,S005,From wastewater treatment plants to decentralized resource factories,Decentralised,Multi-country / global,1,2,2,1,0,0,2,8
+S006-C1,S006,Governance Arrangements for the Scaling Up of Small-Scale Wastewater Treatment and Reuse Systems – Lessons From India,Decentralised,Asia,1,0,0,0,0,2,0,3
+S007-C1,S007,An assessment of technological development and applications of decentralized water reuse: A critical review and conceptual framework,Decentralised,Multi-country / global,0,1,1,1,0,1,0,4
+S007-C2,S007,An assessment of technological development and applications of decentralized water reuse: A critical review and conceptual framework,Decentralised,Multi-country / global,0,1,1,1,0,2,0,5
+S008-C1,S008,"Greening Urban Areas with Decentralized Wastewater Treatment and Reuse: A Case Study of Ecoparque in Tijuana, Mexico",Decentralised,North America,0,0,0,0,0,0,0,0
+S008-C2,S008,"Greening Urban Areas with Decentralized Wastewater Treatment and Reuse: A Case Study of Ecoparque in Tijuana, Mexico",Decentralised,North America,0,0,0,0,0,0,0,0
+S009-C1,S009,Using water and wastewater decentralization to enhance the resilience and sustainability of cities,Decentralised,Multi-country / global,0,1,0,1,0,0,0,2
+S010-C1,S010,"Management of greywater: environmental impact, treatment, resource recovery, water recycling, and decentralization",Decentralised,Multi-country / global,0,2,1,1,0,0,0,4
+S010-C2,S010,"Management of greywater: environmental impact, treatment, resource recovery, water recycling, and decentralization",Decentralised,Asia,2,0,0,1,0,2,1,6
+S010-C3,S010,"Management of greywater: environmental impact, treatment, resource recovery, water recycling, and decentralization",Decentralised,Middle East & North Africa,1,0,0,1,0,2,2,6
+S010-C4,S010,"Management of greywater: environmental impact, treatment, resource recovery, water recycling, and decentralization",Decentralised,Asia,1,1,0,1,1,2,2,8
+S010-C5,S010,"Management of greywater: environmental impact, treatment, resource recovery, water recycling, and decentralization",Decentralised,Europe,2,0,2,1,1,2,2,10
+S010-C6,S010,"Management of greywater: environmental impact, treatment, resource recovery, water recycling, and decentralization",Decentralised,Europe,2,0,2,1,0,2,2,9
+S010-C7,S010,"Management of greywater: environmental impact, treatment, resource recovery, water recycling, and decentralization",Decentralised,Europe,1,0,0,1,1,2,1,6
+S010-C8,S010,"Management of greywater: environmental impact, treatment, resource recovery, water recycling, and decentralization",Decentralised,Europe,1,0,0,1,0,2,1,5
+S010-C9,S010,"Management of greywater: environmental impact, treatment, resource recovery, water recycling, and decentralization",Decentralised,Europe,2,0,2,1,1,2,2,10
+S010-C10,S010,"Management of greywater: environmental impact, treatment, resource recovery, water recycling, and decentralization",Decentralised,Middle East & North Africa,1,0,2,1,0,2,1,7
+S010-C11,S010,"Management of greywater: environmental impact, treatment, resource recovery, water recycling, and decentralization",Decentralised,Middle East & North Africa,2,0,2,1,1,2,2,10
+S010-C12,S010,"Management of greywater: environmental impact, treatment, resource recovery, water recycling, and decentralization",Decentralised,Asia,1,0,0,1,1,2,2,7
+S010-C13,S010,"Management of greywater: environmental impact, treatment, resource recovery, water recycling, and decentralization",Decentralised,Middle East & North Africa,2,0,2,0,1,2,2,9
+S010-C14,S010,"Management of greywater: environmental impact, treatment, resource recovery, water recycling, and decentralization",Decentralised,Latin America,1,0,2,1,1,2,2,9
+S010-C15,S010,"Management of greywater: environmental impact, treatment, resource recovery, water recycling, and decentralization",Decentralised,Europe,0,0,2,1,1,2,2,8
+S010-C16,S010,"Management of greywater: environmental impact, treatment, resource recovery, water recycling, and decentralization",Decentralised,Middle East & North Africa,2,0,2,1,1,2,2,10
+S010-C17,S010,"Management of greywater: environmental impact, treatment, resource recovery, water recycling, and decentralization",Decentralised,Latin America,2,0,0,1,1,2,2,8
+S010-C18,S010,"Management of greywater: environmental impact, treatment, resource recovery, water recycling, and decentralization",Decentralised,Asia,2,2,1,1,0,2,2,10
+S010-C19,S010,"Management of greywater: environmental impact, treatment, resource recovery, water recycling, and decentralization",Decentralised,Multi-country / global,0,0,2,2,1,1,2,8
+S010-C20,S010,"Management of greywater: environmental impact, treatment, resource recovery, water recycling, and decentralization",Decentralised,Latin America,2,0,0,1,1,2,2,8
+S010-C21,S010,"Management of greywater: environmental impact, treatment, resource recovery, water recycling, and decentralization",Decentralised,Asia,1,0,2,1,1,2,2,9
+S010-C22,S010,"Management of greywater: environmental impact, treatment, resource recovery, water recycling, and decentralization",Decentralised,Middle East & North Africa,2,2,2,1,1,2,2,12
+S010-C23,S010,"Management of greywater: environmental impact, treatment, resource recovery, water recycling, and decentralization",Decentralised,Asia,2,2,2,1,1,2,2,12
+S010-C24,S010,"Management of greywater: environmental impact, treatment, resource recovery, water recycling, and decentralization",Decentralised,North America,2,0,2,1,1,2,2,10
+S011-C1,S011,Decentralized wastewater treatment - a sustainable solution for protecting water resources from pollution,Decentralised,Europe,2,0,1,0,0,2,2,7
+S011-C2,S011,Decentralized wastewater treatment - a sustainable solution for protecting water resources from pollution,Decentralised,Europe,2,0,1,0,0,2,2,7
+S011-C3,S011,Decentralized wastewater treatment - a sustainable solution for protecting water resources from pollution,Decentralised,Europe,2,2,1,0,0,2,2,9
+S012-C1,S012,"Sustainable Urban Water Management: Reuse, Recycling and Climate-Resilient Strategies",Decentralised,Multi-country / global,0,2,2,1,0,1,0,6
+S013-C1,S013,A Review of Strategies and Technologies for Sustainable Decentralized Wastewater Treatment,Decentralised,Multi-country / global,0,2,2,1,0,0,0,5
+S013-C2,S013,A Review of Strategies and Technologies for Sustainable Decentralized Wastewater Treatment,Decentralised,Asia,1,0,2,1,0,0,2,6
+S013-C3,S013,A Review of Strategies and Technologies for Sustainable Decentralized Wastewater Treatment,Decentralised,Asia,2,0,2,1,1,2,1,9
+S013-C4,S013,A Review of Strategies and Technologies for Sustainable Decentralized Wastewater Treatment,Decentralised,Asia,2,0,2,1,1,2,1,9
+S013-C5,S013,A Review of Strategies and Technologies for Sustainable Decentralized Wastewater Treatment,Decentralised,Multi-country / global,2,0,2,1,1,2,2,10
+S013-C6,S013,A Review of Strategies and Technologies for Sustainable Decentralized Wastewater Treatment,Decentralised,Asia,2,0,2,1,1,2,2,10
+S013-C7,S013,A Review of Strategies and Technologies for Sustainable Decentralized Wastewater Treatment,Decentralised,Asia,2,0,2,1,1,2,2,10
+S013-C8,S013,A Review of Strategies and Technologies for Sustainable Decentralized Wastewater Treatment,Decentralised,Multi-country / global,1,1,2,2,1,2,1,10
+S014-C1,S014,Policy and legislative barriers to close water-related loops in innovative small water and wastewater systems in Europe: A critical analysis,Decentralised,Multi-country / global,0,2,1,1,0,1,1,6
+S014-C2,S014,Policy and legislative barriers to close water-related loops in innovative small water and wastewater systems in Europe: A critical analysis,Decentralised,Europe,1,0,2,1,0,0,2,6
+S014-C3,S014,Policy and legislative barriers to close water-related loops in innovative small water and wastewater systems in Europe: A critical analysis,Decentralised,Europe,1,2,0,1,0,2,2,8
+S014-C4,S014,Policy and legislative barriers to close water-related loops in innovative small water and wastewater systems in Europe: A critical analysis,Decentralised,Europe,1,0,0,1,0,2,2,6
+S015-C1,S015,"Wastewater Reuse: Drivers, Policies, Technologies, Sustainability, and Case Studies",Centralised,North America,0,0,0,0,1,0,1,2
+S015-C2,S015,"Wastewater Reuse: Drivers, Policies, Technologies, Sustainability, and Case Studies",Centralised,North America,0,0,0,1,1,2,1,5
+S015-C3,S015,"Wastewater Reuse: Drivers, Policies, Technologies, Sustainability, and Case Studies",Centralised,North America,0,0,0,1,1,2,2,6
+S015-C4,S015,"Wastewater Reuse: Drivers, Policies, Technologies, Sustainability, and Case Studies",Centralised,North America,0,0,0,1,1,2,2,6
+S015-C5,S015,"Wastewater Reuse: Drivers, Policies, Technologies, Sustainability, and Case Studies",Not determined,North America,0,0,2,1,2,2,2,9
+S015-C6,S015,"Wastewater Reuse: Drivers, Policies, Technologies, Sustainability, and Case Studies",Not determined,North America,0,0,0,1,2,2,2,7
+S015-C7,S015,"Wastewater Reuse: Drivers, Policies, Technologies, Sustainability, and Case Studies",Centralised,North America,1,0,2,1,2,2,2,10
+S015-C8,S015,"Wastewater Reuse: Drivers, Policies, Technologies, Sustainability, and Case Studies",Centralised,North America,1,0,2,1,2,2,2,10
+S015-C9,S015,"Wastewater Reuse: Drivers, Policies, Technologies, Sustainability, and Case Studies",Not determined,Asia,0,0,0,1,2,2,2,7
+S015-C10,S015,"Wastewater Reuse: Drivers, Policies, Technologies, Sustainability, and Case Studies",Not determined,Europe,0,0,2,1,2,2,2,9
+S015-C11,S015,"Wastewater Reuse: Drivers, Policies, Technologies, Sustainability, and Case Studies",Not determined,Asia,0,0,2,1,2,2,2,9
+S015-C12,S015,"Wastewater Reuse: Drivers, Policies, Technologies, Sustainability, and Case Studies",Centralised,Middle East & North Africa,0,1,2,1,2,2,1,9
+S015-C13,S015,"Wastewater Reuse: Drivers, Policies, Technologies, Sustainability, and Case Studies",Centralised,Europe,0,1,2,0,2,2,2,9
+S015-C14,S015,"Wastewater Reuse: Drivers, Policies, Technologies, Sustainability, and Case Studies",Not determined,North America,1,0,2,1,2,2,2,10
+S015-C15,S015,"Wastewater Reuse: Drivers, Policies, Technologies, Sustainability, and Case Studies",Not determined,North America,1,0,2,1,2,2,2,10
+S015-C16,S015,"Wastewater Reuse: Drivers, Policies, Technologies, Sustainability, and Case Studies",Not determined,North America,2,0,2,1,2,2,2,11
+S015-C17,S015,"Wastewater Reuse: Drivers, Policies, Technologies, Sustainability, and Case Studies",Not determined,North America,0,0,2,1,2,1,2,8
+S015-C18,S015,"Wastewater Reuse: Drivers, Policies, Technologies, Sustainability, and Case Studies",Not determined,North America,1,0,2,1,2,2,2,10
+S015-C19,S015,"Wastewater Reuse: Drivers, Policies, Technologies, Sustainability, and Case Studies",Not determined,North America,2,0,2,1,2,2,2,11
+S016-C1,S016,Prospects of Electrochemical Technologies to Reduce Chemical Input in Wastewater Reuse (Supporting Information),Not determined,North America,1,1,2,1,2,0,2,9
+S016-C2,S016,Prospects of Electrochemical Technologies to Reduce Chemical Input in Wastewater Reuse (Supporting Information),Decentralised,North America,2,1,2,1,1,0,2,9
+S016-C3,S016,Prospects of Electrochemical Technologies to Reduce Chemical Input in Wastewater Reuse (Supporting Information),Not determined,North America,2,2,2,1,2,0,2,11
+S016-C4,S016,Prospects of Electrochemical Technologies to Reduce Chemical Input in Wastewater Reuse (Supporting Information),Not determined,North America,1,1,1,1,2,0,2,8
+S017-C1,S017,Anaerobic Filters: Alternative Solution for the Treatment of Domestic Wastewater for Reuse in Vegetable Irrigation,Centralised,Latin America,1,1,0,0,1,1,0,4
+S018-C1,S018,Reclamation Potential of Onsite Wastewater Post-Treatment with Microalgae: Chemical Elements Perspective,Decentralised,Europe,0,1,0,0,0,0,0,1
+S018-C2,S018,Reclamation Potential of Onsite Wastewater Post-Treatment with Microalgae: Chemical Elements Perspective,Decentralised,Europe,0,1,0,0,0,0,0,1
+S019-C1,S019,A systemic approach to implementation of sanitation and agricultural water reuse,Decentralised,Sub-Saharan Africa,0,0,0,0,0,0,0,0
+S020-C1,S020,Regulating water reuse for agricultural irrigation: risks related to organic micro-contaminants,Not determined,Europe,0,2,1,0,2,1,1,7
+S021-C1,S021,Treated waste water reuse in agriculture: an Overview,Not determined,Middle East & North Africa,0,2,1,0,2,1,0,6
+S021-C2,S021,Treated waste water reuse in agriculture: an Overview,Not determined,Middle East & North Africa,2,0,0,0,2,2,1,7
+S021-C3,S021,Treated waste water reuse in agriculture: an Overview,Centralised,Europe,2,1,0,0,2,2,1,8
+S021-C4,S021,Treated waste water reuse in agriculture: an Overview,Centralised,Europe,2,0,2,0,2,2,2,10
+S022-C1,S022,Enhancing Treated Wastewater Reuse in Saudi Agriculture: Farmers' Perspectives,Not determined,Middle East & North Africa,1,0,2,0,2,1,0,6
+S023-C1,S023,Water Availability and Status of Wastewater Treatment and Agriculture Reuse in China: A Review,Centralised,Asia,0,0,1,0,2,1,1,5
+S024-C1,S024,Water reuse: a pillar of the circular water economy,Not determined,Multi-country / global,0,0,1,2,2,2,0,7
+S024-C2,S024,Water reuse: a pillar of the circular water economy,Not determined,North America,0,0,0,1,2,1,2,6
+S024-C3,S024,Water reuse: a pillar of the circular water economy,Not determined,Oceania,0,0,0,0,2,1,1,4
+S024-C4,S024,Water reuse: a pillar of the circular water economy,Decentralised,Asia,2,0,0,0,0,2,1,5
+S024-C5,S024,Water reuse: a pillar of the circular water economy,Decentralised,Asia,1,0,0,1,1,2,2,7
+S024-C6,S024,Water reuse: a pillar of the circular water economy,Not determined,North America,1,0,0,0,2,2,2,7
+S024-C7,S024,Water reuse: a pillar of the circular water economy,Not determined,Sub-Saharan Africa,1,0,0,0,2,2,1,6
+S025-C1,S025,A Critical Review of Innovations and Perspectives for Providing Adequate Water for Sustainable Irrigation,Centralised,Multi-country / global,0,0,2,2,2,1,1,8
+S025-C2,S025,A Critical Review of Innovations and Perspectives for Providing Adequate Water for Sustainable Irrigation,Not determined,Multi-country / global,0,0,2,2,2,1,1,8
+S025-C3,S025,A Critical Review of Innovations and Perspectives for Providing Adequate Water for Sustainable Irrigation,Not determined,Middle East & North Africa,0,1,2,0,2,0,2,7
+S025-C4,S025,A Critical Review of Innovations and Perspectives for Providing Adequate Water for Sustainable Irrigation,Not determined,Middle East & North Africa,0,2,2,0,2,2,2,10
+S026-C1,S026,"Challenges, Opportunities and Technologies of Wastewater for Agricultural Irrigation in Developing Countries: A Systematic Review",Not determined,Multi-country / global,0,2,1,1,2,1,1,8
+S027-C1,S027,Innovative Approaches and AI Applications in Agricultural Reuse of Urban Treated Wastewater,Not determined,Multi-country / global,0,2,1,2,2,1,0,8
+S027-C2,S027,Innovative Approaches and AI Applications in Agricultural Reuse of Urban Treated Wastewater,Not determined,Middle East & North Africa,2,0,2,1,2,2,2,11
+S027-C3,S027,Innovative Approaches and AI Applications in Agricultural Reuse of Urban Treated Wastewater,Not determined,Europe,0,0,1,1,2,0,2,6
+S027-C4,S027,Innovative Approaches and AI Applications in Agricultural Reuse of Urban Treated Wastewater,Not determined,Middle East & North Africa,2,0,2,1,2,2,2,11
+S027-C5,S027,Innovative Approaches and AI Applications in Agricultural Reuse of Urban Treated Wastewater,Not determined,Middle East & North Africa,2,0,2,1,2,2,2,11
+S027-C6,S027,Innovative Approaches and AI Applications in Agricultural Reuse of Urban Treated Wastewater,Not determined,Europe,2,2,2,1,2,1,2,12
+S027-C7,S027,Innovative Approaches and AI Applications in Agricultural Reuse of Urban Treated Wastewater,Decentralised,Multi-country / global,2,0,0,2,1,2,2,9
+S027-C8,S027,Innovative Approaches and AI Applications in Agricultural Reuse of Urban Treated Wastewater,Centralised,Multi-country / global,2,0,2,2,2,2,2,12
+S027-C9,S027,Innovative Approaches and AI Applications in Agricultural Reuse of Urban Treated Wastewater,Centralised,Europe,1,2,2,1,2,2,2,12
+S027-C10,S027,Innovative Approaches and AI Applications in Agricultural Reuse of Urban Treated Wastewater,Centralised,Middle East & North Africa,2,0,2,1,2,2,2,11
+S027-C11,S027,Innovative Approaches and AI Applications in Agricultural Reuse of Urban Treated Wastewater,Centralised,Middle East & North Africa,2,0,2,1,2,2,2,11
+S027-C12,S027,Innovative Approaches and AI Applications in Agricultural Reuse of Urban Treated Wastewater,Not determined,Europe,2,0,0,1,2,2,2,9
+S027-C13,S027,Innovative Approaches and AI Applications in Agricultural Reuse of Urban Treated Wastewater,Decentralised,Sub-Saharan Africa,1,0,2,1,1,1,2,8
+S028-C1,S028,Assessing the State of Knowledge and Impacts of Recycled Water Irrigation on Agricultural Crops and Soils,Not determined,Multi-country / global,0,2,1,1,2,1,0,7
+S028-C2,S028,Assessing the State of Knowledge and Impacts of Recycled Water Irrigation on Agricultural Crops and Soils,Centralised,Oceania,1,0,1,0,2,2,0,6
+S028-C3,S028,Assessing the State of Knowledge and Impacts of Recycled Water Irrigation on Agricultural Crops and Soils,Centralised,Oceania,1,0,1,1,2,2,2,9
+S028-C4,S028,Assessing the State of Knowledge and Impacts of Recycled Water Irrigation on Agricultural Crops and Soils,Centralised,Oceania,2,0,1,1,2,2,2,10
+S028-C5,S028,Assessing the State of Knowledge and Impacts of Recycled Water Irrigation on Agricultural Crops and Soils,Centralised,Oceania,1,0,2,0,2,2,1,8
+S028-C6,S028,Assessing the State of Knowledge and Impacts of Recycled Water Irrigation on Agricultural Crops and Soils,Not determined,Oceania,0,0,1,1,2,2,2,8
+S028-C7,S028,Assessing the State of Knowledge and Impacts of Recycled Water Irrigation on Agricultural Crops and Soils,Centralised,North America,0,0,1,0,2,1,2,6
+S028-C8,S028,Assessing the State of Knowledge and Impacts of Recycled Water Irrigation on Agricultural Crops and Soils,Not determined,North America,1,0,0,1,2,1,1,6
+S028-C9,S028,Assessing the State of Knowledge and Impacts of Recycled Water Irrigation on Agricultural Crops and Soils,Centralised,Latin America,1,0,1,0,2,2,2,8
+S028-C10,S028,Assessing the State of Knowledge and Impacts of Recycled Water Irrigation on Agricultural Crops and Soils,Centralised,Middle East & North Africa,0,0,1,0,1,1,0,3
+S028-C11,S028,Assessing the State of Knowledge and Impacts of Recycled Water Irrigation on Agricultural Crops and Soils,Not determined,Middle East & North Africa,1,0,2,1,2,2,2,10
+S028-C12,S028,Assessing the State of Knowledge and Impacts of Recycled Water Irrigation on Agricultural Crops and Soils,Centralised,Europe,2,0,1,1,2,2,0,8
+S029-C1,S029,The evolution of wastewater reuse for irrigation: Lessons learned and future directions,Not determined,Multi-country / global,0,2,1,1,2,1,0,7
+S029-C2,S029,The evolution of wastewater reuse for irrigation: Lessons learned and future directions,Centralised,North America,1,0,2,1,2,1,2,9
+S029-C3,S029,The evolution of wastewater reuse for irrigation: Lessons learned and future directions,Not determined,North America,2,0,0,1,2,2,2,9
+S029-C4,S029,The evolution of wastewater reuse for irrigation: Lessons learned and future directions,Not determined,Middle East & North Africa,2,0,0,1,2,2,2,9
+S029-C5,S029,The evolution of wastewater reuse for irrigation: Lessons learned and future directions,Not determined,Sub-Saharan Africa,2,0,2,1,2,2,2,11
+S029-C6,S029,The evolution of wastewater reuse for irrigation: Lessons learned and future directions,Not determined,Europe,2,0,2,1,2,2,2,11
+S030-C1,S030,Water Reuse - Retrospective Study on Sustainable Future Prospects,Not determined,Multi-country / global,0,2,1,2,2,2,0,9
+S030-C2,S030,Water Reuse - Retrospective Study on Sustainable Future Prospects,Centralised,North America,0,0,2,1,1,2,2,8
+S030-C3,S030,Water Reuse - Retrospective Study on Sustainable Future Prospects,Not determined,North America,0,0,0,1,2,0,0,3
+S030-C4,S030,Water Reuse - Retrospective Study on Sustainable Future Prospects,Not determined,North America,0,0,2,1,2,2,2,9
+S030-C5,S030,Water Reuse - Retrospective Study on Sustainable Future Prospects,Not determined,North America,1,0,1,1,2,2,1,8
+S030-C6,S030,Water Reuse - Retrospective Study on Sustainable Future Prospects,Not determined,Asia,1,0,1,1,2,2,2,9
+S030-C7,S030,Water Reuse - Retrospective Study on Sustainable Future Prospects,Decentralised,Multi-country / global,0,0,2,2,1,2,1,8
+S031-C1,S031,Sustainable wastewater reuse for agriculture,Decentralised,Multi-country / global,0,2,1,1,1,0,0,5
+S032-C1,S032,Wastewater reuse in agriculture: Prospects and challenges,Not determined,Multi-country / global,0,1,1,1,2,1,0,6
+S033-C1,S033,"Geospatial Approaches to Improve Water Availability through Demand Assessment in Agriculture Based on Treated Wastewater: A Case Study of Weinstadt, Baden-Württemberg",Decentralised,Europe,0,2,1,0,0,1,1,5
+S033-C2,S033,Colorimetric Quantification for Residual Poly-DADMAC in Water Treatment,Not determined,Middle East & North Africa,2,1,2,1,2,2,0,10
+S033-C3,S033,"Reuse of Treated Wastewater for Crop Irrigation: Water Suitability, Fertilization Potential, and Impact on Selected Soil Physicochemical Properties",Centralised,Europe,0,1,0,0,1,0,0,2
+S033-C4,S033,From District to City Scale: The Potential of Water-Sensitive Urban Design (WSUD),Decentralised,Europe,0,1,1,0,0,1,1,4
+S033-C5,S033,Challenges and Innovations in Urban Drainage Systems: Sustainable Drainage Systems Focus,Not determined,Multi-country / global,1,1,2,1,2,1,1,9
+S033-C6,S033,Designing a High-Performance Oil–Water Filtration System: Surface-Enhanced Quartz with Hydrophilic Nanoparticles for Sustainable Water Reuse and Global Water Scarcity Solutions,Not determined,Sub-Saharan Africa,1,2,1,0,2,2,1,9
+S033-C7,S033,Impacts of Wastewater Management and Enhancing the Landscape of the Mae Kha Canal: A Quasi-Experimental Study,Not determined,Asia,0,0,0,0,2,2,1,5
+S033-C8,S033,Improved Oil/Water Separation by Employing Packed-Bed Filtration of Modified Quartz Particles,Not determined,Sub-Saharan Africa,1,1,2,1,2,2,1,10
+S033-C9,S033,Biomimicry-Inspired Automated Machine Learning Fit-for-Purpose Wastewater Treatment for Sustainable Water Reuse,Decentralised,Multi-country / global,2,2,2,2,1,0,0,9
+S033-C10,S033,Integrating Spatial Concerns into Water Reuse Regulations: Insights from the European Union and the Iberian Peninsula,Not determined,Multi-country / global,1,2,1,1,2,2,2,11
+S034-C1,S034,"Water Context in Latin America and the Caribbean: Distribution, Regulations and Prospects for Water Reuse and Reclamation",Decentralised,Multi-country / global,0,2,1,1,1,2,1,8
+S035-C1,S035,Analysis on the Knowledge Evolution Path of Public Acceptance of Reclaimed Water Research,Not determined,Multi-country / global,1,2,1,2,2,2,2,12
+S036-C1,S036,Wastewater treatment and resource recovery technologies in the brewery industry: Current trends and emerging practices,Decentralised,Multi-country / global,0,0,1,1,0,0,0,2
+S037-C1,S037,Water Reuse through Membrane Technologies for a Dairy Plant Using Water Pinch Simulation Software,Decentralised,Latin America,1,0,0,1,0,1,1,4
+S037-C2,S037,Water Reuse through Membrane Technologies for a Dairy Plant Using Water Pinch Simulation Software,Decentralised,Latin America,0,0,0,1,0,1,1,3
+S037-C3,S037,Water Reuse through Membrane Technologies for a Dairy Plant Using Water Pinch Simulation Software,Decentralised,Latin America,0,0,0,1,0,1,1,3
+S037-C4,S037,Water Reuse through Membrane Technologies for a Dairy Plant Using Water Pinch Simulation Software,Decentralised,Latin America,0,0,0,1,0,1,1,3
+S038-C1,S038,Sustainable industrial wastewater reuse using ceramic nanofiltration: results from two pilot projects in the oil and gas and the ceramics industries,Not determined,Europe,1,1,2,0,2,0,0,6
+S038-C2,S038,Sustainable industrial wastewater reuse using ceramic nanofiltration: results from two pilot projects in the oil and gas and the ceramics industries,Decentralised,Europe,0,1,0,0,0,2,0,3
+S039-C1,S039,Characterizing manufacturing wastewater in the United States for the purpose of analyzing energy requirements for reuse,Decentralised,North America,2,2,0,0,1,0,0,5
+S040-C1,S040,Opportunities and Challenges for Industrial Water Treatment and Reuse,Decentralised,North America,1,0,1,0,0,0,0,2
+S040-C2,S040,Opportunities and Challenges for Industrial Water Treatment and Reuse,Decentralised,North America,0,0,1,0,0,0,1,2
+S040-C3,S040,Opportunities and Challenges for Industrial Water Treatment and Reuse,Decentralised,North America,0,0,1,0,0,0,0,1
+S041-C1,S041,Water Reuse in Industry: Necessities and Possibilities,Centralised,Oceania,0,0,2,0,1,1,1,5
+S042-C1,S042,Onsite water reuse: A collaborative strategy to manage water,Decentralised,North America,0,0,1,0,0,2,2,5
+S042-C2,S042,Onsite water reuse: A collaborative strategy to manage water,Decentralised,North America,0,0,1,0,0,1,1,3
+S042-C3,S042,Onsite water reuse: A collaborative strategy to manage water,Decentralised,North America,1,0,1,0,1,2,1,6
+S043-C1,S043,Facilitators and Barriers of Global Water Reuse: A Systematic Literature Review,Centralised,Multi-country / global,1,2,1,1,2,2,1,10
+S044-C1,S044,Small Decentralized Technologies for High-Strength Wastewater Treatment and Reuse in Arid and Semi-Arid Regions,Decentralised,Europe,1,1,0,0,0,2,0,4
+S044-C2,S044,Small Decentralized Technologies for High-Strength Wastewater Treatment and Reuse in Arid and Semi-Arid Regions,Decentralised,Europe,1,1,0,0,0,2,0,4
+S044-C3,S044,Small Decentralized Technologies for High-Strength Wastewater Treatment and Reuse in Arid and Semi-Arid Regions,Decentralised,Europe,1,1,0,0,0,2,0,4
+S044-C4,S044,Small Decentralized Technologies for High-Strength Wastewater Treatment and Reuse in Arid and Semi-Arid Regions,Decentralised,Europe,0,1,0,0,0,2,0,3
+S045-C1,S045,Sensor setpoints that ensure compliance with microbial water quality targets for membrane bioreactor and chlorination treatment in on-site water reuse systems,Decentralised,Europe,1,1,1,0,0,2,0,5
+S045-C2,S045,Sensor setpoints that ensure compliance with microbial water quality targets for membrane bioreactor and chlorination treatment in on-site water reuse systems,Decentralised,Europe,1,1,1,0,0,2,0,5
+S046-C1,S046,Synergizing MBR and MCDI systems as a sustainable solution for decentralized wastewater reclamation and reuse,Decentralised,Asia,1,1,2,0,0,0,0,4
+S047-C1,S047,Practical implementation of true on-site water recycling systems for hand washing and toilet flushing,Decentralised,Europe,1,1,0,0,0,0,0,2
+S047-C2,S047,Practical implementation of true on-site water recycling systems for hand washing and toilet flushing,Decentralised,Sub-Saharan Africa,1,1,0,0,0,0,0,2
+S047-C3,S047,Practical implementation of true on-site water recycling systems for hand washing and toilet flushing,Decentralised,Sub-Saharan Africa,1,0,0,0,0,0,0,1
+S048-C1,S048,Fouling behavior and cleaning strategies of ceramic ultrafiltration membranes for the treatment and reuse of laundry wastewater,Not determined,Asia,1,1,2,1,2,2,0,9
+S049-C1,S049,The Removal of Selected Inorganics from Municipal Membrane Bioreactor Wastewater Using UF/NF/RO Membranes for Water Reuse Application: A Pilot-Scale Study,Centralised,Sub-Saharan Africa,0,1,0,1,1,0,0,3
+S049-C2,S049,The Removal of Selected Inorganics from Municipal Membrane Bioreactor Wastewater Using UF/NF/RO Membranes for Water Reuse Application: A Pilot-Scale Study,Centralised,Sub-Saharan Africa,0,1,0,1,1,0,0,3
+S049-C3,S049,The Removal of Selected Inorganics from Municipal Membrane Bioreactor Wastewater Using UF/NF/RO Membranes for Water Reuse Application: A Pilot-Scale Study,Centralised,Sub-Saharan Africa,1,1,0,1,1,0,0,4
+S050-C1,S050,A Critical Review of Water Reuse: Lessons from Prehistoric Greece for Present and Future Challenges,Centralised,Europe,1,0,1,0,1,1,1,5
+S050-C2,S050,A Critical Review of Water Reuse: Lessons from Prehistoric Greece for Present and Future Challenges,Centralised,Europe,0,0,2,0,1,0,2,5
+S050-C3,S050,A Critical Review of Water Reuse: Lessons from Prehistoric Greece for Present and Future Challenges,Centralised,Europe,2,0,2,1,2,2,2,11
+S050-C4,S050,A Critical Review of Water Reuse: Lessons from Prehistoric Greece for Present and Future Challenges,Centralised,Middle East & North Africa,2,0,2,1,2,2,2,11
+S051-C1,S051,A Critical Review of Recent Progress in Global Water Reuse during 2019-2021 and Perspectives to Overcome Future Water Crisis,Centralised,Multi-country / global,0,2,1,1,1,1,1,7
+S051-C2,S051,A Critical Review of Recent Progress in Global Water Reuse during 2019-2021 and Perspectives to Overcome Future Water Crisis,Decentralised,Asia,0,0,2,1,0,2,2,7
+S051-C3,S051,A Critical Review of Recent Progress in Global Water Reuse during 2019-2021 and Perspectives to Overcome Future Water Crisis,Decentralised,Europe,2,1,0,0,1,2,1,7
+S051-C4,S051,A Critical Review of Recent Progress in Global Water Reuse during 2019-2021 and Perspectives to Overcome Future Water Crisis,Decentralised,Europe,2,0,2,0,0,1,2,7
+S051-C5,S051,A Critical Review of Recent Progress in Global Water Reuse during 2019-2021 and Perspectives to Overcome Future Water Crisis,Centralised,Europe,1,0,1,1,1,1,1,6
+S051-C6,S051,A Critical Review of Recent Progress in Global Water Reuse during 2019-2021 and Perspectives to Overcome Future Water Crisis,Decentralised,Europe,1,0,1,1,0,2,1,6
+S051-C7,S051,A Critical Review of Recent Progress in Global Water Reuse during 2019-2021 and Perspectives to Overcome Future Water Crisis,Decentralised,Oceania,0,0,1,1,0,1,2,5
+S051-C8,S051,A Critical Review of Recent Progress in Global Water Reuse during 2019-2021 and Perspectives to Overcome Future Water Crisis,Centralised,Oceania,1,0,1,1,2,1,2,8
+S051-C9,S051,A Critical Review of Recent Progress in Global Water Reuse during 2019-2021 and Perspectives to Overcome Future Water Crisis,Decentralised,Oceania,2,0,2,1,1,1,2,9
+S051-C10,S051,A Critical Review of Recent Progress in Global Water Reuse during 2019-2021 and Perspectives to Overcome Future Water Crisis,Centralised,Oceania,0,0,1,1,2,2,2,8
+S052-C1,S052,Future of water recycling - A review of the direct potable water reuse,Centralised,Sub-Saharan Africa,1,0,0,0,1,2,2,6
+S052-C2,S052,Future of water recycling - A review of the direct potable water reuse,Not determined,Sub-Saharan Africa,1,0,1,0,2,2,2,8
+S052-C3,S052,Future of water recycling - A review of the direct potable water reuse,Not determined,Sub-Saharan Africa,0,1,1,1,2,2,2,9
+S052-C4,S052,Future of water recycling - A review of the direct potable water reuse,Centralised,Sub-Saharan Africa,2,0,1,1,2,2,2,10
+S052-C5,S052,Future of water recycling - A review of the direct potable water reuse,Centralised,North America,1,0,0,1,1,2,2,7
+S052-C6,S052,Future of water recycling - A review of the direct potable water reuse,Centralised,North America,1,0,0,0,1,2,2,6
+S052-C7,S052,Future of water recycling - A review of the direct potable water reuse,Not determined,North America,1,0,1,1,2,2,2,9
+S052-C8,S052,Future of water recycling - A review of the direct potable water reuse,Not determined,North America,2,2,1,1,2,2,2,12
+S052-C9,S052,Future of water recycling - A review of the direct potable water reuse,Not determined,North America,1,0,1,0,2,2,2,8
+S052-C10,S052,Future of water recycling - A review of the direct potable water reuse,Not determined,North America,1,0,0,1,2,2,2,8
+S053-C1,S053,A Pilot Household Greywater Treatment and Reuse System Produces High-Quality Water under Simulated Household Illness Test Conditions,Decentralised,North America,0,1,0,0,0,1,0,2
+S054-C1,S054,Decentralized wastewater treatment and water renewal via natural systems: Performance evaluation from household to school-based scale,Decentralised,Europe,0,0,0,0,0,0,0,0
+S054-C2,S054,Decentralized wastewater treatment and water renewal via natural systems: Performance evaluation from household to school-based scale,Decentralised,Europe,0,0,0,0,0,0,0,0
+S054-C3,S054,Decentralized wastewater treatment and water renewal via natural systems: Performance evaluation from household to school-based scale,Decentralised,Europe,0,0,0,0,0,0,0,0
+S055-C1,S055,Decentralized grey and black water reuse by combining a vertical flow constructed wetland and membrane based potable water system: Full scale demonstration,Decentralised,Europe,0,0,0,0,0,2,0,2
+S056-C1,S056,"Off-grid rainwater and greywater treatment and reuse on household level: Conceptual approach and pilot operation at the KREIS-Haus demonstration case, Switzerland",Decentralised,Europe,0,0,0,0,0,0,0,0
+S057-C1,S057,Decentralized treatment and recycling of greywater from a school in rural India,Decentralised,Asia,1,0,0,0,0,0,0,1
+S058-C1,S058,Water reuse from wastewater: Experiences and challenges of implementing a full-scale water reuse system in a food industry plant,Centralised,Europe,0,0,0,0,1,0,0,1
+S059-C1,S059,Scaling up onsite water recycling systems in the US,Decentralised,North America,0,0,1,0,0,2,0,3
+S060-C1,S060,Hybrid Decentralized Systems of Non-potable Water Supply: Performance and Effectiveness Analysis,Decentralised,Europe,1,0,1,0,0,1,1,4
+S060-C2,S060,Hybrid Decentralized Systems of Non-potable Water Supply: Performance and Effectiveness Analysis,Decentralised,Europe,0,0,1,0,0,1,1,3
+S060-C3,S060,Hybrid Decentralized Systems of Non-potable Water Supply: Performance and Effectiveness Analysis,Decentralised,Europe,0,0,1,0,0,1,1,3
+S060-C4,S060,Hybrid Decentralized Systems of Non-potable Water Supply: Performance and Effectiveness Analysis,Decentralised,Europe,0,0,1,0,0,1,1,3
+S061-C1,S061,Greywater reuse as a key enabler for improving urban wastewater management,Decentralised,Multi-country / global,0,2,1,1,0,0,0,4
+S062-C1,S062,Onsite Wastewater Treatment Upgrade for Water Reuse in Cooling Towers and Toilets,Decentralised,Latin America,0,0,0,0,0,1,0,1
+S063-C1,S063,Possibilities and Challenges of Wastewater Reuse—Planning Aspects and Realized Examples,Centralised,North America,1,0,1,0,1,1,2,6
+S063-C2,S063,Possibilities and Challenges of Wastewater Reuse—Planning Aspects and Realized Examples,Decentralised,North America,1,0,1,0,0,2,2,6
+S063-C3,S063,Possibilities and Challenges of Wastewater Reuse—Planning Aspects and Realized Examples,Not determined,Asia,0,0,1,0,2,2,2,7
+S064-C1,S064,Ensuring microbial water quality for on-site water reuse: Importance of online sensors for reliable operation,Decentralised,Asia,1,0,0,0,0,2,0,3
+S064-C2,S064,Ensuring microbial water quality for on-site water reuse: Importance of online sensors for reliable operation,Decentralised,Asia,0,0,0,0,0,2,0,2
+S065-C1,S065,A Cradle-to-Cradle Novel Approach for Wastewater Management in Sustainable Urban Communities,Decentralised,Multi-country / global,1,1,2,1,0,2,1,8
+S066-C1,S066,Zero Liquid Discharge and Water Reuse in Recirculating Cooling Towers at Power Facilities: Review and Case Study Analysis,Decentralised,North America,0,0,1,0,0,0,0,1
+S066-C2,S066,Zero Liquid Discharge and Water Reuse in Recirculating Cooling Towers at Power Facilities: Review and Case Study Analysis,Decentralised,North America,0,0,1,0,0,0,0,1
+S067-C1,S067,"Intelligent Tools to Monitor, Control and Predict Wastewater Reclamation and Reuse",Not determined,Multi-country / global,0,1,1,1,2,2,0,7
+S068-C1,S068,"Mine Water Use, Treatment, and Reuse in the United States: A Look at Current Industry Practices and Select Case Studies (Supporting Information)",Decentralised,North America,0,0,1,0,0,0,2,3
+S068-C2,S068,"Mine Water Use, Treatment, and Reuse in the United States: A Look at Current Industry Practices and Select Case Studies (Supporting Information)",Decentralised,North America,1,0,0,0,0,0,1,2
+S068-C3,S068,"Mine Water Use, Treatment, and Reuse in the United States: A Look at Current Industry Practices and Select Case Studies (Supporting Information)",Decentralised,North America,1,0,1,1,0,0,2,5
+S069-C1,S069,"Governance and potential of decentralised water reuse in Bengaluru, India",Decentralised,Asia,1,0,0,0,0,1,0,2
+S070-C1,S070,Net Zero Water Buildings in Hot and Arid Regions: An Integrated Design Framework,Decentralised,Middle East & North Africa,0,0,1,0,0,0,1,2
+S070-C2,S070,Net Zero Water Buildings in Hot and Arid Regions: An Integrated Design Framework,Decentralised,Asia,1,0,1,0,0,2,1,5
+S070-C3,S070,Net Zero Water Buildings in Hot and Arid Regions: An Integrated Design Framework,Decentralised,North America,0,0,1,0,0,0,0,1
+S071-C1,S071,A Review of Low-Cost Point-of-Use Water Treatment Solutions Addressing Water Access and Quality in Resource-Limited Settings,Decentralised,Multi-country / global,0,0,2,1,0,1,0,4
+S072-C1,S072,Advanced Non-Sewered sanitation system for onsite water recycling in a South African informal settlement,Decentralised,Sub-Saharan Africa,1,0,0,0,0,0,0,1
+S073-C1,S073,Decentralized treatment of greywater with intensified Nature-based solutions for reuse in public schools: an innovative approach in Luxembourg,Decentralised,Europe,1,1,0,0,0,2,0,4
+S074-C1,S074,Design of an Automatic Graywater Reuse Management System (AGWRMS),Decentralised,Sub-Saharan Africa,0,2,1,0,0,0,0,3
+S075-C1,S075,Efficiency of multi-layer greywater and rainwater treatment for sustainable water management through water reuse in irrigation,Not determined,Middle East & North Africa,0,1,0,0,2,2,0,5
+S076-C1,S076,From Nearly Zero Water Buildings to Urban Water Communities: The Need to Define Parameters to Support the New Paradigms,Decentralised,Europe,0,0,1,0,0,0,0,1
+S077-C1,S077,Life Cycle Sustainability Assessment of Greywater Treatment and Rainwater Harvesting for Decentralized Water Reuse in Brazil and Germany,Decentralised,Europe,0,0,1,0,0,0,1,2
+S077-C2,S077,Life Cycle Sustainability Assessment of Greywater Treatment and Rainwater Harvesting for Decentralized Water Reuse in Brazil and Germany,Decentralised,Europe,0,0,1,0,0,0,1,2
+S077-C3,S077,Life Cycle Sustainability Assessment of Greywater Treatment and Rainwater Harvesting for Decentralized Water Reuse in Brazil and Germany,Decentralised,Latin America,0,0,1,0,0,0,1,2
+S077-C4,S077,Life Cycle Sustainability Assessment of Greywater Treatment and Rainwater Harvesting for Decentralized Water Reuse in Brazil and Germany,Decentralised,Latin America,1,0,1,0,0,0,1,3
+S078-C1,S078,"Sustainable Wastewater Management Practices for Dairy and Brewery Industries: Treatment, Reuse, and Beyond",Centralised,Europe,0,0,0,0,1,1,0,2
+S078-C2,S078,"Sustainable Wastewater Management Practices for Dairy and Brewery Industries: Treatment, Reuse, and Beyond",Centralised,Europe,0,0,0,0,1,1,0,2
+S079-C1,S079,Technological Innovations in Greywater Recycling for Urban Households: A Pathway to Sustainable Urban Water Management in India,Decentralised,Asia,1,0,2,0,0,0,0,3
+S079-C2,S079,Technological Innovations in Greywater Recycling for Urban Households: A Pathway to Sustainable Urban Water Management in India,Decentralised,Asia,1,0,2,0,0,0,0,3
+S080-C1,S080,Benefits and limitations of recycled water systems in the building sector: a review,Decentralised,Multi-country / global,0,0,1,1,0,0,0,2
+S081-C1,S081,Innovative Approaches to Urban Wastewater Management,Decentralised,Multi-country / global,1,2,2,2,1,2,2,12
+S082-C1,S082,Towards Sustainable Homes: Exploring Point-of-Use Treatment for Laundry Water Recycling,Decentralised,Asia,1,2,2,0,0,2,0,7
+S083-C1,S083,Zero Effluent Stretch Target (ZEST),Decentralised,Europe,1,1,0,0,0,1,0,3
+S083-C2,S083,Zero Effluent Stretch Target (ZEST),Decentralised,Europe,1,0,1,0,0,1,0,3
+S084-C1,S084,Cationic cellulose filter papers modified with ZnO/Ag/GO nanocomposite as point of use gravity-driven filters for bacterial removal from water,Decentralised,Middle East & North Africa,2,1,2,0,1,0,0,6
+S085-C1,S085,Multiobjective Spatial Optimization Framework for Determining the Optimal Degree of Decentralization for Nonpotable Water Reuse in Existing Cities: A Case Study of Hong Kong,Decentralised,Asia,0,0,2,0,0,0,1,3
+S086-C1,S086,Point-of-use water treatment systems (Chapter 3). In: Membrane Based Point-of-Use Drinking Water Treatment Systems,Decentralised,Multi-country / global,0,0,2,1,0,1,0,4
+S087-C1,S087,Alternative water supply systems to achieve the net zero water use goal in high-density mixed-use buildings,Decentralised,Oceania,1,2,1,0,0,0,1,5
+S087-C2,S087,Alternative water supply systems to achieve the net zero water use goal in high-density mixed-use buildings,Decentralised,Oceania,1,2,1,0,0,0,1,5
+S087-C3,S087,Alternative water supply systems to achieve the net zero water use goal in high-density mixed-use buildings,Decentralised,Oceania,0,0,1,0,0,0,1,2
+S087-C4,S087,Alternative water supply systems to achieve the net zero water use goal in high-density mixed-use buildings,Decentralised,Oceania,0,2,1,0,0,0,1,4
+S087-C5,S087,Alternative water supply systems to achieve the net zero water use goal in high-density mixed-use buildings,Decentralised,Oceania,0,0,1,0,0,0,1,2
+S088-C1,S088,Life cycle assessment of two decentralized water treatment systems combining a constructed wetland and a membrane based drinking water production system,Decentralised,Europe,1,1,0,0,0,0,2,4
+S088-C2,S088,Life cycle assessment of two decentralized water treatment systems combining a constructed wetland and a membrane based drinking water production system,Decentralised,Europe,1,0,0,0,0,0,2,3
+S089-C1,S089,Low-cost recycled end-of-life reverse osmosis membranes for water treatment at the point-of-use,Decentralised,Latin America,1,0,2,0,0,1,1,5
+S090-C1,S090,"Sewer-mining: A water reuse option supporting circular economy, public service provision and entrepreneurship",Not determined,Europe,0,1,0,0,2,2,0,5
+S091-C1,S091,Energy-optimal siting of decentralized water recycling systems,Decentralised,Multi-country / global,2,1,0,1,0,0,1,5
+S092-C1,S092,Comparative life cycle assessment of four commonly used point-of-use water treatment technologies,Decentralised,Sub-Saharan Africa,1,0,2,0,0,0,1,4
+S093-C1,S093,"Human Health, Economic and Environmental Assessment of Onsite Non-Potable Water Reuse Systems for a Large, Mixed-Use Urban Building",Decentralised,North America,0,1,0,0,0,0,0,1
+S094-C1,S094,Laboratory Demonstration and Preliminary Techno-Economic Analysis of an Onsite Wastewater Treatment System,Decentralised,North America,1,1,0,0,0,0,0,2
+S095-C1,S095,Decentralized greywater treatment and reuse for non-potable purposes in Southeast Asian Nations: Toward sustainable water management,Decentralised,Multi-country / global,0,0,0,1,0,1,0,2
+S096-C1,S096,A living lab approach to urban water reuse: Coupling plant growth monitoring and social acceptance in university buildings,Decentralised,Europe,1,0,0,0,0,2,0,3
+S097-C1,S097,Enabling a Circular Water Transition: Identifying Governance Pathways for Wastewater Reuse,Decentralised,Multi-country / global,0,0,1,1,1,1,1,5
+S098-C1,S098,Advancing water circularity: a simulation of hydrodynamic cavitation and membrane processes for sustainable industrial wastewater reuse,Centralised,Europe,1,0,0,0,2,2,0,5
+S099-C1,S099,Assessment of water reuse and pico-scale hydropower systems in high-rise buildings: A water-energy-carbon nexus approach for urban sustainability,Decentralised,Asia,0,2,1,0,0,0,0,3
+S100-C1,S100,Circular Water Economy in Industry: An Integrated Approach to Achieving Global Water and Innovation Goals,Decentralised,Asia,0,0,1,0,1,1,1,4
+S101-C1,S101,Innovative Approaches in Wastewater Management: A Comprehensive Review,Not determined,Multi-country / global,0,2,2,1,2,1,0,8
+S102-C1,S102,Mandated on-site wastewater reuse in San Francisco: the role of distributive fairness for policy acceptance,Decentralised,North America,1,0,1,0,0,2,1,5
+S103-C1,S103,"Onsite greywater reuse in a low-tech solar-driven pilot laundry facility: field insights on performance, self-sufficiency, and user acceptance",Decentralised,Sub-Saharan Africa,1,1,0,0,0,0,0,2
+S104-C1,S104,Produção de Água de Reuso Industrial: Estudo de Caso do Aquapolo no Município de São Paulo - SP (Production of Industrial Reclaimed Water: A Case Study of Aquapolo in the Municipality of São Paulo - SP),Decentralised,Latin America,0,0,0,0,0,1,0,1
+S105-C1,S105,Sustainable Water Management: Greywater Reuse and Smart Irrigation at Pusgiwa UI,Decentralised,Asia,1,0,2,0,0,1,1,5
+S106-C1,S106,Technology recommendation for water recycle according to quality and usage needs (WIDER UPTAKE Deliverable D2.3),Not determined,Europe,0,1,0,0,2,2,1,6
+S107-C1,S107,Water Reclamation Technologies for a Sustainable Agri-Food System: The Water-Oriented Living Lab of 'La Axarquia' (Spain),Not determined,Europe,1,1,2,0,2,1,2,9
+S108-C1,S108,A unit process log reduction database for water reuse practitioners,Decentralised,Multi-country / global,1,2,1,1,1,2,1,9
+S109-C1,S109,Life cycle assessment of wastewater reuse alternatives in urban water system,Decentralised,Asia,0,0,1,0,0,0,0,1
+S110-C1,S110,Reuse of greywastewater in multi-story buildings: a sustainable solution to save water,Decentralised,Middle East & North Africa,2,2,1,0,0,1,1,7
+S111-C1,S111,Striking a Balance: Decentralized and Centralized Wastewater Treatment Systems for Advancing Sustainable Development Goal 6,Decentralised,Multi-country / global,0,2,1,1,0,0,0,4
+S112-C1,S112,Sustainable Water Management in Urban Areas through Smart Water Circulation Systems,Not determined,Multi-country / global,0,2,2,1,2,1,0,8
+S113-C1,S113,Accompanying document to Deliverable 1.2 - Operational demo cases (ULTIMATE project),Centralised,Europe,0,1,2,0,1,2,2,8
+S113-C2,S113,Accompanying document to Deliverable 1.2 - Operational demo cases (ULTIMATE project),Centralised,Europe,0,1,2,0,1,1,1,6
+S113-C3,S113,Accompanying document to Deliverable 1.2 - Operational demo cases (ULTIMATE project),Centralised,Europe,0,1,2,0,1,1,0,5
+S113-C4,S113,Accompanying document to Deliverable 1.2 - Operational demo cases (ULTIMATE project),Not determined,Europe,0,1,2,0,2,2,1,8
+S113-C5,S113,Accompanying document to Deliverable 1.2 - Operational demo cases (ULTIMATE project),Centralised,Europe,0,1,1,0,1,0,0,3
+S113-C6,S113,Accompanying document to Deliverable 1.2 - Operational demo cases (ULTIMATE project),Not determined,Middle East & North Africa,0,1,2,0,2,0,1,6
+S113-C7,S113,Accompanying document to Deliverable 1.2 - Operational demo cases (ULTIMATE project),Not determined,Europe,0,1,2,0,2,0,2,7
+S113-C8,S113,Accompanying document to Deliverable 1.2 - Operational demo cases (ULTIMATE project),Centralised,Europe,1,1,2,0,1,2,2,9
+S113-C9,S113,Accompanying document to Deliverable 1.2 - Operational demo cases (ULTIMATE project),Centralised,Europe,0,1,2,0,2,1,1,7
+S114-C1,S114,"The Future of Municipal Wastewater Reuse Concentrate Management: Drivers, Challenges, and Opportunities",Centralised,Multi-country / global,0,2,1,1,1,0,0,5
+S115-C1,S115,A Tariff Model for Reclaimed Water in Industrial Sectors: An Opportunity from the Circular Economy,Centralised,Europe,0,0,1,0,1,1,1,4
+S116-C1,S116,Tackling climate change through wastewater reuse in agriculture: A prioritization methodology,Centralised,Europe,1,2,1,0,1,0,1,6
+S117-C1,S117,Integrating Virus Monitoring Strategies for Safe Non-Potable Water Reuse,Not determined,North America,0,2,1,0,2,2,0,7
+S118-C1,S118,Investigating the micro-level dynamics of water reuse adoption by farmers and the impacts on local water resources using an agent-based model,Centralised,North America,2,2,1,0,1,1,1,8
+S119-C1,S119,Life cycle assessment as decision support tool for water reuse in agriculture irrigation,Centralised,Europe,0,1,0,0,1,0,0,2
+S120-C1,S120,Public perceptions and perspectives on alternative sources of water for reuse generated at the household level,Decentralised,Middle East & North Africa,0,2,1,0,0,2,1,6
+S121-C1,S121,"Water reuse in industries: analysis of opportunities in the Paraíba do Sul river basin, a case study in Presidente Vargas Plant, Brazil",Decentralised,Latin America,0,0,1,0,0,1,1,3
+S122-C1,S122,Zero Liquid Discharge Wastewater Treatment System: From Introduction to Application,Decentralised,Multi-country / global,0,2,1,1,1,0,0,5
+S123-C1,S123,Design and Development of a Low-Cost Grey Water Recycling Unit Using Fabric Filtration for Sustainable Domestic Water Reuse,Decentralised,Asia,2,1,0,0,0,0,0,3
+S124-C1,S124,An LCA framework to assess environmental efficiency of water reuse: Application to contrasted locations for wastewater reuse in agriculture,Centralised,Multi-country / global,0,0,1,1,1,0,1,4
+S125-C1,S125,"Águas residuais: uma abordagem social de políticas públicas e ambiental [Wastewater: a social, public-policy and environmental approach]",Not determined,Latin America,0,2,1,0,2,1,1,7
+S126-C1,S126,Editorial: Cutting-edge technology and systems for water treatment and reuse,Not determined,Asia,2,2,2,1,2,2,2,13
+S127-C1,S127,Optimal Implementation of Wastewater Reuse in Existing Sewerage Systems to Improve Resilience and Sustainability in Water Supply Systems,Decentralised,Asia,2,2,1,0,0,1,0,6
+S127-C2,S127,Optimal Implementation of Wastewater Reuse in Existing Sewerage Systems to Improve Resilience and Sustainability in Water Supply Systems,Decentralised,Asia,2,2,1,0,0,1,0,6
+S128-C1,S128,Decentralized/Onsite Solutions for Non-Potable Water Reuse,Decentralised,North America,0,0,1,0,0,2,1,4
+S128-C2,S128,Decentralized/Onsite Solutions for Non-Potable Water Reuse,Decentralised,Oceania,0,0,0,0,0,1,1,2
+S128-C3,S128,Decentralized/Onsite Solutions for Non-Potable Water Reuse,Decentralised,North America,1,0,1,0,0,1,1,4
+S129-C1,S129,Economic and environmental assessment of water reuse in industrial parks: case study based on a Model Industrial Park,Centralised,Europe,0,0,1,0,1,0,0,2
+S130-C1,S130,Life cycle assessment of decentralized greywater treatment systems with reuse at different scales in cold regions,Decentralised,North America,0,0,1,0,0,0,1,2
+S131-C1,S131,Reuse of municipal wastewater for different purposes based on a modular treatment concept,Centralised,Europe,0,1,1,0,1,2,0,5
+S132-C1,S132,Conceptualizing Equity for Onsite Non-Potable Water Reuse Systems in the United States,Decentralised,North America,0,0,1,0,0,2,1,4
+S133-C1,S133,On-Site Water Reuse Systems: A Sustainable Approach for Urban Water Management in Nigeria,Decentralised,Sub-Saharan Africa,0,2,1,0,0,2,1,6
+S134-C1,S134,Review of sanitation with a single-treatment approach of septic wastewater produced in decentralised areas,Decentralised,Multi-country / global,0,2,1,1,0,0,0,4
+S135-C1,S135,"Onsite Water Reuse: Fate of Indicator Bacteria, Antibiotic Resistant Genes, Environmental Impacts, and User Perceptions",Decentralised,North America,0,1,0,0,0,0,0,1
+S135-C2,S135,"Onsite Water Reuse: Fate of Indicator Bacteria, Antibiotic Resistant Genes, Environmental Impacts, and User Perceptions",Decentralised,Middle East & North Africa,1,0,0,0,0,2,1,4
+S135-C3,S135,"Onsite Water Reuse: Fate of Indicator Bacteria, Antibiotic Resistant Genes, Environmental Impacts, and User Perceptions",Decentralised,North America,0,2,1,0,0,2,1,6
+S136-C1,S136,A Critical Review of Green Approach on Wastewater Treatment Strategies,Decentralised,Multi-country / global,0,2,2,1,0,0,0,5
+S137-C1,S137,Redes de reuso de águas industriais II: estado da arte (Industrial wastewater reuse networks II: state of art),Decentralised,Multi-country / global,1,2,1,2,0,2,0,8
+S138-C1,S138,Reuse of Wastewater as Non-Conventional Water: A Way to Reduce Water Scarcity Crisis,Not determined,Multi-country / global,0,2,1,1,2,0,1,7
+S139-C1,S139,"Reuse of Treated Wastewater: Drivers, Regulations, Technologies, Case Studies, and Greater Chicago Area Experiences",Centralised,North America,0,0,0,0,1,1,0,2
+S140-C1,S140,Assessing the Potential of Water Reuse Uptake Through a Private-Public Partnership: a Practitioner's Perspective,Centralised,Multi-country / global,1,2,1,1,1,2,1,9
+S141-C1,S141,Membrane-Based Processes Used in Municipal Wastewater Treatment for Water Reuse: State-Of-The-Art and Performance Analysis,Not determined,Multi-country / global,0,1,0,1,2,0,0,4
+S142-C1,S142,Treatment of Water and Wastewater for Reuse and Energy Generation-Emerging Technologies,Not determined,Multi-country / global,0,2,2,2,2,0,0,8
+S143-C1,S143,Water quality monitoring and hydraulic evaluation of a household roof runoff harvesting system in France,Decentralised,Europe,1,0,0,0,0,0,0,1
+S144-C1,S144,Local regulations on alternative water sources: greywater and rainwater use in the Metropolitan Region of Barcelona,Decentralised,Europe,2,0,1,0,0,1,1,5
+S144-C2,S144,Local regulations on alternative water sources: greywater and rainwater use in the Metropolitan Region of Barcelona,Decentralised,Europe,2,0,1,0,0,1,1,5
+S144-C3,S144,Local regulations on alternative water sources: greywater and rainwater use in the Metropolitan Region of Barcelona,Decentralised,Europe,2,0,1,0,0,0,1,4
+S145-C1,S145,Challenges and Perspectives of Nature-Based Wastewater Treatment and Reuse in Rural Areas of Central and Eastern Europe,Not determined,Multi-country / global,0,0,1,1,2,0,1,5
+S146-C1,S146,The implications of household greywater treatment and reuse for municipal wastewater flows and micropollutant loads,Decentralised,Europe,0,0,0,0,0,0,0,0
+S147-C1,S147,Environmental performance of rainwater harvesting strategies in Mediterranean buildings,Decentralised,Europe,2,2,1,0,0,0,1,6
+S147-C2,S147,Environmental performance of rainwater harvesting strategies in Mediterranean buildings,Decentralised,Europe,2,2,1,0,0,0,1,6
+S148-C1,S148,Performance assessment and life cycle analysis of potable water production from harvested rainwater by a decentralized system,Decentralised,Europe,0,0,0,0,0,0,0,0
+S149-C1,S149,Analysis of Greywater Recovery Systems in European Single-Family Buildings: Economic and Environmental Impacts,Decentralised,Multi-country / global,2,0,1,1,0,0,1,5
+S150-C1,S150,In silico assessment of household level closed water cycles: Towards extreme decentralization,Decentralised,Europe,0,0,1,0,0,1,0,2
+S150-C2,S150,In silico assessment of household level closed water cycles: Towards extreme decentralization,Decentralised,Europe,0,0,1,0,0,1,0,2
+S151-C1,S151,Financial and Social Factors Influencing the Use of Unconventional Water Systems in Single-Family Houses in Eight European Countries,Decentralised,Multi-country / global,0,0,1,1,0,0,1,3
+S152-C1,S152,Governance and Management of Small Rural Water Supplies: A Comparative Study,Not determined,Multi-country / global,1,0,2,1,2,2,1,9
+S153-C1,S153,Potential Transformative Changes in Water Provision Systems: Impact of Decentralised Water Systems on Centralised Water Supply Regime,Decentralised,Europe,1,2,1,0,0,1,1,6
+S153-C2,S153,Potential Transformative Changes in Water Provision Systems: Impact of Decentralised Water Systems on Centralised Water Supply Regime,Decentralised,Europe,0,2,1,0,0,1,1,5
+S154-C1,S154,Rainwater Harvesting for Drinking Water Production: A Sustainable and Cost-Effective Solution in The Netherlands?,Decentralised,Europe,1,0,1,0,0,0,0,2
+S154-C2,S154,Rainwater Harvesting for Drinking Water Production: A Sustainable and Cost-Effective Solution in The Netherlands?,Decentralised,Europe,1,0,1,0,0,0,0,2
+S155-C1,S155,Status of decentralised wastewater treatment systems and barriers for implementation of nature-based systems in central and eastern Europe,Decentralised,Multi-country / global,1,0,2,1,0,1,1,6
+S156-C1,S156,Environmental analysis of rainwater harvesting infrastructures in diffuse and compact urban models of Mediterranean climate,Decentralised,Europe,2,2,1,0,0,0,1,6
+S156-C2,S156,Environmental analysis of rainwater harvesting infrastructures in diffuse and compact urban models of Mediterranean climate,Decentralised,Europe,2,2,1,0,0,0,1,6
+S157-C1,S157,Life cycle assessment of wastewater treatment options for small and decentralized communities,Decentralised,Europe,0,0,0,0,0,0,0,0
+S157-C2,S157,Life cycle assessment of wastewater treatment options for small and decentralized communities,Decentralised,Europe,0,0,0,0,0,0,1,1
+S157-C3,S157,Life cycle assessment of wastewater treatment options for small and decentralized communities,Decentralised,Europe,1,0,0,0,0,0,0,1
+S158-C1,S158,Constructed wetlands for winery wastewater treatment: A comparative Life Cycle Assessment,Decentralised,Europe,1,0,0,0,0,0,0,1
+S158-C2,S158,Constructed wetlands for winery wastewater treatment: A comparative Life Cycle Assessment,Decentralised,Europe,0,0,0,0,0,0,0,0
+S158-C3,S158,Constructed wetlands for winery wastewater treatment: A comparative Life Cycle Assessment,Decentralised,Europe,2,0,2,0,0,0,0,4
+S159-C1,S159,Decentralized Sanitation and Reuse in Dutch Society: Social Opportunities and Risks (Final report for the EET-DESAR project),Decentralised,Multi-country / global,0,1,2,1,0,1,1,6
+S160-C1,S160,Community-owned rural water supplies in Galicia (Spain): supporting role in the groundwater self-management,Not determined,Europe,1,0,0,0,2,2,1,6
+S161-C1,S161,High acceptance of urine source separation in seven European countries: a review,Decentralised,Multi-country / global,1,0,1,1,0,1,1,5
+S162-C1,S162,Rainwater harvesting and greywater recycling as alternative water resources: a survey of public opinion,Decentralised,Europe,1,2,1,0,1,2,1,8
+S163-C1,S163,The perceived barriers to the inclusion of rainwater harvesting systems by UK house building companies,Decentralised,Europe,2,0,1,0,0,2,1,6
+S164-C1,S164,From end-use characterization to decentralized reuse design: Closing the data-to-system gap,Decentralised,Multi-country / global,0,2,1,1,1,2,1,8
+S165-C1,S165,Analysis of Alternatives for Sustainable Stormwater Management in Small Developments of Polish Urban Catchments,Decentralised,Europe,1,0,0,0,0,0,0,1
+S165-C2,S165,Analysis of Alternatives for Sustainable Stormwater Management in Small Developments of Polish Urban Catchments,Decentralised,Europe,1,0,2,0,0,0,1,4
+S166-C1,S166,The environmental impacts of extreme water and wastewater decentralization: a life cycle assessment approach (Supplementary material),Decentralised,Multi-country / global,0,1,1,1,0,0,1,4
+S167-C1,S167,Is it better to remove pharmaceuticals in decentralized or conventional wastewater treatment plants? A life cycle assessment comparison,Decentralised,Europe,1,0,2,0,0,0,0,3
+S167-C2,S167,Is it better to remove pharmaceuticals in decentralized or conventional wastewater treatment plants? A life cycle assessment comparison,Decentralised,Europe,2,0,2,0,0,1,0,5
+S168-C1,S168,Grey water reclamation by decentralized MBR prototype,Decentralised,Europe,1,1,0,0,0,0,0,2
+S169-C1,S169,"An eco-efficiency evaluation of community-scale rainwater and stormwater harvesting in Aarhus, Denmark",Decentralised,Europe,1,0,1,0,0,0,1,3
+S169-C2,S169,"An eco-efficiency evaluation of community-scale rainwater and stormwater harvesting in Aarhus, Denmark",Decentralised,Europe,2,0,1,0,0,0,1,4
+S170-C1,S170,Presence and fate of priority substances in domestic greywater treatment and reuse systems,Decentralised,Europe,0,2,1,0,0,1,0,4
+S171-C1,S171,Acceptance of new sanitation: The role of end-users' pro-environmental personal norms and risk and benefit perceptions,Decentralised,Europe,1,0,2,0,0,1,1,5
+S172-C1,S172,The Alliance of Community-Owned Water Services in Europe: Opportunities and Challenges Based on the Irish Perspective,Not determined,Europe,0,0,0,0,2,2,1,5
+S173-C1,S173,Challenges and opportunities for decentralised water technologies in Scotland,Decentralised,Europe,0,0,0,0,0,2,1,3
+S174-C1,S174,Kleinschalige drinkwaterproductie: wanneer is dat haalbaar? [Small-scale drinking water production: when is it feasible?],Decentralised,Europe,0,0,1,0,0,2,1,4
+S174-C2,S174,Kleinschalige drinkwaterproductie: wanneer is dat haalbaar? [Small-scale drinking water production: when is it feasible?],Decentralised,Europe,0,0,1,0,0,2,1,4
+S174-C3,S174,Kleinschalige drinkwaterproductie: wanneer is dat haalbaar? [Small-scale drinking water production: when is it feasible?],Decentralised,Europe,0,0,1,0,0,2,1,4
+S175-C1,S175,Towards Sustainable Urban Water Management: A Case Study on Rainwater Harvesting in Romania,Decentralised,Europe,0,0,0,0,0,0,0,0
+S176-C1,S176,Wastewater reuse in Europe,Decentralised,Multi-country / global,0,0,1,1,1,2,1,6
+S177-C1,S177,Assessment of Constructed Wetland Systems for Stormwater Pollution Control in Luxembourg: A Water Quality Monitoring Approach in Compliance with Environmental Regulations,Not determined,Europe,2,0,2,0,2,1,0,7
+S177-C2,S177,Assessment of Constructed Wetland Systems for Stormwater Pollution Control in Luxembourg: A Water Quality Monitoring Approach in Compliance with Environmental Regulations,Decentralised,Europe,0,0,1,0,0,1,0,2
+S178-C1,S178,Pharmaceuticals in the aquatic environment: The role of decentralised wastewater treatment in risk management. Case study: Recirculating Biofilter (RBF),Decentralised,North America,2,1,2,0,0,1,0,6
+S179-C1,S179,Combined rainwater and grey water treatment system (Combined automatic system to treat grey water and rainwater),Decentralised,Europe,1,1,1,0,0,0,0,3
+S180-C1,S180,Carbon footprint of drinking water softening as determined by life cycle assessment,Centralised,Europe,2,0,1,0,2,0,1,6
+S180-C2,S180,Carbon footprint of drinking water softening as determined by life cycle assessment,Decentralised,Europe,2,0,1,0,0,0,1,4
+S181-C1,S181,"Life-cycle assessment and life-cycle cost analysis of decentralised rainwater harvesting, greywater recycling and hybrid rainwater-greywater systems",Decentralised,Asia,0,0,1,0,0,0,1,2
+S181-C2,S181,"Life-cycle assessment and life-cycle cost analysis of decentralised rainwater harvesting, greywater recycling and hybrid rainwater-greywater systems",Decentralised,Asia,0,0,1,0,0,0,1,2
+S182-C1,S182,Water and Energy Link in the Cities of the Future - Achieving Net Zero Carbon and Pollution Emissions,Decentralised,Multi-country / global,0,0,1,1,0,0,1,3
+S183-C1,S183,More environmentally friendly vehicle washes: water reclamation,Decentralised,Latin America,1,0,0,0,0,0,0,1
+S184-C1,S184,Towards stormwater reuse risk management plans: Methodology and catchment scale evaluation of QMRA,Not determined,Europe,1,0,0,0,2,2,0,5
+S185-C1,S185,"Environmental assessment of urine, black and grey water separation for resource recovery in a new district compared to centralized wastewater resources recovery plant",Decentralised,Europe,0,0,0,0,0,0,1,1
+S185-C2,S185,"Environmental assessment of urine, black and grey water separation for resource recovery in a new district compared to centralized wastewater resources recovery plant",Decentralised,Europe,0,0,0,0,0,0,1,1
+S185-C3,S185,"Environmental assessment of urine, black and grey water separation for resource recovery in a new district compared to centralized wastewater resources recovery plant",Decentralised,Europe,0,0,0,0,0,0,1,1
+S186-C1,S186,Life-cycle assessment of decentralized solutions for wastewater treatment in small communities,Decentralised,Europe,0,0,1,0,0,0,1,2
+S186-C2,S186,Life-cycle assessment of decentralized solutions for wastewater treatment in small communities,Decentralised,Europe,0,0,1,0,0,0,1,2
+S186-C3,S186,Life-cycle assessment of decentralized solutions for wastewater treatment in small communities,Decentralised,Europe,0,0,1,0,0,0,1,2
+S187-C1,S187,"LëtzREUSE: Decision-Support Tool Integrating Technology Selection, Treatment Performance, and Ecotoxicological Risk for the Reuse of Diverse Urban Water Sources",Centralised,Europe,0,0,0,0,2,2,1,5
+S188-C1,S188,Demo-scale up-flow anaerobic sludge blanket reactor coupled with hybrid constructed wetlands for energy-carbon efficient agricultural wastewater reuse in decentralized scenarios,Decentralised,Europe,0,1,0,0,0,0,0,1
+S188-C2,S188,Demo-scale up-flow anaerobic sludge blanket reactor coupled with hybrid constructed wetlands for energy-carbon efficient agricultural wastewater reuse in decentralized scenarios,Decentralised,Europe,0,1,0,0,0,0,0,1
+S189-C1,S189,Water and energy savings from greywater reuse: a modelling scheme using disaggregated consumption data,Decentralised,Europe,1,0,1,0,0,0,1,3
+S190-C1,S190,Economic and environmental assessment of small and decentralized wastewater treatment systems,Decentralised,Multi-country / global,0,0,0,1,0,0,1,2
+S191-C1,S191,Worldwide replicability of alternative water recovery technologies to close water loops in decentralised populations,Decentralised,Multi-country / global,0,1,1,1,0,1,1,5
+S192-C1,S192,Centralised versus decentralised wastewater systems in an urban context: the sustainability dimension,Decentralised,Oceania,1,0,1,0,0,1,1,4
+S193-C1,S193,The optimal degree of centralisation for wastewater infrastructures. A model-based geospatial economic analysis,Centralised,Europe,2,0,2,0,1,2,1,8
+S193-C2,S193,The optimal degree of centralisation for wastewater infrastructures. A model-based geospatial economic analysis,Decentralised,Europe,2,0,2,0,0,2,1,7
+S193-C3,S193,The optimal degree of centralisation for wastewater infrastructures. A model-based geospatial economic analysis,Centralised,Europe,2,0,2,0,1,2,1,8
+S194-C1,S194,Applying life cycle assessment to assess the environmental performance of decentralised versus centralised wastewater systems,Decentralised,Europe,2,0,2,0,0,0,1,5
+S194-C2,S194,Applying life cycle assessment to assess the environmental performance of decentralised versus centralised wastewater systems,Decentralised,Europe,2,0,2,0,0,0,1,5
+S195-C1,S195,Renegotiating Urban Water,Decentralised,Multi-country / global,0,0,1,1,1,2,1,6
+S196-C1,S196,EU Horizon 2020 Research for A Sustainable Future: INNOQUA - A Nature-Based Sanitation Solution,Not determined,Europe,1,1,1,0,2,1,0,6
+S196-C2,S196,EU Horizon 2020 Research for A Sustainable Future: INNOQUA - A Nature-Based Sanitation Solution,Not determined,Europe,1,1,1,0,2,1,0,6
+S197-C1,S197,Decentralized approaches to wastewater treatment and management: Applicability in developing countries,Decentralised,Multi-country / global,0,0,1,1,0,2,1,5
+S198-C1,S198,Circular water-energy integration in off-grid viticulture: An Ecocanvas approach to resource efficiency,Decentralised,Europe,0,0,1,0,0,0,1,2
+S199-C1,S199,"Decentralized Water Management: Rainwater Harvesting, Greywater Reuse and Green Roofs within the GST4Water Project",Decentralised,Europe,1,0,1,0,0,2,1,5
+S200-C1,S200,Identification of potential sewer mining locations: a Monte-Carlo based approach,Decentralised,Europe,1,2,1,0,0,2,1,7
+S201-C1,S201,"Greywater - Characteristics, Biodegradability and Reuse of some Greywaters",Decentralised,Europe,2,1,0,0,0,2,0,5
+S202-C1,S202,"Integrated, Decentralized Wastewater Management for Resource Recovery in Rural and Peri-Urban Areas",Decentralised,Multi-country / global,0,0,1,1,0,1,1,4
+S203-C1,S203,Increased information on waterborne outbreaks through efficient notification system enforces actions towards safe drinking water,Decentralised,Europe,2,0,1,0,0,2,1,6
+S204-C1,S204,The effects of meteorological conditions and atmospheric pollution on the raw water quality of spring waters used as small potable water supplies,Decentralised,Europe,2,0,0,0,0,2,1,5
+S205-C1,S205,Global and European Water Challenges in the 21st Century,Decentralised,Multi-country / global,2,0,1,1,0,2,1,7
+S206-C1,S206,Controlling Households' Drilling Fever in France: an economic modeling approach,Decentralised,Europe,2,0,1,0,0,2,1,6
+S207-C1,S207,Contrasting environmental drivers of Shiga toxin-producing Escherichia coli (STEC) O157 and O26 serogroups in surface water and private groundwater supplies of a karst agricultural catchment in western Ireland,Decentralised,Europe,2,0,0,0,0,2,1,5
+S208-C1,S208,Drinking Water Quality and Occurrence of Giardia in Finnish Small Groundwater Supplies,Not determined,Europe,2,0,0,0,2,2,1,7
+S209-C1,S209,Pollution of Surface and Ground Water by Sources Related to Agricultural Activities,Decentralised,Europe,0,0,0,0,0,2,1,3
+S210-C1,S210,"Unregulated private wells in the Republic of Ireland: Consumer awareness, source susceptibility and protective actions",Decentralised,Europe,2,0,1,0,0,2,1,6
+S211-C1,S211,Variability in the chemistry of private drinking water supplies and the impact of domestic treatment systems on water quality,Decentralised,Europe,2,0,0,0,0,2,0,4
+S212-C1,S212,Contamination of individual sources of drinking water located in environmentally polluted Central Spiš region (Slovakia),Decentralised,Europe,1,0,0,0,0,2,1,4
+S213-C1,S213,The water springs - sources for water supply and irrigation in the Nistru river basin,Not determined,Europe,2,0,0,0,2,2,1,7
+S214-C1,S214,Risk analysis of water-nitrate methemoglobinemia in the hygienic monitoring system of decentralized water supply sources,Decentralised,Europe,2,0,0,0,0,2,1,5
+S215-C1,S215,"Waterborne outbreaks in the Nordic countries, 1998 to 2012",Decentralised,Multi-country / global,1,0,1,1,1,2,1,7
+S216-C1,S216,"Groundwater Newsletter No. 42 - Microbial pathogens in groundwater (Cryptosporidium in Lough Owel, Mullingar, and related articles)",Decentralised,Europe,1,0,0,0,0,2,1,4
+S217-C1,S217,Multidimensional assessment of urban water security under post-disaster and environmental stress conditions,Centralised,Multi-country / global,2,2,2,1,2,2,1,12
+S218-C1,S218,Contaminated Small Drinking Water Supplies and Risk of Infectious Intestinal Disease: A Prospective Cohort Study,Decentralised,Europe,2,0,0,0,0,2,1,5
+S219-C1,S219,Manganese concentrations in Scottish groundwater,Centralised,Europe,2,0,0,0,1,2,1,6
+S220-C1,S220,Drinking Water Quality Clinics and Outreach in Delaware Focusing on Educating Master Well Owners,Decentralised,North America,2,0,0,0,0,2,1,5
+S221-C1,S221,Private drinking water supplies: challenges for public health,Decentralised,North America,2,0,1,0,0,2,1,6
+S222-C1,S222,The effects of natural processes on the distribution of contaminants in the collection and storage systems of small rural water supplies,Decentralised,Europe,2,0,0,0,0,2,1,5
+S223-C1,S223,Springs of Poland - save for the future (Źródła Polski - zachować dla przyszłości),Centralised,Europe,2,2,1,0,1,2,1,9
+S224-C1,S224,Social knowledge and the construction of drinking water preference,Decentralised,Latin America,2,0,1,0,0,2,1,6
+S225-C1,S225,Individualized water source as an indicator of attitudes about water management and conservation in humid regions,Decentralised,North America,2,0,2,0,0,2,1,7
+S226-C1,S226,Investigating public perceptions and knowledge translation priorities to improve water safety for residents with private water supplies: a cross-sectional study in Newfoundland and Labrador,Decentralised,North America,1,0,1,0,0,2,1,5
+S227-C1,S227,Quantitative analysis of microbial contamination in private drinking water supply systems,Decentralised,North America,2,0,0,0,0,2,1,5
+S228-C1,S228,"Evaluation of water situation and development of drinking water management plan for Aba City, Southeast Nigeria",Decentralised,Sub-Saharan Africa,1,0,0,0,0,2,1,4
+S229-C1,S229,Factors influencing perceptions of private water quality in North America: a systematic review,Decentralised,Multi-country / global,2,0,1,1,0,2,1,7
+S230-C1,S230,Design implications of the distribution of pollutants in collection and storage systems used in small rural water supplies,Decentralised,Europe,2,0,1,0,0,2,1,6
+S231-C1,S231,Associations between fecal indicator bacteria prevalence and demographic data in private water supplies in Virginia,Decentralised,North America,2,0,0,0,0,2,1,5
+S232-C1,S232,Domestic Wells - Introduction and Overview,Decentralised,Multi-country / global,2,0,1,1,0,2,1,7
+S233-C1,S233,Manganese in Private Drinking Water Systems: A Statewide Assessment of Virginia,Decentralised,North America,2,0,0,0,0,2,1,5
+S234-C1,S234,"Tapwater Exposures, Effects Potential, and Residential Risk Management in Northern Plains Nations",Decentralised,North America,1,0,0,0,0,2,1,4
+S235-C1,S235,"Review: Epidemiological evidence of groundwater contribution to global enteric disease, 1948-2015",Decentralised,Multi-country / global,2,0,2,1,1,2,1,9
+S236-C1,S236,An evaluation of water treatment technologies for sustainable rural communities,Not determined,Europe,1,0,1,0,2,2,1,7
+S237-C1,S237,Groundwater as a Source of Drinking Water in Southeast Asia and the Pacific: A Multi-Country Review of Current Reliance and Resource Concerns,Decentralised,Multi-country / global,1,0,1,1,0,2,1,6
+S238-C1,S238,Manganese and redox-active contaminant cycling in groundwater: Hydrobiogeochemical controls and implications for drinking water quality [Cycle du manganèse et des contaminants redox-actifs dans les eaux souterraines],Decentralised,North America,1,0,0,0,0,2,1,4
+S239-C1,S239,"Point of Use Household Drinking Water Filtration: A Practical, Effective Solution for Providing Sustained Access to Safe Drinking Water in the Developing World",Decentralised,Multi-country / global,1,0,1,1,0,2,1,6
+S240-C1,S240,Circular Water Economy in the EU: Findings from Demonstrator Projects,Decentralised,Europe,0,0,1,0,1,1,1,4
+S240-C2,S240,Circular Water Economy in the EU: Findings from Demonstrator Projects,Centralised,Europe,0,0,1,0,1,1,1,4
+S240-C3,S240,Circular Water Economy in the EU: Findings from Demonstrator Projects,Not determined,Europe,0,0,1,0,2,1,1,5
+S240-C4,S240,Circular Water Economy in the EU: Findings from Demonstrator Projects,Decentralised,Europe,1,0,1,0,0,2,1,5
+S240-C5,S240,Circular Water Economy in the EU: Findings from Demonstrator Projects,Centralised,Europe,0,0,1,0,2,1,1,5
+S240-C6,S240,Circular Water Economy in the EU: Findings from Demonstrator Projects,Not determined,Europe,0,0,1,0,2,2,1,6
+S240-C7,S240,Circular Water Economy in the EU: Findings from Demonstrator Projects,Decentralised,Europe,1,0,1,0,1,2,1,6
+S241-C1,S241,Water safety plan enhancements with improved drinking water quality detection techniques,Not determined,Multi-country / global,1,0,0,1,2,2,0,6
+S242-C1,S242,Drinking water quality and the geospatial distribution of notified gastro-intestinal infections,Not determined,Europe,2,0,0,0,2,2,1,7
+S243-C1,S243,"Small community water services in Central and Eastern European Countries - situation, challenges, needs and developments",Not determined,Multi-country / global,1,0,1,1,2,2,1,8
+S244-C1,S244,Microbiological safety of water supplies,Not determined,Europe,0,0,0,0,2,2,1,5
+S245-C1,S245,Taking policy action to improve small-scale water supply and sanitation systems: Tools and good practices from the pan-European region,Decentralised,Multi-country / global,2,0,1,1,0,2,1,7
+S246-C1,S246,"Small water supplies in Nordic countries: climate change effects, risks and contingency planning",Not determined,Multi-country / global,1,0,1,1,2,2,1,8
+S247-C1,S247,Managed aquifer recharge in community water supply: the Finnish experience and some international comparisons,Not determined,Europe,0,0,1,0,2,2,1,6
+S248-C1,S248,Assessment of leakage management in small water supplies using performance indicators,Not determined,Europe,1,0,0,0,2,2,0,5
+S249-C1,S249,Microbial Contamination of Groundwater at Small Community Water Supplies in Finland,Not determined,Europe,2,0,0,0,2,2,1,7
+S250-C1,S250,Pathways to sustainability: A fuzzy-set qualitative comparative analysis of rural water supply programs,Decentralised,Multi-country / global,2,0,1,1,0,2,1,7
+S251-C1,S251,"Development of Joint Rural Water Services in Finland, 1872-2022",Not determined,Europe,2,0,1,0,2,2,1,8
+S252-C1,S252,Financing capital maintenance of rural water supply systems: current practices and future options,Decentralised,Multi-country / global,2,0,1,1,0,2,1,7
+S253-C1,S253,"Subregional workshop on improving small-scale water supplies for better health in European Union countries: Meeting report, 18-20 June 2018, Dessau, Germany",Decentralised,Multi-country / global,2,0,0,1,0,2,1,6
+S254-C1,S254,"Motivation, robustness and benefits of water commons: Insights from small drinking water supply systems",Not determined,Europe,0,0,1,0,2,2,1,6
+S254-C2,S254,"Motivation, robustness and benefits of water commons: Insights from small drinking water supply systems",Not determined,Europe,1,0,1,0,2,2,1,7
+S255-C1,S255,Sustainable groundwater management in rural communities in developed countries: some thoughts and outlook,Not determined,Multi-country / global,2,2,2,1,2,2,1,12
+S256-C1,S256,Technical and economic impact of water reuse as an integrated water resource management measure in rural water supply systems,Decentralised,Europe,0,0,0,0,0,1,1,2
+S257-C1,S257,Risk assessment in drinking water supplies of Sweden and Latvia: An overview within the Water Safety Plan framework,Not determined,Multi-country / global,1,0,1,1,2,2,1,8
+S258-C1,S258,Quality of drinking water in rural areas: problems of legal environment,Decentralised,Europe,2,0,0,0,0,2,1,5
+S259-C1,S259,"The Development of a Sustainable Operation Model for Small Non-Community Drinking Water Systems in Ontario, Canada",Decentralised,North America,0,0,1,0,0,2,1,4
+S260-C1,S260,A methodology to assess vulnerability in small communities drinking water systems,Decentralised,Latin America,2,0,0,0,0,2,1,5
+S261-C1,S261,Associations between Perceptions of Drinking Water Service Delivery and Measured Drinking Water Quality in Rural Alabama,Decentralised,North America,2,0,0,0,0,2,1,5
+S262-C1,S262,"Rural Water Supply Management and Sustainability: The Case of Adama Area, Ethiopia",Decentralised,Sub-Saharan Africa,2,0,1,0,0,2,1,6
+S263-C1,S263,Decentralized systems for potable water and the potential of membrane technology,Decentralised,Multi-country / global,1,1,1,1,1,2,1,8
+S264-C1,S264,"Determinants of household participation in rural water supply delivery in West Mamprusi District, Northern Region",Decentralised,Sub-Saharan Africa,2,0,2,0,0,2,1,7
+S265-C1,S265,Drinking water governance for whom? An institutional analysis of rural drinking water systems in New Mexico,Not determined,North America,2,0,1,0,2,2,1,8
+S266-C1,S266,"Overview on Management Patterns in Community, Private and Hybrid Management in Rural Water Supply",Not determined,Multi-country / global,2,2,2,1,2,2,1,12
+S267-C1,S267,Operation of gravity-driven ultrafiltration prototype for decentralised water supply,Decentralised,Sub-Saharan Africa,2,1,0,0,0,0,0,3
+S268-C1,S268,Assessing the Impact of a Risk-Based Intervention on Piped Water Quality in Rural Communities: The Case of Mid-Western Nepal,Decentralised,Asia,0,0,0,0,0,2,1,3
+S269-C1,S269,Strategies for Achieving Sustainability of Water Supply Systems in Rural Environments with Community Management in Brazil,Not determined,Latin America,2,0,1,0,2,2,1,8
+S270-C1,S270,Network Governance at the Margin of the State: Rural Drinking Water Communities in Chile,Not determined,Latin America,2,0,1,0,2,2,1,8
+S271-C1,S271,Assessment of Sustainability of Community Water Supply Projects in Kandy District,Not determined,Asia,2,0,2,0,2,2,1,9
+S272-C1,S272,"A simple chemical free arsenic removal method for community water supply - A case study from West Bengal, India",Not determined,Asia,2,0,0,0,2,2,1,7
+S273-C1,S273,The Free Rider Problem in Community-Based Rural Water Supply: A Game Theoretic Analysis,Not determined,Sub-Saharan Africa,2,2,2,0,2,2,1,11
+S274-C1,S274,Borehole rehabilitation for sustainable rural water supply: a case study of the Bole Water System in Ghana,Not determined,Sub-Saharan Africa,2,0,2,0,2,2,1,9
+S275-C1,S275,For better or worse: the influence of conflict-driven decentralization on the resilience of urban water supply infrastructure in the Middle East,Decentralised,Multi-country / global,1,0,2,1,0,2,1,7
+S276-C1,S276,Single infrastructure utility provision to households: Technological feasibility study,Decentralised,Europe,2,2,2,0,1,2,1,10
+S277-C1,S277,Adapting to extreme events: small drinking water system manager perspectives on the 2012-2016 California Drought,Not determined,North America,1,0,1,0,2,2,1,7
+S278-C1,S278,A field guide to improving small drinking-water supplies: water safety planning for rural communities (2nd edition),Decentralised,Multi-country / global,1,2,1,1,0,2,1,8
+S279-C1,S279,Energy intensity of decentralised water supply systems utilised in addressing water shortages,Decentralised,Oceania,1,0,1,0,0,0,1,3
+S280-C1,S280,An assessment of the costs and benefits of interventions aimed at improving rural community water supplies in developed countries,Not determined,Multi-country / global,2,2,2,1,2,2,1,12
+S281-C1,S281,Guide for Organising Handpump Maintenance Systems,Not determined,Multi-country / global,2,0,2,1,2,2,1,10
+S282-C1,S282,"Policies, practices and outcomes of demand oriented community water supply in Ghana: The National Community Water and Sanitation Programme 1994-2004",Not determined,Sub-Saharan Africa,2,0,1,0,2,2,1,8
+S283-C1,S283,The impacts of rural small-community water supply interventions in rural South Africa,Not determined,Sub-Saharan Africa,2,0,0,0,2,2,1,7
+S284-C1,S284,Capacity Development for Improved Water Management,Not determined,Multi-country / global,2,2,2,1,2,2,1,12
+S285-C1,S285,Increasingly frequent extreme weather events urge the development of point-of-use water treatment systems,Decentralised,Multi-country / global,2,2,2,1,1,2,1,11
+S286-C1,S286,Analysis of renewal investment needs of the urban water cycle in Spain,Centralised,Europe,2,0,1,0,1,2,1,7
+S287-C1,S287,Statistical modelling of French drinking water pipe inventory at national level using demographic and geographical information,Centralised,Europe,2,0,1,0,1,2,1,7
+S288-C1,S288,Issues associated with drinking water supply in cities [Les enjeux de l'alimentation en eau potable des villes] - Introduction,Not determined,Multi-country / global,2,2,2,1,2,2,1,12
+S289-C1,S289,A strategic approach for Water Safety Plans implementation in Portugal,Not determined,Europe,2,0,1,0,2,2,1,8
+S290-C1,S290,Public health without water? Emergency water supply and minimum supply standards of hospitals in high-income countries using the example of Germany and Austria,Decentralised,Multi-country / global,2,2,1,1,0,2,1,9
+S291-C1,S291,Ecosystem services valuation for environmental risk and damage assessment (Report summary),Not determined,Europe,2,2,1,0,2,2,1,10
+S292-C1,S292,"Creating circular, efficient and symbiotic cities: And why higher education should contribute to create the solutions that are required",Centralised,Europe,2,2,2,0,2,2,1,11
+S293-C1,S293,"Vers des regional communities des services d'eau ? Entre trajectoires nationales et principes européens (France, Italie, Roumanie) [Towards regional communities of water services? Between national trajectories and European principles]",Centralised,Multi-country / global,2,0,1,1,2,2,1,9
+S294-C1,S294,Groundwater use and policy in community water supply in Finland,Not determined,Europe,2,0,1,0,2,2,1,8
+S295-C1,S295,Towards resilient water supply in centralized control and decentralized execution mode,Centralised,Europe,2,2,2,0,2,2,1,11
+S296-C1,S296,A New Concept of Crisis Water Management in Urban Areas Based on the Risk Maps of Lack of Water Supply in Response to European Law,Centralised,Europe,2,1,1,0,1,2,1,8
+S297-C1,S297,Assessing relations between water supply and demand in the Odra and Morava river basins,Centralised,Europe,1,0,1,0,1,2,1,6
+S298-C1,S298,"Water Utility Benchmarking: Measurement, Methodologies, and Performance Incentives",Not determined,Multi-country / global,2,2,2,1,2,2,1,12
+S299-C1,S299,"Water Management in a Changing Environment: Strategies against Water Scarcity in the Alps - Project Outcomes and Recommendations (Alp-Water-Scarce, Oct. 2008 - Oct. 2011)",Not determined,Multi-country / global,1,0,1,1,2,2,1,8
+S300-C1,S300,Water Supply for Rural Areas and Small Communities,Not determined,Multi-country / global,0,0,1,1,2,2,1,7
+S301-C1,S301,Localizing the strategy for achieving rural water supply and sanitation in Nigeria,Not determined,Sub-Saharan Africa,2,2,1,0,2,2,1,10
+S302-C1,S302,Role of Budget Support in the Development Aid Regime - Is Country-system-based Aid Really Better than Project-based Aid? Evidence from Rural Water Supply Management in Uganda,Decentralised,Sub-Saharan Africa,2,0,1,0,1,2,1,7
+S303-C1,S303,Modelling of a roof runoff harvesting system: The use of rainwater for toilet flushing,Decentralised,Europe,2,0,1,0,0,1,1,5
+S304-C1,S304,Rainwater harvesting: An investigation into the potential for rainwater harvesting in Bradford,Decentralised,Europe,2,2,1,0,0,1,1,7
+S305-C1,S305,Rainwater Harvesting Typologies for UK Houses: A Multi Criteria Analysis of System Configurations,Decentralised,Europe,2,0,1,0,0,2,1,6
+S306-C1,S306,Physicochemical and microbiological quality of water from a pilot domestic rainwater harvesting facility in Ireland,Decentralised,Europe,2,0,0,0,0,2,1,5
+S307-C1,S307,Sustainable Water Supply in Ireland (Seed Fund Report 2004: Sustainable Water Resources & Supply in Ireland),Not determined,Europe,2,0,1,0,2,2,1,8
+S308-C1,S308,Water Savings and Rainwater Harvesting - Pilot Project in Ireland,Decentralised,Europe,1,0,1,0,0,1,1,4
+S308-C2,S308,Water Savings and Rainwater Harvesting - Pilot Project in Ireland,Decentralised,Europe,2,0,1,0,0,1,1,5
+S309-C1,S309,A Reliability Analysis of a Rainfall Harvesting System in Southern Italy,Decentralised,Europe,2,2,1,0,0,2,1,8
+S310-C1,S310,Performance based evaluation of rainwater harvesting system in public buildings,Decentralised,Europe,2,2,1,0,0,2,1,8
+S311-C1,S311,Assessing the potential of rainwater harvesting system at the Middle East Technical University - Northern Cyprus Campus,Not determined,Europe,1,2,2,0,2,2,1,10
+S312-C1,S312,The Potential of RainWater Harvesting Systems in Europe - Current State of Art and Future Perspectives,Decentralised,Multi-country / global,2,0,1,1,0,2,1,7
+S313-C1,S313,Evaluation of rainwater harvesting in Portugal: Application to single-family residences,Decentralised,Europe,2,2,1,0,0,2,1,8
+S314-C1,S314,Evaluation of a household rooftop rainwater harvesting system in France: qualitative and quantitative monitoring of water used for authorised applications - First results,Decentralised,Europe,2,0,0,0,0,2,1,5
+S315-C1,S315,Dynamic water resource management for achieving self-sufficiency of cities of tomorrow,Centralised,Europe,0,2,1,0,1,1,1,6
+S316-C1,S316,Roof selection for rainwater harvesting: Quantity and quality assessments in Spain,Decentralised,Europe,2,0,1,0,0,2,1,6
+S317-C1,S317,"Rainwater Harvesting, a Solution to Reduce Drinking Water Consumption for Buildings",Decentralised,North America,2,2,2,0,1,2,1,10
+S318-C1,S318,"Analysis of profitability of rainwater harvesting, gray water recycling and drain water heat recovery systems",Decentralised,Europe,0,0,1,0,0,0,1,2
+S319-C1,S319,Storage capacity of rain tanks optimized for the local climate in two metropolitan areas of Slovakia,Decentralised,Europe,2,2,2,0,0,2,1,9
+S320-C1,S320,Cost-efficiency of rainwater harvesting strategies in dense Mediterranean neighbourhoods,Not determined,Europe,2,2,1,0,2,2,1,10
+S321-C1,S321,Environmental analysis of a domestic rainwater harvesting system: A case study in France,Decentralised,Europe,2,0,1,0,0,1,1,5
+S322-C1,S322,Centralized or Decentralized Rainwater Harvesting Systems: A Case Study,Decentralised,Europe,1,2,1,0,0,2,1,7
+S323-C1,S323,Stochastic end-use modelling of greywater reuse and rainwater harvesting systems in buildings,Decentralised,Europe,1,2,1,0,0,0,1,5
+S324-C1,S324,An Analysis of the Effectiveness of Two Rainwater Harvesting Systems Located in Central Eastern Europe,Decentralised,Europe,2,2,1,0,0,2,1,8
+S324-C2,S324,An Analysis of the Effectiveness of Two Rainwater Harvesting Systems Located in Central Eastern Europe,Decentralised,Europe,2,2,1,0,0,2,1,8
+S325-C1,S325,"Raindrops keep falling on my roof: imaginaries, infrastructures and institutions shaping rainwater harvesting in Berlin",Decentralised,Europe,1,0,1,0,0,2,1,5
+S326-C1,S326,Roofwater Harvesting: A Handbook for Practitioners,Decentralised,Multi-country / global,2,0,1,1,0,2,1,7
+S327-C1,S327,Rooftop rainwater harvesting a solution to water scarcity: A review,Decentralised,Multi-country / global,1,0,2,1,0,2,1,7
+S328-C1,S328,Rainwater harvesting systems for agricultural water security: a systematic review of productivity and resilience,Not determined,Multi-country / global,2,0,2,1,2,2,1,10
+S329-C1,S329,Impact of Hybrid Water Supply on the Centralised Water System,Centralised,Oceania,1,2,2,0,1,2,1,9
+S330-C1,S330,Rain water not in sewers but in the garden - the study case of the Netherlands and Polish experience,Not determined,Multi-country / global,1,0,1,1,2,2,1,8
+S331-C1,S331,Quantitative potential for rainwater use [Kvantitativt potentiale for anvendelse af regnvand],Centralised,Europe,1,2,1,0,1,2,1,8
+S332-C1,S332,Assessment of Rainwater Harvesting Potential from Roof Catchments through Clustering Analysis,Centralised,Europe,2,2,1,0,1,2,1,9
+S333-C1,S333,Assessment of Rainwater Quality Regarding Its Use in the Roztocze National Park (Poland) - Case Study,Decentralised,Europe,1,0,0,0,0,2,1,4
+S334-C1,S334,Rainwater Harvesting - Case Study: FCT/UNL Campus,Not determined,Europe,1,2,1,0,2,2,1,9
+S335-C1,S335,Rainwater Harvesting: Trade-offs between Urban Pluvial Flood Risk Alleviation and Mains Water Savings,Decentralised,Europe,1,2,1,0,0,2,1,7
+S336-C1,S336,Prioritizing Urban Water Loss Prevention Strategies Using a Multi-Criteria Decision-Making Framework: A Case Study of Istanbul,Centralised,Middle East & North Africa,2,2,2,0,2,2,1,11
+S337-C1,S337,A Review of Rainwater Harvesting in the UK,Decentralised,Europe,2,0,1,0,0,2,1,6
+S338-C1,S338,Rainwater Harvesting for Non-potable Use and Evidence of Risk Posed to Human Health,Decentralised,North America,1,2,1,0,0,2,1,7
+S339-C1,S339,A New Methodology for Evaluating Potential for Potable Water Savings (PPWS) by Using Rainwater Harvesting at the Urban Level: The Case of the Municipality of Colombes (Paris Region),Centralised,Europe,2,2,1,0,1,2,1,9
+S340-C1,S340,Circular economy of water: Rainwater harvesting (RWH) and reuse solutions,Decentralised,Europe,1,0,0,0,0,2,1,4
+S341-C1,S341,Extending Natural Limits to Address Water Scarcity? The Role of Non-Conventional Water Fluxes in Climate Change Adaptation Capacity: A Review,Not determined,Europe,0,0,1,0,2,2,1,6
+S342-C1,S342,"Rainwater Tank Systems for Urban Water Supply: Design, Yield, Energy, Health Risks, Economics and Social Perceptions",Decentralised,Oceania,1,0,1,0,0,2,1,5
+S343-C1,S343,Micro-credit and Rainwater Harvesting,Decentralised,Asia,1,0,2,0,0,2,1,6
+S344-C1,S344,Alternative Water Supply Systems,Decentralised,Multi-country / global,0,0,1,1,0,2,1,5
+S345-C1,S345,Modelling and sustainable management of rainwater harvesting in urban systems,Decentralised,Multi-country / global,1,2,2,1,0,2,1,9
+S346-C1,S346,Understanding governance in the implementation of rainwater systems in the Amazon - Belem,Not determined,Latin America,2,0,2,0,2,2,1,9
+S347-C1,S347,Communal rainwater tank systems design and economies of scale,Centralised,Oceania,2,2,2,0,1,2,1,10
+S348-C1,S348,A mixed methods study to evaluate participatory mapping for rural water safety planning in western Kenya,Not determined,Sub-Saharan Africa,1,0,1,0,2,2,1,7
+S349-C1,S349,"On-site Assessment of Environmental and Sanitary Qualities of Rainwater Harvesting System (RWH) in a Rural Community in Benin City, Nigeria",Decentralised,Sub-Saharan Africa,1,0,2,0,0,2,1,6
+S350-C1,S350,Development and Simulation of Decentralised Water and Energy Supply Concepts - Case Study of Rainwater Harvesting at the Angkor Centre for Conservation of Biodiversity in Cambodia,Decentralised,Asia,2,2,2,0,0,1,1,8
+S351-C1,S351,"Towards a New Era of Rainwater Utilization: Implementation Status, Barriers and Prospects of Decentralized Rainwater Harvesting Systems in China",Decentralised,Asia,1,0,1,0,0,2,1,5
+S352-C1,S352,"Urban rainwater harvesting systems: research, implementation and future perspectives",Decentralised,Multi-country / global,2,0,1,1,0,2,1,7
+S353-C1,S353,Energy intensity of rainwater harvesting systems: A review,Decentralised,Multi-country / global,2,0,2,1,0,0,1,6
+S354-C1,S354,Monitoring and validation of decentralised water and wastewater systems for increased uptake,Decentralised,Oceania,1,0,1,0,0,2,1,5
+S355-C1,S355,Integrated systems for rainwater harvesting and greywater reuse: a systematic review of urban water management strategies,Decentralised,Multi-country / global,1,0,2,1,0,2,1,7
+S356-C1,S356,Decentralised Environmental Technology Adoption: The Household Experience with Rainwater Harvesting,Decentralised,Oceania,1,0,1,0,0,2,1,5
+S357-C1,S357,Revisiting Rainwater Harvesting: A Systematic Review of Management Practices in Malaysia Using PRISMA,Decentralised,Asia,1,0,1,0,0,2,1,5
+S358-C1,S358,Domesticating Infrastructure: Mumbai's middle class housing and rainwater harvesting,Decentralised,Asia,2,0,1,0,0,2,1,6
+S359-C1,S359,Rainwater management in urban areas in Poland: literature review,Decentralised,Europe,2,0,2,0,0,2,1,7
+S360-C1,S360,"Water retention in urban areas in the Danube Region: Study on facts, activities, measures and their financial assessment",Decentralised,Multi-country / global,1,0,2,1,0,2,1,7
+S361-C1,S361,Environmental Impacts of Rainwater Harvesting Systems in Urban Areas Applying Life Cycle Assessment - LCA,Decentralised,Latin America,2,2,2,0,0,2,1,9
+S362-C1,S362,Rainwater harvesting in urban areas of developed countries. The state of the art (1980-2017),Decentralised,Multi-country / global,2,0,2,1,0,2,1,8
+S363-C1,S363,Recent Advances in Modelling and Implementation of Rainwater Harvesting Systems towards Sustainable Development,Decentralised,Multi-country / global,2,0,2,1,0,2,1,8
+S364-C1,S364,Rainfall in Bangladesh: Is Rainwater Harvesting a Sustainable Approach for Governing Rainwater?,Decentralised,Asia,1,0,2,0,0,2,1,6
+S365-C1,S365,Comprehensive Environmental Assessment of Rainwater Harvesting Systems: A Literature Review,Decentralised,Multi-country / global,2,0,2,1,0,2,1,8
+S366-C1,S366,An Integrated Planning Framework for Urban Stormwater Management: A One Water Approach,Not determined,North America,2,2,1,0,2,2,1,10
+S367-C1,S367,"Remuneration of Rain Water Harvesting in Shekahwati Region, Rajasthan",Decentralised,Asia,2,2,2,0,0,2,1,9
+S368-C1,S368,Rainwater Harvesting and Treatment: State of the Art and Perspectives,Decentralised,Multi-country / global,1,0,2,1,0,2,1,7
+S369-C1,S369,Empirical model simulating rainwater harvesting system in tropical area,Decentralised,Asia,1,0,2,0,0,2,1,6
+S370-C1,S370,"Stormwater Harvesting from Roof Catchments: A Review of Design, Efficiency, and Sustainability",Decentralised,Multi-country / global,1,0,2,1,0,2,1,7
+S371-C1,S371,"Assessing green building practices: A case study of Ozoro, Delta State, Nigeria",Decentralised,Sub-Saharan Africa,2,0,2,0,0,2,1,7
+S372-C1,S372,Autonomous desalination for improving resilience and sustainability of water management in North Cyprus,Not determined,Europe,2,0,1,0,2,1,1,7
+S373-C1,S373,Brackish Desalination and Denitrification for Sustainable and Renewable Irrigation: Desirows Life European Project,Decentralised,Europe,0,0,1,0,1,0,1,3
+S374-C1,S374,A small PV-driven reverse osmosis desalination plant on the island of Gran Canaria,Not determined,Europe,2,1,1,0,2,1,1,8
+S375-C1,S375,Desalination using renewable energy sources on the arid islands of South Aegean Sea,Not determined,Europe,2,0,1,0,2,1,1,7
+S376-C1,S376,Drinking water supply by reverse osmosis plants: three years of experience at El Prat de Llobregat Municipality,Centralised,Europe,0,0,0,0,2,0,1,3
+S377-C1,S377,La dessalinització d'aigües salobroses i aigua de mar per a incrementar els recursos hídrics. Avantatges i inconvenients d'utilitzar aigües dessalinitzades [Desalination of brackish and sea water to increase water resources],Centralised,Europe,1,0,2,0,2,2,1,8
+S378-C1,S378,Design of a Reverse Osmosis Desalination Plant Powered by Renewables for a Small Mediterranean Island,Not determined,Europe,2,0,1,0,2,1,1,7
+S379-C1,S379,"Impact of Air Temperature Variation on a Wind-Driven Desalination System with Pumped-Hydro Storage: A Case Study of the Regional Unit of Rethymno, Crete, Greece",Centralised,Europe,1,0,1,0,2,1,1,6
+S380-C1,S380,Comparative analysis of economic and institutional aspects of desalination for agriculture in the Sultanate of Oman and Spain,Decentralised,Middle East & North Africa,1,0,1,0,1,2,1,6
+S381-C1,S381,Renewable Energy Desalination for Island Communities: Status and Future Prospects in Greece,Not determined,Europe,2,2,1,0,2,1,1,9
+S382-C1,S382,Integration of hybrid power (wind-photovoltaic-diesel-battery) and seawater reverse osmosis systems for small-scale desalination applications,Decentralised,Middle East & North Africa,2,0,1,0,1,1,1,6
+S383-C1,S383,Sea-Water Desalination for Load Levelling of Gen-Sets in Small Off-Grid Islands,Decentralised,Europe,2,0,1,0,1,0,1,5
+S384-C1,S384,"Modelling, Simulation and Advanced Control of Small-Scale Reverse Osmosis Desalination Plants",Decentralised,Europe,2,1,1,0,1,1,1,7
+S385-C1,S385,Preliminary assessment of wave energy use in an off-grid minor island desalination plant,Decentralised,Europe,2,0,1,0,1,1,1,6
+S386-C1,S386,"Management of desalinated seawater, wastewater and reclaimed water in insular and geographically isolated areas using optimisation techniques",Centralised,Europe,1,2,1,0,2,2,1,9
+S387-C1,S387,"Resource recovery from desalination, the case of small islands",Not determined,Europe,0,0,1,0,2,1,1,5
+S388-C1,S388,Main Technical and Economic Guidelines to Implement Wind/Solar-Powered Reverse-Osmosis Desalination Systems,Not determined,Europe,2,0,1,0,2,0,1,6
+S389-C1,S389,Renewable energy desalination: performance analysis and operating data of existing RES desalination plants,Not determined,Multi-country / global,1,1,1,1,2,1,1,8
+S390-C1,S390,Uninterrupted eight-year operation of the autonomous solar photovoltaic reverse osmosis system in Ksar Ghilène (Tunisia),Decentralised,Middle East & North Africa,0,0,0,0,1,0,1,2
+S391-C1,S391,Plantas autônomas de osmose reversa como solução hídrica: um panorama científico e tecnológico global [Autonomous reverse osmosis plants as a water solution: a global scientific and technological overview],Not determined,Multi-country / global,2,2,1,1,2,2,1,11
+S392-C1,S392,A Road Map for Small-Scale Desalination: An overview of existing and emerging technology solutions for cost-efficient and low-energy desalination in South and Southeast Asia,Decentralised,Multi-country / global,1,1,1,1,1,2,1,8
+S393-C1,S393,"Socio-Technical and Economic Analysis of Small Scale Reverse Osmosis Desalination in Coastal Bangladesh: Insights from Field Audits, Water Quality Assessment, and Behavioral Modeling",Decentralised,Asia,1,0,0,0,1,0,0,2
+S394-C1,S394,Small-Scale Solar-Powered Desalination Plants: A Sustainable Alternative Water-Energy Nexus to Obtain Water for Chile's Coastal Areas,Decentralised,Latin America,2,0,1,0,1,1,1,6
+S395-C1,S395,Field survey for assessing seawater reverse osmosis (SWRO) applications on very small islands in Indonesia,Decentralised,Asia,2,0,1,0,1,2,1,7
+S396-C1,S396,Global water partnerships for people or performance? Increased access to safe water and the improvement of (sub-)urban water services in Vietnam: strengthening local capacity through global water operators' partnerships,Centralised,Asia,1,0,1,0,2,2,1,7
+S397-C1,S397,Seawater reverse osmosis desalination plant at community-scale: Role of an innovative pretreatment on process performances and intensification,Not determined,Europe,1,1,1,0,2,0,1,6
+S398-C1,S398,Clean Water from Clean Energy: Decentralised Drinking Water Production Using Wind Energy Powered Electrodialysis,Decentralised,Multi-country / global,2,2,1,1,1,0,1,8
+S399-C1,S399,Membranes and renewable energy - a new era of sustainable development for developing countries,Decentralised,Multi-country / global,2,1,1,1,1,1,1,8
+S400-C1,S400,Interactive website with systems analysis environment for prefeasibility studies of small scale water and power production units integrating renewable energy,Decentralised,Middle East & North Africa,2,0,1,0,1,1,1,6
+S401-C1,S401,Wave-Powered and Zero-Discharging Membrane-Distillation Desalination System: Conceptual Design and Analysis,Decentralised,North America,2,2,1,0,1,1,1,8
+S402-C1,S402,Desalination by using alternative energy: Review and state-of-the-art,Decentralised,Multi-country / global,2,2,1,1,1,1,1,9
+S403-C1,S403,Geospatial Multi-Criteria Approach for Ranking Suitable Shallow Aquifers for the Implementation of an On-Farm Solar-PV Desalination System for Sustainable Agriculture,Decentralised,Middle East & North Africa,1,2,1,0,1,2,1,8
+S404-C1,S404,"Integrated UF-SWRO desalination for coastal clean water supply: design and performance in East Nusa Tenggara, Indonesia",Decentralised,Asia,2,0,1,0,1,0,1,5
+S405-C1,S405,Comparison of Pilot-Scale Capacitive Deionization (MCDI) and Low-Pressure Reverse Osmosis (LPRO) for PV-Powered Brackish Water Desalination in Morocco for Irrigation of Argan Trees,Not determined,Middle East & North Africa,1,1,1,0,2,1,1,7
+S406-C1,S406,Solar Powered Reverse Osmosis Desalination for Remote Communities,Not determined,Oceania,2,1,1,0,2,1,1,8
+S407-C1,S407,"CCD Series No-10: small compact BWRO closed-circuit desalination (CCD) units of high-recovery, low-energy and reduced fouling for supplied water upgrade to industry, irrigation, domestic, and medical applications",Decentralised,Middle East & North Africa,1,0,1,0,1,0,1,4
+S408-C1,S408,A feasibility study of a small-scale photovoltaic-powered reverse osmosis desalination plant for potable water and salt production in Madura Island: A techno-economic evaluation,Decentralised,Asia,1,0,1,0,1,0,1,4
+S409-C1,S409,Valorization of Reverse Osmosis Brines in Small Islands,Centralised,Latin America,0,0,1,0,2,1,1,5
+S410-C1,S410,Sustainable Water Resources Management and Energy Production in Small Mediterranean Islands,Not determined,Europe,2,0,1,0,2,1,1,7
+S411-C1,S411,Small scale desalination pilots powered by renewable energy sources: case studies,Decentralised,Middle East & North Africa,0,1,1,0,1,1,1,5
+S412-C1,S412,"Evaluation of The Drinking Water Management Program Using Seawater Reverse Osmosis Technology on Penyengat Island, 2022-2025",Decentralised,Asia,2,0,1,0,1,2,1,7
+S413-C1,S413,Contribuição para o estudo de sistemas de tratamento de água a adoptar em zonas economicamente desfavorecidas [Contribution to the study of water treatment systems for economically disadvantaged areas],Decentralised,Sub-Saharan Africa,2,0,1,0,1,2,1,7
+S414-C1,S414,WaterSmart Farms - Desalination: Inventory and Analysis,Decentralised,Oceania,1,0,1,0,1,2,1,6
+S415-C1,S415,Is Small Scale Desalination Coupled with Renewable Energy a Cost-Effective Solution?,Decentralised,Multi-country / global,2,0,1,1,1,1,1,7
+S416-C1,S416,Solar-Powered Desalination: A case study from Botswana,Decentralised,Sub-Saharan Africa,1,1,1,0,1,1,1,6
+S417-C1,S417,Membrane Distillation for the Removal of Fluoride and Pesticides in Remote Areas in India,Decentralised,Oceania,1,1,1,0,1,2,0,6
+S418-C1,S418,Social aspects of a solar-powered desalination unit for remote Australian communities,Decentralised,Oceania,1,1,1,0,1,1,1,6
+S419-C1,S419,Solar Desalination by Humidification-Dehumidification: A Review,Decentralised,Multi-country / global,2,2,1,1,1,1,1,9
+S420-C1,S420,Seawater desalination in micro grids: an integrated planning approach,Decentralised,Latin America,2,0,1,0,1,1,1,6
+S421-C1,S421,The feasibility of desalination technologies to reduce water scarcity in Europe,Centralised,Multi-country / global,2,0,2,1,2,2,1,10
+S422-C1,S422,La producción de agua desalinizada en las regiones de Murcia y Valencia. Balance de un recurso alternativo con luces y sombras [Desalinated water production in Murcia and Valencia],Centralised,Europe,1,0,1,0,2,2,1,7
+S423-C1,S423,Sustainable Water Management in the European Islands,Not determined,Multi-country / global,0,0,1,1,2,2,1,7
+S424-C1,S424,"A Review of Desalination Potential in Greek Islands Using Renewable Energy Sources, a Life Cycle Assessment of Different Units",Not determined,Europe,2,2,1,0,2,1,1,9
+S425-C1,S425,Sustainable Zero Liquid Discharge for Desalination and Denitrification Processes: Desirows Life European Project,Not determined,Europe,0,0,1,0,2,0,1,4
+S426-C1,S426,Evaluating Environmental Requirements for the Management of Brine Discharges in Spain,Centralised,Europe,2,0,1,0,2,2,1,8
+S427-C1,S427,"Evaluation of the five years operating data of a RO brackish water desalination plant in Las Palmas, Canary Islands, Spain: a historic case",Not determined,Europe,1,0,1,0,2,2,1,7
+S428-C1,S428,Minimizing the Environmental Impact of Sea Brine Disposal by Coupling Desalination Plants with Solar Saltworks: A Case Study for Greece,Not determined,Europe,1,2,1,0,2,1,1,8
+S429-C1,S429,Techno-economic assessment and feasibility study of a zero liquid discharge (ZLD) desalination hybrid system in the Eastern Mediterranean,Centralised,Europe,1,0,1,0,2,0,1,5
+S430-C1,S430,From Spain's hydro-deadlock to the desalination fix,Centralised,Europe,2,0,2,0,2,2,1,9
+S431-C1,S431,Promotion of renewable energy sources for water production through desalination,Decentralised,Multi-country / global,2,0,1,1,1,1,1,7
+S432-C1,S432,Environmental research on brine discharge optimization: A case study approach,Centralised,Europe,1,0,1,0,2,2,1,7
+S433-C1,S433,Roadmap for the development of desalination powered by renewable energy,Decentralised,Multi-country / global,1,1,1,1,1,1,1,7
+S434-C1,S434,"Recursos de agua no convencionales en España: Estado de la cuestión, 2010 [Non-conventional water resources in Spain: state of the art, 2010]",Centralised,Europe,1,0,1,0,2,2,1,7
+S435-C1,S435,SWRO Brine Characterisation and Critical Analysis of Its Industrial Valorisation: A Case Study in the Canary Islands (Spain),Not determined,Europe,0,0,2,0,2,1,1,6
+S436-C1,S436,Desalination and water security in Southeastern Spain,Centralised,Europe,0,0,1,0,2,2,1,6
+S437-C1,S437,"Desalination in Spain. Past, present and future",Centralised,Europe,1,0,2,0,2,2,1,8
+S438-C1,S438,Small scale desalination technologies: A comprehensive review,Decentralised,Multi-country / global,1,2,1,1,1,1,1,8
+S439-C1,S439,An overview of wind energy-status 2002,Not determined,Multi-country / global,2,2,2,1,2,1,1,11
+S440-C1,S440,Sustainable management of brine effluent from desalination plants: the SOL-BRINE system,Not determined,Europe,1,1,1,0,2,0,1,6
+S441-C1,S441,Sustainable Water Generation on a Mediterranean Island in Greece,Centralised,Europe,1,0,1,0,2,1,1,6
+S442-C1,S442,Desalination for a Circular Water Economy - Supplementary Information,Centralised,North America,2,0,1,0,2,2,1,8
+S443-C1,S443,Design of an Autonomous Desalination Unit [Návrh autonomní odsolovací jednotky],Decentralised,Europe,2,0,1,0,1,0,1,5
+S444-C1,S444,Evaluation of a Brackish Water Desalination Pilot System Using Solar Energy,Not determined,Latin America,1,1,1,0,2,1,1,7
+S445-C1,S445,"Review: Brine Solution: Current Status, Future Management and Technology Development",Centralised,Multi-country / global,1,2,1,1,2,1,1,9
+S446-C1,S446,WaterSmart Farms - Desalination: Best Practice Study on Desalination in Agriculture,Decentralised,Oceania,1,0,1,0,1,2,1,6
+S447-C1,S447,Opportunities for Renewable Energy Technologies in Water Supply in Developing Country Villages,Decentralised,Multi-country / global,2,2,1,1,1,1,1,9
+S448-C1,S448,A Review of the Solar Energy Driven HDH and Solar Still Desalination Technologies,Decentralised,Middle East & North Africa,2,2,1,0,1,1,1,8

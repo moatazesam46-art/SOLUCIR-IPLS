@@ -1,0 +1,20 @@
+IPL,Region,Operational status,TRL,CAPEX reported,OPEX reported,Energy data reported,BOD/COD removal (%),TSS removal (%),TN removal (%),TP removal (%),Specific energy (kWh/m³),W: Municipal wastewater,W: Greywater,W: Blackwater,W: Industrial wastewater,W: Rainwater / stormwater,W: Seawater / brackish,S: Building / household,S: District / neighbourhood,S: Industrial site,S: Pilot (scale not specified),U: Toilet flushing,U: Irrigation / agriculture,U: Industrial use,U: Potable use,B: Governance / policy,B: Cost / economics,B: Social acceptance,B: Technical,B: Staff,B: Climate change,O: Clogging/fouling,O: Equipment/automation failure,O: Power/connectivity,O: Water quality,O: Seasonal load variation
+IPL1,Europe,In operation,6,1,0,1,55,100,58,,3.9,1,0,0,0,0,0,0,1,0,0,0,1,1,0,0,1,1,0,0,0,,,,,
+IPL2,Europe,In operation,6,1,0,0,,100,8,58,,0,1,1,0,0,0,1,0,0,0,,,,,1,0,0,0,0,0,0,0,0,1,1
+IPL4,Europe,In operation,8,1,0,1,98,94,,,0.35,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,,,,,
+IPL5,Europe,In operation,7,1,1,1,95.8,99.2,77.8,41,0.276768241543193,1,0,0,0,0,0,0,1,0,0,0,1,0,0,1,0,0,0,0,0,1,1,0,0,1
+IPL6,Europe,In operation,7,1,1,1,96,98,24,28,0.980060375940858,1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,1,0,0,,,,,
+IPL7,Europe,In operation,7,1,1,0,,,,,,0,0,0,0,1,0,0,0,0,0,1,1,0,0,0,0,0,1,0,1,,,,,
+IPL8,Europe,In operation,7,1,0,1,,,68,,,0,0,0,0,1,0,1,0,0,0,1,1,0,0,0,0,0,1,0,1,0,0,1,0,0
+IPL9,Europe,In operation,6,1,1,1,,,,,12.6353790613718,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,1,0,1,0,0
+IPL10,Europe,In operation,7,1,1,1,95,97,93,94,15.3846153846154,0,1,1,0,1,0,0,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+IPL11,Europe,In operation,9,1,0,0,97,,,99,,0,0,1,0,0,0,0,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+IPL12,Europe,In operation,9,1,0,1,,,,,14,0,1,0,0,0,0,1,0,0,0,1,0,0,0,1,0,1,0,0,0,,,,,
+IPL13,Europe,In operation,9,0,0,0,97,99,75,80,,0,1,1,0,0,0,0,1,0,0,1,1,1,0,1,1,1,0,0,0,,,,,
+IPL14,Europe,In operation,9,1,0,0,,,,,,0,0,0,0,1,0,0,1,0,0,1,1,0,0,1,1,0,0,0,0,,,,,
+IPL15,Europe,In operation,8,0,0,0,95,99,50,90,,0,1,1,0,0,0,1,0,0,0,1,1,0,0,1,0,0,1,0,0,1,1,0,0,0
+IPL16,Europe,Pilot / demonstration,7,0,0,0,,,,,,0,1,1,0,1,0,0,1,0,0,1,0,0,0,1,1,0,0,1,0,1,1,0,0,0
+IPL17,Europe,Under construction,6,1,0,0,,,,,,0,1,0,0,1,0,0,1,0,0,1,0,0,0,1,1,0,0,0,0,,,,,
+IPL18,Europe,Pilot / demonstration,7,1,1,1,100,100,,,2.11066927592955,0,0,0,1,0,0,0,1,1,0,0,0,1,0,1,0,1,0,0,0,1,0,0,1,0
+IPL19,Europe,In operation,7,1,1,0,,,,,,0,0,0,0,1,0,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+IPL24,Europe,Pilot / demonstration,9,1,1,1,53,68,,,0.02,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,1,0,0,0,,,,,

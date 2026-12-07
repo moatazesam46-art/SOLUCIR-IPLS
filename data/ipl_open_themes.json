@@ -1,0 +1,1160 @@
+{
+ "Q.29": {
+  "name": "Redundancy in the design (pumps, lines)",
+  "themes": [
+   "Parallel treatment lines",
+   "Backup pumps",
+   "Bypass / sewer fallback",
+   "Drinking water backup",
+   "Multiple storage / sources",
+   "No redundancy"
+  ],
+  "codes": {
+   "1": [
+    "Parallel treatment lines"
+   ],
+   "2": [
+    "No redundancy"
+   ],
+   "4": [
+    "No redundancy"
+   ],
+   "6": [
+    "Parallel treatment lines",
+    "Bypass / sewer fallback"
+   ],
+   "7": [
+    "Multiple storage / sources",
+    "Bypass / sewer fallback"
+   ],
+   "8": [
+    "Multiple storage / sources"
+   ],
+   "9": [
+    "Parallel treatment lines"
+   ],
+   "11": [
+    "Backup pumps",
+    "Bypass / sewer fallback"
+   ],
+   "12": [
+    "Drinking water backup"
+   ],
+   "14": [
+    "Backup pumps",
+    "Drinking water backup"
+   ],
+   "15": [
+    "No redundancy",
+    "Bypass / sewer fallback"
+   ],
+   "18": [
+    "Parallel treatment lines",
+    "Bypass / sewer fallback"
+   ],
+   "24": [
+    "Parallel treatment lines",
+    "Bypass / sewer fallback"
+   ],
+   "5": [
+    "Backup pumps"
+   ],
+   "10": [
+    "Bypass / sewer fallback"
+   ],
+   "16": [
+    "Multiple storage / sources",
+    "Drinking water backup"
+   ],
+   "17": [
+    "Backup pumps",
+    "Drinking water backup",
+    "Bypass / sewer fallback"
+   ],
+   "19": [
+    "No redundancy"
+   ]
+  },
+  "analysis": "Most plants have some redundancy (15 of the 18 that answered), but it is simple: the most common measure is a fallback to the sewer (8 plants), followed by parallel treatment lines (IPL6, IPL9, IPL18, IPL24) and backup pumps (e.g. two extraction pumps at IPL5). IPL9 is the clearest case, with 80 parallel solar units. Three plants have no redundancy (IPL2, IPL4, IPL19). Building and district systems (IPL12, IPL14, IPL16, IPL17) rely on a drinking water backup instead of a second treatment line.",
+  "module": 2
+ },
+ "Q.30": {
+  "name": "Optimisation tools and control processes",
+  "themes": [
+   "Automation (PLC/SCADA)",
+   "Online monitoring",
+   "Operational testing / modelling",
+   "None reported",
+   "Digital twin / remote control"
+  ],
+  "codes": {
+   "1": [
+    "None reported"
+   ],
+   "2": [
+    "Automation (PLC/SCADA)",
+    "Online monitoring"
+   ],
+   "4": [
+    "None reported"
+   ],
+   "6": [
+    "Operational testing / modelling",
+    "Automation (PLC/SCADA)"
+   ],
+   "7": [
+    "Automation (PLC/SCADA)"
+   ],
+   "8": [
+    "Automation (PLC/SCADA)",
+    "Operational testing / modelling"
+   ],
+   "9": [
+    "Automation (PLC/SCADA)",
+    "Online monitoring"
+   ],
+   "11": [
+    "Automation (PLC/SCADA)",
+    "Online monitoring"
+   ],
+   "12": [
+    "Automation (PLC/SCADA)",
+    "Online monitoring"
+   ],
+   "14": [
+    "None reported"
+   ],
+   "15": [
+    "None reported"
+   ],
+   "18": [
+    "Automation (PLC/SCADA)",
+    "Online monitoring"
+   ],
+   "24": [
+    "Online monitoring",
+    "Operational testing / modelling"
+   ],
+   "5": [
+    "Automation (PLC/SCADA)",
+    "Online monitoring",
+    "Digital twin / remote control"
+   ],
+   "10": [
+    "Automation (PLC/SCADA)",
+    "Online monitoring"
+   ],
+   "16": [
+    "Automation (PLC/SCADA)",
+    "Online monitoring"
+   ],
+   "17": [
+    "Automation (PLC/SCADA)"
+   ],
+   "19": [
+    "None reported"
+   ]
+  },
+  "analysis": "Basic automation is common: 12 plants use PLC/SCADA control and 9 have online sensors (e.g. chlorine dosing every 5 minutes at IPL2, sensor-based intake control at IPL16, SCADA dashboard at IPL18). Only IPL5 is linked to a digital twin (Attica Digital Twin) for remote monitoring, and only IPL6, IPL8 and IPL24 report structured testing or modelling. No plant uses machine learning. IPL16 notes that strict automation can be hard to override manually. Five plants report no tool at all.",
+  "module": 2
+ },
+ "Q.30a": {
+  "name": "Technical limitations and possible solutions",
+  "themes": [
+   "Clogging / fouling",
+   "Water quality",
+   "Maintenance need"
+  ],
+  "codes": {
+   "4": [
+    "Clogging / fouling",
+    "Water quality"
+   ],
+   "24": [
+    "Maintenance need"
+   ]
+  },
+  "analysis": "Only 2 of 19 plants answered. IPL4 reports clogging of the filter medium and limited nutrient removal, solved by resting or replacing the beds; IPL24 reports that settled sludge must be removed after long shut-downs. The low response means this question cannot be generalised.",
+  "module": 2
+ },
+ "Q.31": {
+  "name": "Restrictions on sharing IPL data",
+  "themes": [
+   "No restriction",
+   "NDA needed",
+   "Third-party owner",
+   "Confidential",
+   "To be confirmed"
+  ],
+  "codes": {
+   "1": [
+    "NDA needed"
+   ],
+   "2": [
+    "No restriction"
+   ],
+   "4": [
+    "NDA needed"
+   ],
+   "8": [
+    "To be confirmed"
+   ],
+   "9": [
+    "To be confirmed"
+   ],
+   "11": [
+    "No restriction",
+    "To be confirmed"
+   ],
+   "12": [
+    "Third-party owner"
+   ],
+   "13": [
+    "Third-party owner"
+   ],
+   "14": [
+    "Third-party owner"
+   ],
+   "15": [
+    "No restriction"
+   ],
+   "18": [
+    "Confidential"
+   ],
+   "24": [
+    "NDA needed"
+   ],
+   "5": [
+    "No restriction"
+   ],
+   "10": [
+    "To be confirmed"
+   ],
+   "16": [
+    "No restriction"
+   ],
+   "17": [
+    "No restriction"
+   ],
+   "19": [
+    "No restriction"
+   ]
+  },
+  "analysis": "Data access is a real limit for the digital tools. 7 plants report no restriction (IPL2, IPL5, IPL11, IPL15, IPL16, IPL17, IPL19). Three Spanish plants (IPL1, IPL4, IPL24) need an NDA, three German plants depend on an owner outside SOLUCIR (IPL12, IPL13, IPL14), IPL18 data are confidential and access must still be confirmed for 4 plants (IPL8, IPL9, IPL10, IPL11). For the Dutch plants (IPL16, IPL17) the restriction is legal (reuse and infiltration rules), not on data.",
+  "module": 2
+ },
+ "Q.33": {
+  "name": "Handling of waste streams",
+  "themes": [
+   "Sent to sewer / WWTP",
+   "Sent off-site",
+   "Composted / reused",
+   "Brine handling",
+   "Periodic cleaning residues",
+   "No waste stream"
+  ],
+  "codes": {
+   "2": [
+    "Sent to sewer / WWTP"
+   ],
+   "6": [
+    "Composted / reused"
+   ],
+   "7": [
+    "Periodic cleaning residues"
+   ],
+   "8": [
+    "No waste stream",
+    "Periodic cleaning residues"
+   ],
+   "9": [
+    "Brine handling"
+   ],
+   "11": [
+    "No waste stream",
+    "Periodic cleaning residues"
+   ],
+   "12": [
+    "Sent to sewer / WWTP"
+   ],
+   "13": [
+    "Sent to sewer / WWTP"
+   ],
+   "14": [
+    "No waste stream"
+   ],
+   "15": [
+    "Sent to sewer / WWTP"
+   ],
+   "18": [
+    "Brine handling",
+    "Sent off-site"
+   ],
+   "5": [
+    "Sent to sewer / WWTP"
+   ],
+   "10": [
+    "Composted / reused"
+   ],
+   "16": [
+    "Sent to sewer / WWTP"
+   ],
+   "17": [
+    "Sent to sewer / WWTP"
+   ],
+   "19": [
+    "No waste stream"
+   ]
+  },
+  "analysis": "The most common route is the existing sewer or WWTP (7 plants), e.g. MBR sludge returned to the sewer at IPL5 and NF concentrate sent to the WWTP at IPL17, so many plants still depend on centralised infrastructure for their residues. Rainwater and nature-based plants produce almost no waste (IPL7, IPL8, IPL11, IPL14, IPL19). Only IPL6 and IPL10 close the loop for solids (sludge and faeces composted), while IPL9 and IPL18 recover part of the brine.",
+  "module": 3
+ },
+ "Q.38a": {
+  "name": "Standards the recovered resource is checked against",
+  "themes": [
+   "EU Regulation 2020/741",
+   "National reuse law",
+   "Drinking Water Directive",
+   "Technical standards / guidelines",
+   "Other EU directive"
+  ],
+  "codes": {
+   "1": [
+    "National reuse law"
+   ],
+   "2": [
+    "National reuse law",
+    "EU Regulation 2020/741"
+   ],
+   "4": [
+    "Other EU directive"
+   ],
+   "6": [
+    "EU Regulation 2020/741",
+    "National reuse law"
+   ],
+   "7": [
+    "Technical standards / guidelines"
+   ],
+   "8": [
+    "Technical standards / guidelines",
+    "National reuse law",
+    "Drinking Water Directive"
+   ],
+   "9": [
+    "Drinking Water Directive",
+    "National reuse law",
+    "Technical standards / guidelines"
+   ],
+   "11": [
+    "EU Regulation 2020/741"
+   ],
+   "12": [
+    "Other EU directive"
+   ],
+   "13": [
+    "Technical standards / guidelines"
+   ],
+   "14": [
+    "National reuse law"
+   ],
+   "18": [
+    "National reuse law"
+   ],
+   "24": [
+    "EU Regulation 2020/741"
+   ],
+   "5": [
+    "National reuse law"
+   ],
+   "10": [
+    "EU Regulation 2020/741",
+    "National reuse law",
+    "Technical standards / guidelines"
+   ],
+   "16": [
+    "Drinking Water Directive"
+   ],
+   "17": [
+    "National reuse law"
+   ],
+   "19": [
+    "Technical standards / guidelines"
+   ]
+  },
+  "analysis": "National laws are the most cited reference (10 plants, e.g. Spanish RD 1620/2007, Greek JMD 145116/2011 at IPL5 and IPL10, French decree at IPL18, Dutch Bkl at IPL17), followed by technical standards and guidelines (6, e.g. FAO, DWA-M 277, NF EN 16941-1 for rainwater at IPL19) and EU Regulation 2020/741 (5). Meeting a standard is not enough: IPL2 and IPL11 met the quality classes but did not obtain the reuse permit, and at IPL16 purified rainwater reaches drinking-water quality but Dutch law does not accept rainwater as a drinking-water source.",
+  "module": 3
+ },
+ "Q.56c": {
+  "name": "Changes in how the community uses resources",
+  "themes": [
+   "Yes",
+   "No"
+  ],
+  "codes": {
+   "1": [
+    "No"
+   ],
+   "2": [
+    "Yes"
+   ],
+   "4": [
+    "No"
+   ],
+   "8": [
+    "Yes"
+   ],
+   "11": [
+    "Not known"
+   ],
+   "12": [
+    "Yes"
+   ],
+   "13": [
+    "Not known"
+   ],
+   "14": [
+    "No"
+   ],
+   "15": [
+    "No"
+   ],
+   "18": [
+    "No"
+   ],
+   "24": [
+    "No"
+   ],
+   "5": [
+    "No"
+   ],
+   "10": [
+    "Yes"
+   ],
+   "16": [
+    "No"
+   ],
+   "19": [
+    "Yes"
+   ]
+  },
+  "analysis": "A change in behaviour is seen at 5 plants and not at 8. Examples: residents copied the rainwater system at IPL8, local restaurants started giving food residues for composting at IPL10, and employees use the renatured outdoor space more at IPL19. Where the user does not see the system (IPL4, IPL24 inside a WWTP), no change is expected.",
+  "module": 4
+ },
+ "Q.57": {
+  "name": "Most common concern of the local community",
+  "themes": [
+   "Water quality / safety",
+   "Cost / economics",
+   "Social acceptance",
+   "Governance / policy",
+   "Odour / nuisance",
+   "Technology reliability",
+   "Information about the project",
+   "None documented"
+  ],
+  "codes": {
+   "1": [
+    "Cost / economics",
+    "Social acceptance"
+   ],
+   "2": [
+    "Governance / policy"
+   ],
+   "4": [
+    "None documented",
+    "Odour / nuisance"
+   ],
+   "8": [
+    "Information about the project",
+    "Cost / economics",
+    "Water quality / safety"
+   ],
+   "11": [
+    "Odour / nuisance",
+    "Water quality / safety"
+   ],
+   "15": [
+    "Technology reliability",
+    "Social acceptance"
+   ],
+   "24": [
+    "None documented",
+    "Water quality / safety"
+   ],
+   "5": [
+    "None documented"
+   ],
+   "10": [
+    "Information about the project"
+   ],
+   "16": [
+    "Odour / nuisance",
+    "Technology reliability"
+   ],
+   "19": [
+    "Odour / nuisance"
+   ]
+  },
+  "analysis": "Odour and nuisance is the most frequent concern (4 plants: odour at IPL11, noise and smell of vacuum toilets at IPL16, mosquitoes at IPL19), followed by water quality and safety (3). Reliability of vacuum toilets is asked at IPL15 and IPL16. At IPL11 the first worries disappeared once the plant ran without odour. For 11 of 19 plants no concern is documented or no data are given, so this topic is poorly monitored.",
+  "module": 4
+ },
+ "Q.58": {
+  "name": "Most significant non-technical barriers",
+  "themes": [
+   "Governance / policy",
+   "Cost / economics",
+   "Staff",
+   "Technical",
+   "Social acceptance",
+   "Climate change",
+   "None reported"
+  ],
+  "codes": {
+   "1": [
+    "Cost / economics",
+    "Social acceptance"
+   ],
+   "2": [
+    "Governance / policy"
+   ],
+   "4": [
+    "None reported"
+   ],
+   "6": [
+    "Governance / policy",
+    "Technical"
+   ],
+   "7": [
+    "Climate change",
+    "Technical"
+   ],
+   "8": [
+    "Technical",
+    "Climate change"
+   ],
+   "9": [
+    "Technical"
+   ],
+   "11": [
+    "Governance / policy"
+   ],
+   "12": [
+    "Governance / policy",
+    "Social acceptance"
+   ],
+   "13": [
+    "Governance / policy",
+    "Social acceptance",
+    "Cost / economics"
+   ],
+   "14": [
+    "Cost / economics",
+    "Governance / policy"
+   ],
+   "15": [
+    "Technical",
+    "Governance / policy"
+   ],
+   "18": [
+    "Governance / policy",
+    "Social acceptance"
+   ],
+   "24": [
+    "Social acceptance",
+    "Cost / economics"
+   ],
+   "5": [
+    "Governance / policy"
+   ],
+   "10": [
+    "Governance / policy"
+   ],
+   "16": [
+    "Governance / policy",
+    "Cost / economics",
+    "Staff"
+   ],
+   "17": [
+    "Governance / policy",
+    "Cost / economics"
+   ],
+   "19": [
+    "Technical"
+   ]
+  },
+  "analysis": "Governance / policy is the main barrier (12 of 19 plants): long permits (about one year at IPL5, including archaeological permits; IPL6), reuse permits not granted (IPL2, IPL11), legal limits on rainwater as drinking water (IPL10, IPL16) and unclear rules or cost-sharing between partners (IPL13, IPL17, IPL18). Cost (6), technical issues (6) and social acceptance (5) follow; only IPL16 mentions staff (personnel turnover). This matches the report, where regulation is the main obstacle to decentralised reuse.",
+  "module": 5
+ },
+ "Q.58a": {
+  "name": "Extreme climate events that interrupted the plant",
+  "themes": [
+   "No event",
+   "Drought / heat",
+   "Heavy rain / storms",
+   "Flood prevented"
+  ],
+  "codes": {
+   "1": [
+    "No event"
+   ],
+   "2": [
+    "Drought / heat"
+   ],
+   "4": [
+    "No event"
+   ],
+   "6": [
+    "Heavy rain / storms"
+   ],
+   "7": [
+    "Drought / heat",
+    "Heavy rain / storms"
+   ],
+   "8": [
+    "No event",
+    "Flood prevented"
+   ],
+   "9": [
+    "Drought / heat"
+   ],
+   "11": [
+    "No event"
+   ],
+   "14": [
+    "No event"
+   ],
+   "15": [
+    "No event"
+   ],
+   "18": [
+    "Drought / heat"
+   ],
+   "24": [
+    "No event"
+   ],
+   "5": [
+    "Heavy rain / storms"
+   ],
+   "10": [
+    "No event"
+   ],
+   "16": [
+    "No event"
+   ],
+   "17": [
+    "No event"
+   ],
+   "19": [
+    "No event"
+   ]
+  },
+  "analysis": "No plant reports a catastrophic interruption; 11 report no event. Heat and drought affected 4 plants (membrane temperature limits at IPL18, crop stress at IPL7 and IPL9). Heavy rain and storms caused power cuts on Lesvos (IPL6) and a planned remote shut-down at IPL5. On the positive side, the bioswale of IPL8 prevented flooding during the heavy rains of 2020-2022.",
+  "module": 5
+ },
+ "Q.58b": {
+  "name": "Community / end-user response",
+  "themes": [
+   "Positive",
+   "Concerns raised",
+   "No concerns"
+  ],
+  "codes": {
+   "1": [
+    "Concerns raised"
+   ],
+   "2": [
+    "No concerns"
+   ],
+   "4": [
+    "Not known"
+   ],
+   "6": [
+    "Positive"
+   ],
+   "7": [
+    "Positive"
+   ],
+   "8": [
+    "Positive",
+    "No concerns"
+   ],
+   "9": [
+    "Positive"
+   ],
+   "11": [
+    "Positive",
+    "Concerns raised"
+   ],
+   "13": [
+    "Positive",
+    "Concerns raised"
+   ],
+   "14": [
+    "Positive"
+   ],
+   "15": [
+    "Positive"
+   ],
+   "18": [
+    "Positive"
+   ],
+   "5": [
+    "Positive"
+   ],
+   "10": [
+    "Positive"
+   ],
+   "16": [
+    "Positive",
+    "Concerns raised"
+   ],
+   "19": [
+    "Concerns raised",
+    "Positive"
+   ]
+  },
+  "analysis": "The response is mostly positive (13 of 15 answers), e.g. open days at IPL7, permaculture courses at IPL10 and residents' pride at IPL5 and IPL16. Concerns appear at the start and are solved with information: odour at IPL11, vacuum toilets at IPL13 and IPL16, brown-tinged rainwater in toilets at IPL19. IPL16 also reports scepticism from operators of centralised networks.",
+  "module": 5
+ },
+ "Q.59": {
+  "name": "Future management and investment",
+  "themes": [
+   "Site operator (in-house)",
+   "Water utility",
+   "Service provider / tech supplier",
+   "Public co-funding",
+   "Pricing / incentives",
+   "Scale-up / simpler design"
+  ],
+  "codes": {
+   "1": [
+    "Pricing / incentives"
+   ],
+   "4": [
+    "Water utility"
+   ],
+   "8": [
+    "Site operator (in-house)"
+   ],
+   "9": [
+    "Site operator (in-house)"
+   ],
+   "11": [
+    "Water utility",
+    "Service provider / tech supplier",
+    "Public co-funding"
+   ],
+   "13": [
+    "Water utility"
+   ],
+   "14": [
+    "Service provider / tech supplier"
+   ],
+   "15": [
+    "Water utility"
+   ],
+   "18": [
+    "Site operator (in-house)"
+   ],
+   "5": [
+    "Site operator (in-house)"
+   ],
+   "10": [
+    "Site operator (in-house)"
+   ],
+   "16": [
+    "Scale-up / simpler design"
+   ]
+  },
+  "analysis": "The site operator itself is the most cited manager (5 plants: IPL5, IPL8, IPL9, IPL10, IPL18), followed by water utilities (4). IPL5 and IPL10 stress training the operators from the start of the project. IPL11 notes that public co-funding is needed for small sites, IPL16 would build larger and simpler (without the vacuum blackwater system), and IPL1 proposes rewards for sustainable water use.",
+  "module": 5
+ },
+ "Q.60": {
+  "name": "Human-related failures",
+  "themes": [
+   "User behaviour",
+   "Installation error",
+   "Control / IT failure",
+   "Operation / maintenance",
+   "No failure"
+  ],
+  "codes": {
+   "2": [
+    "No failure"
+   ],
+   "6": [
+    "Installation error"
+   ],
+   "8": [
+    "Operation / maintenance"
+   ],
+   "9": [
+    "Control / IT failure"
+   ],
+   "11": [
+    "No failure"
+   ],
+   "12": [
+    "No failure"
+   ],
+   "13": [
+    "User behaviour"
+   ],
+   "15": [
+    "User behaviour"
+   ],
+   "18": [
+    "Operation / maintenance"
+   ],
+   "5": [
+    "User behaviour"
+   ],
+   "10": [
+    "Operation / maintenance"
+   ],
+   "16": [
+    "User behaviour",
+    "Installation error"
+   ],
+   "19": [
+    "Installation error"
+   ]
+  },
+  "analysis": "User behaviour is the most frequent human failure (4 plants): wet wipes in vacuum toilets (IPL13, IPL15), wrong items in food grinders (IPL16) and reclaimed water used to wash clothes despite signs (IPL5). Installation errors (3: loose bolts causing a methane leak at IPL6, earthworks of the rain trees at IPL19, missing documentation at IPL16) and operating errors (valve left open at IPL10) follow. Most were fixed with information, training or design changes.",
+  "module": 5
+ },
+ "Q.61": {
+  "name": "Operational problems (last 12 months)",
+  "themes": [
+   "Power/connectivity",
+   "Clogging/fouling",
+   "Equipment/automation failure",
+   "Seasonal load variation",
+   "Water quality",
+   "None reported",
+   "Weather conditions",
+   "Site maintenance"
+  ],
+  "codes": {
+   "2": [
+    "Seasonal load variation",
+    "Water quality"
+   ],
+   "8": [
+    "Power/connectivity"
+   ],
+   "9": [
+    "Power/connectivity",
+    "Clogging/fouling"
+   ],
+   "11": [
+    "None reported"
+   ],
+   "15": [
+    "Equipment/automation failure",
+    "Clogging/fouling"
+   ],
+   "18": [
+    "Water quality",
+    "Clogging/fouling"
+   ],
+   "5": [
+    "Equipment/automation failure",
+    "Clogging/fouling",
+    "Seasonal load variation"
+   ],
+   "10": [
+    "Weather conditions"
+   ],
+   "16": [
+    "Equipment/automation failure",
+    "Clogging/fouling"
+   ],
+   "19": [
+    "Site maintenance"
+   ]
+  },
+  "analysis": "Clogging and fouling is the most frequent problem (5 plants: debris at IPL5, IPL9, IPL15, pipe scaling at IPL16, IPL18), followed by equipment failures (3: UV lamp ageing without alarm at IPL5, vacuum system at IPL15, UASB breakdowns at IPL16) and power cuts on the Greek islands (IPL8, IPL9). Weather limited dew harvesting at IPL10, and maintenance of the green areas is the main task at IPL19. 9 plants did not report this item.",
+  "module": 5
+ },
+ "Q.61a": {
+  "name": "Climate: what is needed to replicate the system elsewhere",
+  "themes": [
+   "Suited to water scarcity",
+   "Temperature sensitive",
+   "Needs regular rainfall",
+   "Needs local adaptation",
+   "Robust / self-regulating"
+  ],
+  "codes": {
+   "2": [
+    "Temperature sensitive",
+    "Needs local adaptation"
+   ],
+   "6": [
+    "Temperature sensitive"
+   ],
+   "8": [
+    "Suited to water scarcity"
+   ],
+   "9": [
+    "Suited to water scarcity"
+   ],
+   "11": [
+    "Needs local adaptation",
+    "Temperature sensitive"
+   ],
+   "13": [
+    "Suited to water scarcity"
+   ],
+   "14": [
+    "Needs regular rainfall"
+   ],
+   "15": [
+    "Suited to water scarcity"
+   ],
+   "18": [
+    "Temperature sensitive",
+    "Needs local adaptation"
+   ],
+   "24": [
+    "Robust / self-regulating"
+   ],
+   "5": [
+    "Needs local adaptation"
+   ],
+   "10": [
+    "Suited to water scarcity"
+   ],
+   "16": [
+    "Temperature sensitive",
+    "Needs regular rainfall"
+   ],
+   "17": [
+    "Needs regular rainfall",
+    "Needs local adaptation"
+   ],
+   "19": [
+    "Needs local adaptation"
+   ]
+  },
+  "analysis": "Plants see two limits for replication: local conditions (6, e.g. IPL5 needs a sewer and green space nearby, IPL17 relies on local rainfall) and temperature (5: biological and membrane steps at IPL2, IPL6, IPL18, helophyte filters at IPL16). Reuse and desalination fit water-scarce areas (5: IPL8, IPL9, IPL10, IPL13, IPL15), while rainwater use needs regular rain (IPL14, IPL16, IPL17).",
+  "module": 5
+ },
+ "Q.61d": {
+  "name": "Involvement of site operators and stakeholders",
+  "themes": [
+   "Low operator effort",
+   "Operator training",
+   "Users involved",
+   "In-house staff",
+   "External partners"
+  ],
+  "codes": {
+   "2": [
+    "Low operator effort"
+   ],
+   "9": [
+    "Low operator effort"
+   ],
+   "11": [
+    "External partners"
+   ],
+   "13": [
+    "Operator training",
+    "Users involved"
+   ],
+   "14": [
+    "Operator training"
+   ],
+   "15": [
+    "Users involved",
+    "External partners"
+   ],
+   "18": [
+    "In-house staff",
+    "External partners"
+   ],
+   "5": [
+    "External partners",
+    "Users involved"
+   ],
+   "10": [
+    "In-house staff",
+    "Users involved"
+   ],
+   "16": [
+    "External partners",
+    "Users involved"
+   ],
+   "17": [
+    "External partners"
+   ],
+   "19": [
+    "External partners"
+   ]
+  },
+  "analysis": "External partners are the most frequent form of involvement (7 plants), with broad consortia of utilities, municipalities, water boards and research institutes at IPL5, IPL16 and IPL17. Users are involved at 5 plants (e.g. residents built the amphitheatre at IPL5, guests take part in farming at IPL10). Simple systems need little operator time (IPL2, IPL9).",
+  "module": 5
+ },
+ "Q.62": {
+  "name": "Measures for technical failure or contamination",
+  "themes": [
+   "Bypass / sewer fallback",
+   "Drinking water backup",
+   "Online alarms",
+   "Isolate a unit",
+   "Storage / tanker backup",
+   "Regular inspection"
+  ],
+  "codes": {
+   "2": [
+    "Online alarms",
+    "Bypass / sewer fallback"
+   ],
+   "4": [
+    "Isolate a unit",
+    "Bypass / sewer fallback"
+   ],
+   "8": [
+    "Isolate a unit"
+   ],
+   "9": [
+    "Isolate a unit",
+    "Bypass / sewer fallback"
+   ],
+   "11": [
+    "Storage / tanker backup",
+    "Isolate a unit"
+   ],
+   "12": [
+    "Drinking water backup"
+   ],
+   "13": [
+    "Drinking water backup",
+    "Bypass / sewer fallback"
+   ],
+   "14": [
+    "Drinking water backup",
+    "Bypass / sewer fallback"
+   ],
+   "15": [
+    "Bypass / sewer fallback"
+   ],
+   "18": [
+    "Bypass / sewer fallback"
+   ],
+   "5": [
+    "Online alarms"
+   ],
+   "10": [
+    "Bypass / sewer fallback",
+    "Isolate a unit"
+   ],
+   "16": [
+    "Drinking water backup"
+   ],
+   "17": [
+    "Drinking water backup",
+    "Bypass / sewer fallback"
+   ],
+   "19": [
+    "Regular inspection"
+   ]
+  },
+  "analysis": "The usual answer to a failure is to send the water back to the sewer or WWTP (9 plants) or to switch to drinking water (5: IPL12, IPL13, IPL14, IPL16, IPL17); 5 plants can isolate a unit (e.g. two wetlands at IPL10). This protects public health, but it also means that decentralised plants rely on centralised networks as a safety net. At IPL5, PLC alarms stop non-compliant water before it reaches the gardens.",
+  "module": 5
+ },
+ "Q.64a": {
+  "name": "Main performance indicator for the challenge",
+  "themes": [
+   "Water availability",
+   "Water quality",
+   "Energy",
+   "Resource recovery shares",
+   "Quality of life"
+  ],
+  "codes": {
+   "2": [
+    "Water availability"
+   ],
+   "8": [
+    "Water availability"
+   ],
+   "9": [
+    "Water availability"
+   ],
+   "11": [
+    "Water quality"
+   ],
+   "13": [
+    "Water availability",
+    "Water quality",
+    "Energy"
+   ],
+   "14": [
+    "Water availability"
+   ],
+   "15": [
+    "Resource recovery shares"
+   ],
+   "18": [
+    "Water availability"
+   ],
+   "10": [
+    "Water availability"
+   ],
+   "17": [
+    "Not known"
+   ],
+   "19": [
+    "Quality of life"
+   ]
+  },
+  "analysis": "Water availability is the main indicator (7 of 10 answers), in line with water scarcity as the main challenge (Q.64). IPL11 uses effluent quality, IPL15 the share of recovered resources and IPL19 the quality of life at work. Alternatives named are mostly RO desalination (IPL8, IPL9, IPL10) and a conventional centralised system (IPL17).",
+  "module": 5
+ },
+ "Q.68a": {
+  "name": "Risk linked to the estimated economic damage",
+  "themes": [
+   "Water scarcity",
+   "Pollution incidents",
+   "Flood risk"
+  ],
+  "codes": {
+   "2": [
+    "Water scarcity"
+   ],
+   "4": [
+    "Pollution incidents"
+   ],
+   "9": [
+    "Water scarcity"
+   ],
+   "11": [
+    "Water scarcity"
+   ],
+   "13": [
+    "Water scarcity"
+   ],
+   "14": [
+    "Water scarcity"
+   ],
+   "18": [
+    "Water scarcity"
+   ],
+   "5": [
+    "Water scarcity"
+   ],
+   "10": [
+    "Pollution incidents"
+   ],
+   "19": [
+    "Flood risk"
+   ]
+  },
+  "analysis": "Water scarcity is the risk behind the economic damage for 7 of 10 plants that answered; pollution incidents for IPL4 and IPL10 and flooding for the stormwater site IPL19. This confirms Q.66, where water scarcity is the main risk reduced by the IPLs.",
+  "module": 6
+ }
+}
