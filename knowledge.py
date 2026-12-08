@@ -60,8 +60,29 @@ CASE_SPEC = [("authors", "Authors", 120), ("year", "Year", 10), ("strand", "Stra
              ("limitations", "Limitations", 500), ("lessons", "Lessons learned", 400), ("doi", "DOI", 80)]
 
 
-def build_lit(data, census=None, method=None, scheme=None):
+def review_docs(rev, typ, asp):
+    if rev is None or rev.empty:
+        return []
     docs = []
+    for _, r in rev.iterrows():
+        t = [f"Year: {val(r['Year'], 10)}", f"Authors: {val(r.get('Authors'), 150)}", f"Journal: {val(r.get('Journal'), 100)}",
+             f"Relevance: {val(r['Relevance'])}", "Typologies: " + "; ".join(r["typologies"]),
+             "Aspects assessed: " + "; ".join(r["aspects"]), "Country: " + ", ".join(r["countries"]),
+             f"DOI: {val(r.get('DOI'), 80)}"]
+        for c in ["System profile", "Treatment trains and critical issues", "Risk / energy / social"]:
+            if val(r.get(c), 400):
+                t.append(f"{c}: {val(r.get(c), 400)}")
+        docs.append((f"WWR-{r['Record_ID']}", f"Wastewater review study: {val(r['Title'], 200)}", "\n".join(x for x in t if not x.endswith(": "))))
+    lines = [f"{x}: {int(rev[x].sum())} studies" for x in typ] + [f"Aspect {a}: {int(rev[a].sum())} of {len(rev)} studies" for a in asp]
+    gaps = [f"{t} × {a}" for t in typ for a in asp if rev[rev[t] == 1][a].sum() == 0]
+    docs.append(("SUMMARY-WWREVIEW", "Wastewater literature review (68 studies, Fedrica): typologies, aspects and gaps",
+                 f"{len(rev)} studies ({(rev['Relevance'] == 'Highly Relevant').sum()} highly relevant). " + "\n".join(lines) +
+                 "\nGaps (no study): " + "; ".join(gaps)))
+    return docs
+
+
+def build_lit(data, census=None, method=None, scheme=None, review=None):
+    docs = review_docs(*review) if review else []
     for _, r in data.iterrows():
         sid, cid = str(r["study_id"]), str(r["case_id"])
         did = cid if cid.startswith(sid) else f"{sid}-{cid}"
@@ -108,7 +129,7 @@ def build_lit(data, census=None, method=None, scheme=None):
     overview = (f"Literature review database of decentralised water systems: {data['study_id'].nunique()} studies, {len(data)} cases. "
                 "Strands (studies): " + ", ".join(f"{k} {v}" for k, v in data.groupby('strand')['study_id'].nunique().items()) +
                 f". Years {int(data['year'].min())}–{int(data['year'].max())}. Identifiers: S### = study, C# = case. "
-                "Tabs: Overview, Strands, Flows, Patterns, Research gaps, Gap map, World map, Plant maps, Official census, "
+                "Separate wastewater literature review of 68 studies (identifiers WWR-...). Tabs: Overview, Strands, Flows, Patterns, Research gaps, Gap map, World map, Plant maps, Official census, Wastewater review (68 studies), "
                 "Technology & TRL, Centralised vs decentralised, IPL comparison, Questions, Methodology, Cases.")
     return Index(docs, overview)
 
@@ -152,6 +173,19 @@ def build_ipl(ipl, qa, themes=None):
                              "; ".join(f"{k} {n} ({', '.join(who[k])})" for k, n in c.most_common()))
         if lines:
             docs.append(("SUMMARY-OPEN", "Themes of the open answers (number of IPLs per theme)", "\n".join(lines)))
+    try:
+        import framework as FW
+        lines = [f"{b['num']} {b['label']}: items {', '.join(b['items'])}; coded from {', '.join(b['code_from'])}; "
+                 f"described by questions {', '.join(b['questions'])}. Characterisation: {b['char']}" for b in FW.FRAMEWORK]
+        lines += [f"Impacts & costs – {l} ({m}): {', '.join(q)}" for l, m, q in FW.CROSSCUT]
+        docs.append(("SUMMARY-FRAMEWORK", "SOLUCIR first-level framework and link with the questionnaire questions",
+                     "\n".join(lines)))
+        for _, r in ipl.iterrows():
+            if "fw_1a" in r:
+                docs.append((f"{r['ipl']} FRAMEWORK", f"{r['ipl']} ({val(r['city'])}) position in the framework",
+                             "\n".join(f"{b['num']} {b['label']}: {', '.join(r[b['key']]) or 'none'}" for b in FW.FRAMEWORK)))
+    except Exception:
+        pass
     docs += challenge_docs()
     overview = ("SOLUCIR Inspirational Pilots (IPLs): 19 pilot plants with a returned questionnaire (all except IPL3 and IPL20–23). "
                 "Questionnaire modules: M1 identification, M2 technical data, M3 circularity, M4 economic & socio-economic, "

@@ -222,3 +222,44 @@ body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--s
 .ai-input{flex:1;padding:10px 12px;border:1px solid #cfd6dd;border-radius:8px;font:inherit}
 .ai-input:focus{outline:2px solid #21A0C3;border-color:transparent}
 .ai-foot{margin-top:8px}
+
+/* ---- wastewater review filters */
+.rv-filters{display:grid;grid-template-columns:1.1fr 1.4fr 1fr;gap:18px 26px}
+.rv-col label,.rv-years label{display:block;font-weight:600;font-size:13px;margin-bottom:6px;color:#1f2933}
+.rv-check label{display:block;font-weight:400 !important;font-size:13px;margin:3px 0;cursor:pointer}
+.rv-years{grid-column:1/-1;padding:0 8px}
+@media (max-width:900px){.rv-filters{grid-template-columns:1fr}}
+
+/* ---- SOLUCIR framework scheme (IPL app) */
+.fw-title{font-size:12.5px;color:#52606d;margin:14px 0 8px;text-align:center}
+.fw-row{display:grid;grid-template-columns:1fr 22px 2.1fr 22px 1.15fr;align-items:stretch;gap:0}
+.fw-col{display:flex;flex-direction:column;gap:10px}
+.fw-colhead{font-family:var(--serif);font-weight:600;text-align:center;font-size:14px;color:#33414e;letter-spacing:.04em}
+.fw-box{border:1.5px dashed;border-radius:10px;padding:8px;display:flex;flex-direction:column;gap:6px;background:#fff}
+.fw-input{border-color:#C0392B;background:#fdf3f2}.fw-treatment{border-color:#1E9E4A;background:#f1faf4}
+.fw-output{border-color:#1F6FB5;background:#f1f6fc}
+.fw-head{display:flex;align-items:center;gap:6px;border:0;background:transparent;cursor:pointer;padding:2px 0;text-align:left;font:inherit}
+.fw-head:hover .fw-q{text-decoration:underline}
+.fw-num{display:inline-flex;align-items:center;justify-content:center;min-width:24px;height:24px;border-radius:50%;border:2px solid currentColor;font-size:11px;font-weight:700}
+.fw-head-input{color:#C0392B}.fw-head-treatment{color:#1E9E4A}.fw-head-output{color:#1F6FB5}
+.fw-lab{font-weight:600;font-size:13px;color:#1f2933;flex:1}
+.fw-q{font-size:11px;color:#7A5DC7;white-space:nowrap}
+.fw-qbtn{border:0;background:transparent;cursor:pointer}
+.fw-items{display:flex;flex-wrap:wrap;gap:5px}
+.fw-items .item{flex:1 1 auto;min-width:0;padding:5px 8px;font-size:12px}
+.fw-digital{border:2px dashed #E3B400;border-radius:12px;padding:10px;background:#fffdf3;display:flex;flex-direction:column;gap:8px}
+.fw-dighead{display:flex;align-items:center;gap:8px;font-family:var(--serif);font-weight:600;color:#9a7a00;font-size:14px;justify-content:center}
+.fw-digitems{justify-content:center}
+.fw-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fw-panel{margin-top:10px}
+.item[class*="item-fw_1"]{color:#a5311f;border-color:#e8b4ad}.item[class*="item-fw_1"].active{background:#C0392B;color:#fff;border-color:#C0392B}
+.item[class*="item-fw_2"]{color:#167a39;border-color:#a9dcb9}.item[class*="item-fw_2"].active{background:#1E9E4A;color:#fff;border-color:#1E9E4A}
+.item.item-fw_3{color:#8a6d00;border-color:#ecd78a}.item.item-fw_3.active{background:#E3B400;color:#fff;border-color:#E3B400}
+.item[class*="item-fw_4"]{color:#1a5d98;border-color:#a9c7e6}.item[class*="item-fw_4"].active{background:#1F6FB5;color:#fff;border-color:#1F6FB5}
+@media (max-width:1000px){.fw-row{grid-template-columns:1fr}.fw-row>.arrow{display:none}.fw-grid{grid-template-columns:1fr}}
+.fw-src{font-size:10.5px;color:#7b8794;margin-top:2px}
+.fw-items .item{flex:1 1 140px;justify-content:space-between;text-align:left}
+.fw-items .item-label{white-space:normal !important;overflow:visible !important;text-overflow:clip !important;line-height:1.2}
+.fw-items .item-count{flex:0 0 auto;margin-left:6px}
+.fw-items .item{padding:6px 34px 6px 8px !important;font-size:12.5px;min-height:34px;flex:1 1 130px;align-items:center;text-align:center}
+.fw-digitems .item{flex:1 1 150px}

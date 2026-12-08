@@ -20,6 +20,9 @@ import ipl_prep as ip  # noqa: E402
 from ipl_prep import SCHEME, MODULES, MISSING  # noqa: E402
 
 IPL, QA, TH = ip.load()
+import framework as FW  # noqa: E402
+IPL = FW.add_columns(IPL, QA)
+FWQ = FW.question_table(QA)
 
 # literature + census (comparison tab); loaded lazily so the IPL app also starts without them
 _LIT = {}
@@ -39,6 +42,7 @@ def lit():
 FILTER_LABEL = {"country": "Country", "scale": "Scale", "source": "Source", "treatment": "Technology", "digital": "Digital",
                 "application": "End use", "crosscut": "Data reported", "status": "Status", "trl_class": "TRL",
                 "climate": "Climate", "org": "Organisation"}
+FILTER_LABEL.update({b["key"]: f"{b['num']} {b['label']}" for b in FW.FRAMEWORK})
 
 
 # ----------------------------------------------------------------------------
@@ -69,16 +73,42 @@ def column(dim):
     ], className="scheme-col")
 
 
+def fw_box(key):
+    b = FW.BOX[key]
+    qs = b["questions"]
+    return html.Div([
+        html.Button([html.Span(b["num"], className="fw-num"), html.Span(b["label"], className="fw-lab"),
+                     html.Span(f"{len(qs)} questions ›", className="fw-q")],
+                    id={"type": "fwhead", "box": key}, n_clicks=0, className=f"fw-head fw-head-{b['group']}",
+                    title="Show the questionnaire questions linked to this step"),
+        html.Div([item(key, v) for v in b["items"]], className="fw-items"),
+    ], className=f"fw-box fw-{b['group']}")
+
+
 scheme = html.Div([
     html.Div([html.Span("Country", className="strand-head")] + [item("country", v) for v in SCHEME["country"]["items"]],
              className="strand-row"),
     html.Div([html.Button("Scale of implementation", className="config-head", id={"type": "nav", "tab": "overview", "src": "scale"},
                           n_clicks=0),
               html.Div([item("scale", v) for v in SCHEME["scale"]["items"]], className="config-items")], className="config-box"),
-    html.Div([column("source"), html.Div("→", className="arrow"), column("treatment"), html.Div("→", className="arrow"),
-              column("digital"), html.Div("→", className="arrow"), column("application")], className="scheme-row"),
-    html.Button("Data reported by the IPLs", className="cc-head", id={"type": "nav", "tab": "evidence", "src": "crosscut"},
-                n_clicks=0),
+    html.Div("SOLUCIR first-level framework · click an item to filter, click a step title to see the questionnaire questions "
+             "that describe it", className="fw-title"),
+    html.Div([
+        html.Div([html.Div("INPUT", className="fw-colhead"), fw_box("fw_1a"), fw_box("fw_1b")], className="fw-col"),
+        html.Div("→", className="arrow"),
+        html.Div([html.Div([html.Span("3", className="fw-num"), "Digitalisation"], className="fw-dighead"),
+                  html.Div([item("fw_3", v) for v in FW.BOX["fw_3"]["items"]] +
+                           [html.Button("9 questions ›", id={"type": "fwhead", "box": "fw_3"}, n_clicks=0,
+                                        className="fw-q fw-qbtn")], className="fw-items fw-digitems"),
+                  html.Div([fw_box("fw_2a"), fw_box("fw_2b"), fw_box("fw_2c"), fw_box("fw_2d")], className="fw-grid")],
+                 className="fw-digital"),
+        html.Div("→", className="arrow"),
+        html.Div([html.Div("OUTPUT", className="fw-colhead"), fw_box("fw_4a"), fw_box("fw_4b"), fw_box("fw_4c")],
+                 className="fw-col"),
+    ], className="fw-row"),
+    html.Div(id="fw-panel", className="fw-panel"),
+    html.Button("Data reported by the IPLs (impacts & costs)", className="cc-head",
+                id={"type": "nav", "tab": "fw", "src": "crosscut"}, n_clicks=0),
     html.Div([item("crosscut", v) for v in SCHEME["crosscut"]["items"]], className="cc-row"),
 ], className="scheme")
 
@@ -96,7 +126,7 @@ controls = html.Div([dd("f-status", "status", "Operational status"), dd("f-trl",
 TABS = [("overview", "Overview"), ("profile", "IPL profile"), ("modules", "Questionnaire modules (M1–M7)"),
         ("tech", "Technologies & maturity"), ("perf", "Performance & costs"), ("social", "Social, governance & risks"),
         ("open", "Open answers (themes)"), ("evidence", "Evidence map"), ("map", "Map"),
-        ("compare", "Comparison with literature"), ("data", "Data & method"), ("ai", "Ask the data (AI)")]
+        ("fw", "Framework & questionnaire"), ("compare", "Comparison with literature"), ("data", "Data & method"), ("ai", "Ask the data (AI)")]
 
 
 def card(title, body, note=None, cls=""):
@@ -118,6 +148,8 @@ QOPTS = [{"label": f"{q} · {t[:90]}", "value": q} for q, t, ty in
 
 
 def tab_content(tab):
+    if tab == "fw":
+        return fw_tab()
     if tab == "ai":
         return AI.layout("ipl")
     if tab == "overview":
@@ -576,6 +608,100 @@ def download(_, *a):
     d = filtered(*a)
     return dcc.send_data_frame(QA[QA["ipl"].isin(d["ipl"])].to_csv, "solucir_ipl_answers.csv", index=False)
 
+
+
+# ---------------------------------------------------------------------------- framework <-> questionnaire
+FW_STEPS = [
+    ("1 · Framework", "The first-level framework (input → water / biomass / device / sludge treatment → digitalisation → "
+                      "water, solid and sludge output) defines the steps of every IPL."),
+    ("2 · Questionnaire design", "Each step of the framework is described by a set of questions (characterisation); the "
+                                 "questions are grouped in the seven modules M1–M7. Impacts and costs of all steps are "
+                                 "asked in M4–M7."),
+    ("3 · Answers", "The IPL leaders answer the questionnaire (pre-filled from the deliverables and validated in interviews); "
+                    "answers are harmonised in one master table."),
+    ("4 · Coding", "The answers of the 'filter' questions are coded into the items of each step (e.g. Q.12 → input type, "
+                   "Q.15 → water treatment, Q.36 → water output)."),
+    ("5 · App", "The coded items become the boxes of the app scheme: clicking a box filters every view; clicking a step "
+                "shows its questions and how many IPLs answered them."),
+]
+
+
+def fw_question_rows(key, ipls):
+    t = FW.question_table(QA, ipls)
+    if key != "all":
+        b = FW.BOX[key]
+        t = t[t["num"] == b["num"]]
+    return t
+
+
+@app.callback(Output("fw-panel", "children"), Input({"type": "fwhead", "box": ALL}, "n_clicks"), *FILTER_INPUTS,
+              prevent_initial_call=True)
+def fw_panel(_n, store, *rest):
+    trig = ctx.triggered_id
+    if not isinstance(trig, dict) or not ctx.triggered[0]["value"]:
+        return no_update
+    b = FW.BOX[trig["box"]]
+    d = filtered(store, *rest)
+    t = fw_question_rows(trig["box"], list(d["ipl"]))
+    counts = d[b["key"]].explode().dropna().value_counts()
+    return html.Div([
+        html.Div([html.B(f"{b['num']} · {b['label']}"), html.Span(f" · {len(d)} IPLs selected", className="note")]),
+        html.P(["Characterisation: ", b["char"]], className="note"),
+        html.P(["Items coded from ", html.B(", ".join(b["code_from"])), ": " +
+                (", ".join(f"{k} ({v})" for k, v in counts.items()) or "none of the selected IPLs")], className="note"),
+        dash_table.DataTable(
+            columns=[{"name": n, "id": c} for c, n in [("qid", "Question"), ("module", "Module"), ("question", "Text"),
+                                                      ("role", "Use in the app"), ("ans", "IPLs answered")]],
+            data=[dict(r, ans=f"{r['answered']} / {r['n']}") for r in t.to_dict("records")],
+            style_cell={"fontFamily": F.FONT, "fontSize": 12, "textAlign": "left", "padding": "5px 8px",
+                        "whiteSpace": "normal", "height": "auto", "maxWidth": 520, "border": "1px solid #e6e9ed"},
+            style_header={"backgroundColor": "#f3f5f7", "fontWeight": 600},
+            style_data_conditional=[{"if": {"filter_query": "{role} contains 'filter'"}, "fontWeight": 600}]),
+    ], className="card")
+
+
+def fw_tab():
+    t = FWQ.copy()
+    t["mod"] = t["module"].astype(str).str[:2]
+    order = [f"{b['num']} {b['label']}" for b in FW.FRAMEWORK] + [f"Impacts & costs · {c[0]}" for c in FW.CROSSCUT]
+    mat = t.pivot_table(index="box", columns="mod", values="qid", aggfunc="count", fill_value=0).reindex(order).fillna(0)
+    mat = mat.reindex(columns=[m for m in ["M1", "M2", "M3", "M4", "M5", "M6", "M7"] if m in mat.columns])
+    import plotly.graph_objects as go
+    fig = go.Figure(go.Heatmap(z=mat.values, x=list(mat.columns), y=list(mat.index), text=mat.values.astype(int),
+                               texttemplate="%{text}", xgap=2, ygap=2, showscale=False,
+                               colorscale=[[0, "#f7f8fa"], [0.01, "#d6f2ef"], [0.5, "#21A0C3"], [1, "#4479BF"]],
+                               hovertemplate="%{y}<br>%{x}: %{z} questions<extra></extra>"))
+    fig.update_layout(font=dict(family=F.FONT, size=12), height=560, margin=dict(l=10, r=10, t=10, b=10),
+                      plot_bgcolor="white", paper_bgcolor="white")
+    fig.update_yaxes(autorange="reversed")
+    cov = []
+    for b in FW.FRAMEWORK:
+        cov.append({"step": f"{b['num']} {b['label']}", "n_q": len(b["questions"]), "filter_q": ", ".join(b["code_from"]),
+                    **{r["ipl"]: ", ".join(r[b["key"]]) or "–" for _, r in IPL.iterrows()}})
+    return html.Div([
+        card("How the app and the questionnaire are connected", html.Div(
+            [html.Div([html.B(a), html.P(x)], className="gm-def") for a, x in FW_STEPS], className="gm-defs")),
+        html.Div([card("Framework steps × questionnaire modules", graph("fw-heat", figure=fig),
+                       "Number of questions of each module that describe each step of the framework."),
+                  card("Questions linked to each step", dash_table.DataTable(
+                      columns=[{"name": n, "id": c} for c, n in [("box", "Step"), ("qid", "Question"), ("module", "Module"),
+                                                                ("question", "Text"), ("role", "Use in the app"),
+                                                                ("ans", "IPLs answered")]],
+                      data=[dict(r, ans=f"{r['answered']} / {r['n']}") for r in FWQ.to_dict("records")],
+                      page_size=14, filter_action="native", sort_action="native",
+                      style_table={"overflowX": "auto"},
+                      style_cell={"fontFamily": F.FONT, "fontSize": 12, "textAlign": "left", "padding": "5px 8px",
+                                  "whiteSpace": "normal", "height": "auto", "maxWidth": 360, "border": "1px solid #e6e9ed"},
+                      style_header={"backgroundColor": "#f3f5f7", "fontWeight": 600}))], className="grid2"),
+        card("Items coded for each IPL (from the questionnaire answers)", dash_table.DataTable(
+            columns=[{"name": "Step", "id": "step"}, {"name": "Filter questions", "id": "filter_q"}] +
+                    [{"name": i, "id": i} for i in IPL["ipl"]],
+            data=cov, style_table={"overflowX": "auto"}, fixed_columns={"headers": True, "data": 1},
+            style_cell={"fontFamily": F.FONT, "fontSize": 11, "textAlign": "left", "padding": "4px 6px",
+                        "whiteSpace": "normal", "height": "auto", "minWidth": 110, "maxWidth": 180,
+                        "border": "1px solid #e6e9ed"},
+            style_header={"backgroundColor": "#f3f5f7", "fontWeight": 600})),
+    ])
 
 if __name__ == "__main__":
     app.run(debug=False, host=os.environ.get("HOST", "127.0.0.1"), port=int(os.environ.get("PORT", 8051)))
